@@ -1,4 +1,4 @@
-﻿Tên nhóm: S2_Nhom07
+﻿Tên nhóm: S6_Nhom04
 Tên đề tài: Hệ thống quản lý cửa hàng cây cảnh
 Danh sách thành viên:
 1. 3124411112 - Trần Nhựt Huy - trannhuthuy897@gmail.com
