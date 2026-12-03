@@ -1,31 +1,40 @@
-"""Entity sản phẩm mẫu, chưa triển khai đầy đủ UC2."""
+"""Thông tin sản phẩm và tồn đọc theo kích cỡ."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from decimal import Decimal
-from re import fullmatch
 
-from ooad.domain.errors import InvalidProductError
+from ooad.domain.errors import InvalidData, InvalidProductError
+from ooad.domain.records import money, whole
 
 
-@dataclass(frozen=True, slots=True)
+@dataclass(frozen=True)
 class Product:
-    """Sản phẩm với giá tiền chính xác, không dùng số thực float."""
-
     code: str
     name: str
     price: Decimal
     is_visible: bool = True
+    category: str = ""
+    unit: str = ""
+    description: str = ""
+    image_url: str = ""
+    low_stock_threshold: int = 5
+    stock_by_size: dict[str, int] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
-        """Bảo vệ invariant khi entity được tạo từ HTTP hoặc một nguồn khác."""
         code, name = self.code.strip(), self.name.strip()
-        if not fullmatch(r"[A-Za-z0-9_-]{1,64}", code) or not name or len(name) > 200:
+        if not code or len(code) > 30 or not name or len(name) > 150:
             raise InvalidProductError("Mã hoặc tên sản phẩm không hợp lệ.")
-        if (
-            not self.price.is_finite()
-            or not Decimal("0") <= self.price < Decimal("1000000000000")
-            or self.price % Decimal("0.01") != 0
-        ):
-            raise InvalidProductError("Giá phải không âm và có tối đa hai chữ số thập phân.")
+        if len(self.category) > 100 or len(self.unit) > 30 or len(self.image_url) > 500:
+            raise InvalidProductError("Thông tin sản phẩm vượt độ dài cho phép.")
+        if any(not size.strip() or len(size) > 50 for size in self.stock_by_size):
+            raise InvalidProductError("Kích cỡ không hợp lệ.")
+        try:
+            price = money(self.price)
+            whole(self.low_stock_threshold, 0)
+            for qty in self.stock_by_size.values():
+                whole(qty, 0)
+        except InvalidData as err:
+            raise InvalidProductError(str(err)) from err
         object.__setattr__(self, "code", code)
         object.__setattr__(self, "name", name)
+        object.__setattr__(self, "price", price)

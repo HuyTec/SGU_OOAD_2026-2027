@@ -1,39 +1,102 @@
-"""Các endpoint sản phẩm mẫu để kiểm chứng kiến trúc."""
+"""UC2. Danh mục theo vai trò và lựa chọn sản phẩm cho POS."""
 
-from typing import Annotated
+from pathlib import Path
+from typing import Annotated, cast
+from urllib.parse import quote
 
-from fastapi import APIRouter, Query, Response, status
+from fastapi import APIRouter, Query, Request, Response
+from fastapi import Path as PathParam
+from fastapi.responses import FileResponse
+from sqlalchemy import event
 
-from ooad.dependencies import ProductServiceDep
-from ooad.dto.product_dto import ProductCreateDTO, ProductResponseDTO
+from ooad.core.product_images import decode_picture, store_picture
+from ooad.dependencies import DB, Manager, ProductServiceDep, User
+from ooad.domain.errors import NotFound
+from ooad.dto.product_dto import ProductCreateDTO, ProductEdit, ProductResponseDTO
+from ooad.dto.store import Visibility
 
 router = APIRouter(prefix="/api/v1/products", tags=["products"])
 
 
 @router.get("")
 def list_products(
+    actor: User,
     service: ProductServiceDep,
-    limit: Annotated[int, Query(ge=1, le=100)] = 50,
+    code: str = "",
+    name: str = "",
+    category: str = "",
+    visible: bool | None = None,
+    limit: Annotated[int | None, Query(ge=1, le=1000)] = None,
     offset: Annotated[int, Query(ge=0)] = 0,
 ) -> list[ProductResponseDTO]:
-    """Lấy sản phẩm đang hiển thị, có giới hạn mỗi trang."""
     return [
-        ProductResponseDTO.model_validate(product)
-        for product in service.list_visible(limit=limit, offset=offset)
+        ProductResponseDTO.model_validate(p)
+        for p in service.search(code, name, category, visible, limit, offset)
     ]
 
 
-@router.post("", status_code=status.HTTP_201_CREATED)
+def with_picture[T: (ProductCreateDTO, ProductEdit)](data: T, request: Request, session: DB) -> T:
+    if data.image_data is not None:
+        filename, raw = decode_picture(data.image_data)
+        directory = cast(Path, request.app.state.image_dir)
+        created = store_picture(directory, filename, raw)
+        if created is not None:
+            event.listen(
+                session, "after_rollback", lambda _: created.unlink(missing_ok=True), once=True
+            )
+        return data.model_copy(update={"image_url": "/api/v1/products/images/" + filename})
+    return data
+
+
+@router.get("/images/{filename}")
+def picture(
+    filename: Annotated[str, PathParam(pattern=r"^[0-9a-f]{64}\.(png|jpg)$")],
+    actor: User,
+    request: Request,
+) -> FileResponse:
+    path = cast(Path, request.app.state.image_dir) / filename
+    if not path.is_file():
+        raise NotFound("Không tìm thấy ảnh sản phẩm.")
+    return FileResponse(path)
+
+
+@router.post("", status_code=201)
 def create_product(
-    data: ProductCreateDTO, response: Response, service: ProductServiceDep
+    data: ProductCreateDTO,
+    response: Response,
+    actor: Manager,
+    service: ProductServiceDep,
+    request: Request,
+    session: DB,
 ) -> ProductResponseDTO:
-    """Chuyển DTO sang dữ liệu nghiệp vụ rồi trả kết quả đã lưu."""
-    product = service.create(code=data.code, name=data.name, price=data.price)
-    response.headers["Location"] = f"/api/v1/products/{product.code}"
-    return ProductResponseDTO.model_validate(product)
+    prepared = with_picture(data, request, session)
+    p = service.create(**prepared.model_dump(exclude={"image_data"}))
+    response.headers["Location"] = f"/api/v1/products/{quote(p.code, safe='')}"
+    return ProductResponseDTO.model_validate(p)
 
 
-@router.get("/{code}")
-def get_product(code: str, service: ProductServiceDep) -> ProductResponseDTO:
-    """Lấy chi tiết sản phẩm theo mã."""
+@router.put("/visibility")
+def visibility(
+    code: str, data: Visibility, actor: Manager, service: ProductServiceDep
+) -> ProductResponseDTO:
+    return ProductResponseDTO.model_validate(service.visibility(code, data.visible))
+
+
+@router.patch("/{code:path}")
+def edit_product(
+    code: str,
+    data: ProductEdit,
+    actor: Manager,
+    service: ProductServiceDep,
+    request: Request,
+    session: DB,
+) -> ProductResponseDTO:
+    prepared = with_picture(data, request, session)
+    return ProductResponseDTO.model_validate(
+        service.edit(code, **prepared.model_dump(exclude_unset=True, exclude={"image_data"}))
+    )
+
+
+@router.get("/{code:path}")
+def get_product(code: str, actor: User, service: ProductServiceDep) -> ProductResponseDTO:
     return ProductResponseDTO.model_validate(service.get(code))

@@ -1,47 +1,47 @@
-"""Tài khoản đăng nhập liên kết duy nhất với một hồ sơ nhân viên."""
+"""Ánh xạ TaiKhoan theo RDM trang 40."""
 
 from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from sqlalchemy import Enum, ForeignKey, String
+from sqlalchemy import (
+    BigInteger,
+    CheckConstraint,
+    ForeignKey,
+    String,
+)
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from ooad.core.database import Base
-from ooad.models.enums import AccountRole, AccountStatus
+from ooad.models.enums import (
+    AccountRole,
+    AccountStatus,
+)
+from ooad.models.types import Identifier, enum_column
 
 if TYPE_CHECKING:
     from ooad.models.employee_model import EmployeeModel
 
 
 class AccountModel(Base):
-    """TaiKhoan: id là PK, employee_id là FK UNIQUE, username là UNIQUE."""
+    """TaiKhoan."""
 
-    __tablename__ = "accounts"
-
-    id: Mapped[int] = mapped_column(primary_key=True)
-    employee_id: Mapped[int] = mapped_column(ForeignKey("employees.id"), unique=True)
-    username: Mapped[str] = mapped_column(String(64), unique=True)
-    password_hash: Mapped[str] = mapped_column(String(255))
+    __tablename__ = "TaiKhoan"
+    __table_args__ = (
+        CheckConstraint("length(tenDangNhap) <= 100", name="ck_TaiKhoan_tenDangNhap_length"),
+        CheckConstraint("length(matKhau) <= 255", name="ck_TaiKhoan_matKhau_length"),
+    )
+    id: Mapped[int] = mapped_column("maTaiKhoan", Identifier, primary_key=True)
+    employee_id: Mapped[int] = mapped_column(
+        "maNhanVien", BigInteger(), ForeignKey("NhanVien.maNhanVien"), unique=True
+    )
+    username: Mapped[str] = mapped_column("tenDangNhap", String(100), unique=True)
+    password_hash: Mapped[str] = mapped_column("matKhau", String(255))
     role: Mapped[AccountRole] = mapped_column(
-        Enum(
-            AccountRole,
-            values_callable=lambda enum: [item.value for item in enum],
-            native_enum=False,
-            create_constraint=True,
-            name="account_role",
-        ),
-        default=AccountRole.EMPLOYEE,
+        "vaiTro", enum_column(AccountRole), default=AccountRole.EMPLOYEE
     )
     status: Mapped[AccountStatus] = mapped_column(
-        Enum(
-            AccountStatus,
-            values_callable=lambda enum: [item.value for item in enum],
-            native_enum=False,
-            create_constraint=True,
-            name="account_status",
-        ),
-        default=AccountStatus.ACTIVE,
+        "trangThai", enum_column(AccountStatus), default=AccountStatus.ACTIVE
     )
 
     employee: Mapped[EmployeeModel] = relationship(back_populates="account")

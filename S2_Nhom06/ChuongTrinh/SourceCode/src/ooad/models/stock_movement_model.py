@@ -1,60 +1,74 @@
-"""Lịch sử nhập, bán và điều chỉnh tồn; không tự cập nhật tồn bằng ORM event."""
+"""Ánh xạ LichSuTonKho theo RDM trang 40."""
 
 from __future__ import annotations
 
 from datetime import datetime
 from typing import TYPE_CHECKING
 
-from sqlalchemy import CheckConstraint, DateTime, Enum, ForeignKey, String
+from sqlalchemy import (
+    BigInteger,
+    CheckConstraint,
+    DateTime,
+    ForeignKey,
+    ForeignKeyConstraint,
+    Integer,
+    String,
+)
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from ooad.core.database import Base
-from ooad.models.enums import MovementType
+from ooad.models.enums import (
+    MovementType,
+)
+from ooad.models.types import Identifier, enum_column
 
 if TYPE_CHECKING:
     from ooad.models.employee_model import EmployeeModel
-    from ooad.models.goods_receipt_model import GoodsReceiptModel
-    from ooad.models.order_model import OrderModel
-    from ooad.models.product_model import ProductModel
 
 
 class StockMovementModel(Base):
-    """LichSuTonKho: id là PK; tham chiếu sản phẩm, người thao tác và chứng từ."""
+    """LichSuTonKho."""
 
-    __tablename__ = "stock_movements"
+    __tablename__ = "LichSuTonKho"
     __table_args__ = (
-        CheckConstraint("quantity_before >= 0", name="ck_movements_before_nonnegative"),
-        CheckConstraint("quantity_after >= 0", name="ck_movements_after_nonnegative"),
+        CheckConstraint("length(maSanPham) <= 30", name="ck_LichSuTonKho_maSanPham_length"),
+        CheckConstraint("length(kichCo) <= 50", name="ck_LichSuTonKho_kichCo_length"),
         CheckConstraint(
-            "(movement_type = 'NHAP' AND receipt_id IS NOT NULL AND order_id IS NULL) OR "
-            "(movement_type = 'BAN' AND order_id IS NOT NULL AND receipt_id IS NULL) OR "
-            "(movement_type = 'DIEU_CHINH' AND receipt_id IS NULL AND order_id IS NULL "
-            "AND reason IS NOT NULL AND length(trim(reason)) > 0)",
-            name="ck_movements_source",
+            "typeof(soLuongTruoc) = 'integer' AND soLuongTruoc >= 0",
+            name="ck_LichSuTonKho_soLuongTruoc_int",
+        ).ddl_if(dialect="sqlite"),
+        CheckConstraint(
+            "typeof(soLuongSau) = 'integer' AND soLuongSau >= 0",
+            name="ck_LichSuTonKho_soLuongSau_int",
+        ).ddl_if(dialect="sqlite"),
+        CheckConstraint("length(lyDo) <= 500", name="ck_LichSuTonKho_lyDo_length"),
+        ForeignKeyConstraint(
+            ["maSanPham", "kichCo"], ["SanPhamKichCo.maSanPham", "SanPhamKichCo.kichCo"]
+        ),
+        CheckConstraint(
+            "(loaiBienDong='NHAP' AND maPhieuNhap IS NOT NULL AND maDonHang IS NULL) "
+            "OR (loaiBienDong='BAN' AND maDonHang IS NOT NULL AND maPhieuNhap IS NULL) "
+            "OR (loaiBienDong='DIEU_CHINH' AND maPhieuNhap IS NULL AND maDonHang IS NULL"
+            " AND lyDo IS NOT NULL AND length(trim(lyDo))>0)",
+            name="ck_movement_source",
         ),
     )
-
-    id: Mapped[int] = mapped_column(primary_key=True)
-    product_code: Mapped[str] = mapped_column(ForeignKey("products.code"))
-    size: Mapped[str] = mapped_column(String(50))
-    movement_type: Mapped[MovementType] = mapped_column(
-        Enum(
-            MovementType,
-            values_callable=lambda enum: [item.value for item in enum],
-            native_enum=False,
-            create_constraint=True,
-            name="movement_type",
-        )
+    id: Mapped[int] = mapped_column("maBienDong", Identifier, primary_key=True)
+    product_code: Mapped[str] = mapped_column("maSanPham", String(30))
+    size: Mapped[str] = mapped_column("kichCo", String(50))
+    movement_type: Mapped[MovementType] = mapped_column("loaiBienDong", enum_column(MovementType))
+    quantity_before: Mapped[int] = mapped_column("soLuongTruoc", Integer())
+    quantity_after: Mapped[int] = mapped_column("soLuongSau", Integer())
+    reason: Mapped[str | None] = mapped_column("lyDo", String(500))
+    performed_by_id: Mapped[int] = mapped_column(
+        "maNguoiThucHien", BigInteger(), ForeignKey("NhanVien.maNhanVien")
     )
-    quantity_before: Mapped[int] = mapped_column()
-    quantity_after: Mapped[int] = mapped_column()
-    reason: Mapped[str | None] = mapped_column(String(500))
-    performed_by_id: Mapped[int] = mapped_column(ForeignKey("employees.id"))
-    performed_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
-    receipt_id: Mapped[int | None] = mapped_column(ForeignKey("goods_receipts.id"))
-    order_id: Mapped[int | None] = mapped_column(ForeignKey("orders.id"))
+    performed_at: Mapped[datetime] = mapped_column("thoiDiem", DateTime())
+    receipt_id: Mapped[int | None] = mapped_column(
+        "maPhieuNhap", BigInteger(), ForeignKey("PhieuNhap.maPhieuNhap")
+    )
+    order_id: Mapped[int | None] = mapped_column(
+        "maDonHang", BigInteger(), ForeignKey("DonHang.maDonHang")
+    )
 
-    product: Mapped[ProductModel] = relationship()
     performed_by: Mapped[EmployeeModel] = relationship()
-    receipt: Mapped[GoodsReceiptModel | None] = relationship()
-    order: Mapped[OrderModel | None] = relationship()

@@ -1,17 +1,27 @@
-"""Thông tin khách hàng phục vụ bán hàng và tra cứu."""
+"""Ánh xạ KhachHang theo RDM trang 40."""
 
-from sqlalchemy import String
+from __future__ import annotations
+
+from sqlalchemy import (
+    CheckConstraint,
+    String,
+)
 from sqlalchemy.orm import Mapped, mapped_column
 
 from ooad.core.database import Base
+from ooad.models.types import Identifier
 
 
 class CustomerModel(Base):
-    """KhachHang: id là PK; không tự tạo tài khoản đăng nhập cho khách."""
+    """KhachHang."""
 
-    __tablename__ = "customers"
-
-    id: Mapped[int] = mapped_column(primary_key=True)
-    full_name: Mapped[str] = mapped_column(String(200))
-    phone: Mapped[str] = mapped_column(String(20))
-    address: Mapped[str] = mapped_column(String(500))
+    __tablename__ = "KhachHang"
+    __table_args__ = (
+        CheckConstraint("length(hoTen) <= 150", name="ck_KhachHang_hoTen_length"),
+        CheckConstraint("length(soDienThoai) <= 20", name="ck_KhachHang_soDienThoai_length"),
+        CheckConstraint("length(diaChi) <= 255", name="ck_KhachHang_diaChi_length"),
+    )
+    id: Mapped[int] = mapped_column("maKhachHang", Identifier, primary_key=True)
+    full_name: Mapped[str] = mapped_column("hoTen", String(150))
+    phone: Mapped[str] = mapped_column("soDienThoai", String(20))
+    address: Mapped[str] = mapped_column("diaChi", String(255))

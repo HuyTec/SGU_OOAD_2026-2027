@@ -1,39 +1,32 @@
 {% extends "base.html" %}
-{% block content %}
-  <section class="intro">
-    <p class="eyebrow">Danh mục sản phẩm</p>
-    <h1>Quản lý cửa hàng cây cảnh</h1>
-    <p>Luồng sản phẩm mẫu để bắt đầu xây dựng các chức năng của dự án.</p>
-  </section>
-  <div class="workspace">
-    <section class="panel" aria-labelledby="list-title">
-      <div class="panel-heading"><h2 id="list-title">Sản phẩm đang hiển thị</h2><span>{{ products|length }} sản phẩm</span></div>
-      {% if products %}
-        <div class="table-scroll">
-          <table>
-            <thead><tr><th scope="col">Mã</th><th scope="col">Tên sản phẩm</th><th scope="col">Giá bán</th></tr></thead>
-            <tbody>{% for product in products %}<tr><td>{{ product.code }}</td><td>{{ product.name }}</td><td>{{ "{:,.2f}".format(product.price) }} ₫</td></tr>{% endfor %}</tbody>
-          </table>
-        </div>
-      {% else %}
-        <p class="empty-state">Chưa có sản phẩm. Thêm sản phẩm đầu tiên ở biểu mẫu bên cạnh.</p>
-      {% endif %}
-      <p class="hint">Hiển thị tối đa 50 sản phẩm đầu tiên theo mã.</p>
-    </section>
-    <section class="panel" aria-labelledby="create-title">
-      <h2 id="create-title">Thêm sản phẩm mẫu</h2>
-      <form id="product-form">
-        <label for="code">Mã sản phẩm</label>
-        <input id="code" name="code" required maxlength="64" pattern="[A-Za-z0-9_-]+" placeholder="SP001" aria-describedby="code-hint">
-        <p id="code-hint" class="hint">Chữ không dấu, số, dấu gạch ngang hoặc gạch dưới.</p>
-        <label for="name">Tên sản phẩm</label>
-        <input id="name" name="name" required maxlength="200" placeholder="Cây trầu bà">
-        <label for="price">Giá bán (VNĐ)</label>
-        <input id="price" name="price" type="number" required min="0" max="999999999999.99" step="0.01" placeholder="150000">
-        <button type="submit">Lưu sản phẩm</button>
-        <p id="form-message" role="status" aria-live="polite"></p>
-      </form>
-      <noscript>Biểu mẫu cần JavaScript. Bạn có thể dùng tài liệu API để tạo sản phẩm.</noscript>
-    </section>
+{% block title %}{{ title }}{% endblock %}
+{% block body %}
+<div class="shell" data-section="{{ section }}" data-role="{{ actor.role }}">
+  <aside class="sidebar">
+    <a href="/ui/products" class="wordmark">mộc.</a>
+    <small>Cửa hàng cây cảnh</small>
+    <nav aria-label="Chức năng">
+      {% for key, label in allowed.items() %}
+      <a href="/ui/{{ key }}"{% if key == section %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </aside>
+  <div class="main">
+    <header>
+      <div><h1 id="heading">{{ title }}</h1><small>Cửa hàng cây cảnh Mộc</small></div>
+      <details>
+        <summary><strong>{{ actor.full_name }}</strong><br>
+          <small>{{ "Quản lý" if actor.role == "QuanLy" else "Nhân viên" }}</small>
+        </summary>
+        <button id="logout">Đăng xuất</button>
+      </details>
+    </header>
+    <main id="workspace">
+      <p id="notice" role="status" hidden></p>
+      <div id="screen" aria-live="polite"></div>
+    </main>
   </div>
+</div>
+<dialog id="modal"><div id="modal-body"></div></dialog>
+<script type="module" src="/static/js/app.js"></script>
 {% endblock %}

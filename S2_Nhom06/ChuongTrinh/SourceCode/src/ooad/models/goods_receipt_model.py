@@ -1,54 +1,56 @@
-"""Phiếu nhập giữ các dòng hàng trong cùng chứng từ như class diagram."""
+"""Ánh xạ PhieuNhap theo RDM trang 40."""
 
 from __future__ import annotations
 
 from datetime import datetime
 from decimal import Decimal
-from typing import TYPE_CHECKING, TypedDict
+from typing import TYPE_CHECKING
 
-from sqlalchemy import JSON, CheckConstraint, DateTime, Enum, ForeignKey, Numeric
+from sqlalchemy import (
+    BigInteger,
+    CheckConstraint,
+    DateTime,
+    ForeignKey,
+)
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from ooad.core.database import Base
-from ooad.models.enums import ReceiptStatus
+from ooad.models.enums import (
+    ReceiptStatus,
+)
+from ooad.models.types import ExactMoney, Identifier, enum_column
 
 if TYPE_CHECKING:
     from ooad.models.employee_model import EmployeeModel
-
-
-class ReceiptLine(TypedDict):
-    """Cấu trúc JSON của dòng nhập; tiền là chuỗi Decimal, không dùng float."""
-
-    product_code: str
-    size: str
-    quantity: int
-    unit_price: str
-    line_total: str
+    from ooad.models.receipt_line_model import ReceiptLineModel
 
 
 class GoodsReceiptModel(Base):
-    """PhieuNhap: id là PK; creator_id và confirmed_by_id tham chiếu employees."""
+    """PhieuNhap."""
 
-    __tablename__ = "goods_receipts"
-    __table_args__ = (CheckConstraint("total_amount >= 0", name="ck_receipts_total_nonnegative"),)
-
-    id: Mapped[int] = mapped_column(primary_key=True)
-    creator_id: Mapped[int] = mapped_column(ForeignKey("employees.id"))
-    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
-    status: Mapped[ReceiptStatus] = mapped_column(
-        Enum(
-            ReceiptStatus,
-            values_callable=lambda enum: [item.value for item in enum],
-            native_enum=False,
-            create_constraint=True,
-            name="receipt_status",
-        ),
-        default=ReceiptStatus.PENDING,
+    __tablename__ = "PhieuNhap"
+    __table_args__ = (
+        CheckConstraint(
+            "typeof(tongGiaTri) = 'integer' AND tongGiaTri BETWEEN 0 AND 999999999999999999",
+            name="ck_PhieuNhap_tongGiaTri_money",
+        ).ddl_if(dialect="sqlite"),
     )
-    total_amount: Mapped[Decimal] = mapped_column(Numeric(14, 2))
-    confirmed_by_id: Mapped[int | None] = mapped_column(ForeignKey("employees.id"))
-    confirmed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
-    lines: Mapped[list[ReceiptLine]] = mapped_column(JSON, default=list)
+    id: Mapped[int] = mapped_column("maPhieuNhap", Identifier, primary_key=True)
+    creator_id: Mapped[int] = mapped_column(
+        "maNguoiLap", BigInteger(), ForeignKey("NhanVien.maNhanVien")
+    )
+    created_at: Mapped[datetime] = mapped_column("ngayLap", DateTime())
+    status: Mapped[ReceiptStatus] = mapped_column(
+        "trangThai", enum_column(ReceiptStatus), default=ReceiptStatus.PENDING
+    )
+    total_amount: Mapped[Decimal] = mapped_column("tongGiaTri", ExactMoney())
+    confirmed_by_id: Mapped[int | None] = mapped_column(
+        "maNguoiXacNhan", BigInteger(), ForeignKey("NhanVien.maNhanVien")
+    )
+    confirmed_at: Mapped[datetime | None] = mapped_column("thoiDiemXacNhan", DateTime())
 
+    lines: Mapped[list[ReceiptLineModel]] = relationship(
+        back_populates="receipt", order_by="ReceiptLineModel.line_number", lazy="selectin"
+    )
     creator: Mapped[EmployeeModel] = relationship(foreign_keys=[creator_id])
     confirmed_by: Mapped[EmployeeModel | None] = relationship(foreign_keys=[confirmed_by_id])

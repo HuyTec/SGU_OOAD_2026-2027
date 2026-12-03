@@ -1,4 +1,4 @@
-"""Hợp đồng dữ liệu để Service không phụ thuộc SQLAlchemy."""
+"""Hợp đồng truy cập dữ liệu ProductRepository."""
 
 from typing import Protocol
 
@@ -6,16 +6,20 @@ from ooad.domain.product import Product
 
 
 class ProductRepository(Protocol):
-    """Cổng lưu và đọc sản phẩm; có thể thay bằng fake trong unit test."""
-
-    def get(self, code: str) -> Product | None:
-        """Tìm một sản phẩm theo mã."""
-        ...
-
-    def list_visible(self, *, limit: int, offset: int) -> list[Product]:
-        """Lấy một trang sản phẩm đang hiển thị, sắp theo mã."""
-        ...
-
-    def add(self, product: Product) -> Product:
-        """Lưu sản phẩm; báo DuplicateProductError nếu trùng mã."""
-        ...
+    def code_exists(self, code: str) -> bool: ...
+    def get_by_size(self, code: str, size: str) -> Product | None: ...
+    def has_size(self, code: str, size: str) -> bool: ...
+    def get(self, code: str) -> Product | None: ...
+    def list_visible(self, *, limit: int, offset: int) -> list[Product]: ...
+    def add(self, product: Product) -> Product: ...
+    def search(
+        self,
+        code: str,
+        name: str,
+        category: str,
+        visible: bool | None,
+        limit: int | None,
+        offset: int,
+    ) -> list[Product]: ...
+    def set_visibility(self, code: str, visible: bool) -> bool: ...
+    def save(self, product: Product, sizes: list[str] | None) -> Product: ...

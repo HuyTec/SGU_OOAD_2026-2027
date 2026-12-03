@@ -1,128 +1,180 @@
--- SQLite schema export. No personal data.
+-- SQLite. Tiền lưu bằng phần trăm đơn vị (100 = 1,00).
 PRAGMA foreign_keys=ON;
-BEGIN TRANSACTION;
-CREATE TABLE accounts (
-	id INTEGER NOT NULL, 
-	employee_id INTEGER NOT NULL, 
-	username VARCHAR(64) NOT NULL, 
-	password_hash VARCHAR(255) NOT NULL, 
-	role VARCHAR(8) NOT NULL, 
-	status VARCHAR(12) NOT NULL, 
-	PRIMARY KEY (id), 
-	FOREIGN KEY(employee_id) REFERENCES employees (id), 
-	UNIQUE (employee_id), 
-	UNIQUE (username), 
-	CONSTRAINT account_role CHECK (role IN ('QuanLy', 'NhanVien')), 
-	CONSTRAINT account_status CHECK (status IN ('DangHoatDong', 'VoHieuHoa'))
+BEGIN;
+CREATE TABLE "KhachHang" (
+	"maKhachHang" INTEGER NOT NULL,
+	"hoTen" VARCHAR(150) NOT NULL,
+	"soDienThoai" VARCHAR(20) NOT NULL,
+	"diaChi" VARCHAR(255) NOT NULL,
+	PRIMARY KEY ("maKhachHang"),
+	CONSTRAINT "ck_KhachHang_hoTen_length" CHECK (length(hoTen) <= 150),
+	CONSTRAINT "ck_KhachHang_soDienThoai_length" CHECK (length(soDienThoai) <= 20),
+	CONSTRAINT "ck_KhachHang_diaChi_length" CHECK (length(diaChi) <= 255)
 );
-CREATE TABLE alembic_version (
-	version_num VARCHAR(32) NOT NULL, 
-	CONSTRAINT alembic_version_pkc PRIMARY KEY (version_num)
+
+CREATE TABLE "NhanVien" (
+	"maNhanVien" INTEGER NOT NULL,
+	"hoTen" VARCHAR(150) NOT NULL,
+	"soDienThoai" VARCHAR(20) NOT NULL,
+	email VARCHAR(254) NOT NULL,
+	"chucVu" VARCHAR(100) NOT NULL,
+	"ngayVaoLam" DATE NOT NULL,
+	PRIMARY KEY ("maNhanVien"),
+	CONSTRAINT "ck_NhanVien_hoTen_length" CHECK (length(hoTen) <= 150),
+	CONSTRAINT "ck_NhanVien_soDienThoai_length" CHECK (length(soDienThoai) <= 20),
+	CONSTRAINT "ck_NhanVien_email_length" CHECK (length(email) <= 254),
+	CONSTRAINT "ck_NhanVien_chucVu_length" CHECK (length(chucVu) <= 100)
 );
-INSERT INTO "alembic_version" VALUES('0002_business_models');
-CREATE TABLE customers (
-	id INTEGER NOT NULL, 
-	full_name VARCHAR(200) NOT NULL, 
-	phone VARCHAR(20) NOT NULL, 
-	address VARCHAR(500) NOT NULL, 
-	PRIMARY KEY (id)
+
+CREATE TABLE "SanPham" (
+	"maSanPham" VARCHAR(30) NOT NULL,
+	"tenSanPham" VARCHAR(150) NOT NULL,
+	"loaiSanPham" VARCHAR(100) NOT NULL,
+	"donViTinh" VARCHAR(30) NOT NULL,
+	"giaBan" DECIMAL(18, 2) NOT NULL,
+	"moTa" TEXT NOT NULL,
+	"hinhAnh" VARCHAR(500) NOT NULL,
+	"hienThi" BOOLEAN NOT NULL,
+	"nguongCanhBao" INTEGER DEFAULT 5 NOT NULL,
+	PRIMARY KEY ("maSanPham"),
+	CONSTRAINT "ck_SanPham_maSanPham_length" CHECK (length(maSanPham) <= 30),
+	CONSTRAINT "ck_SanPham_tenSanPham_length" CHECK (length(tenSanPham) <= 150),
+	CONSTRAINT "ck_SanPham_loaiSanPham_length" CHECK (length(loaiSanPham) <= 100),
+	CONSTRAINT "ck_SanPham_donViTinh_length" CHECK (length(donViTinh) <= 30),
+	CONSTRAINT "ck_SanPham_giaBan_money" CHECK (typeof(giaBan) = 'integer' AND giaBan BETWEEN 0 AND 999999999999999999),
+	CONSTRAINT "ck_SanPham_hinhAnh_length" CHECK (length(hinhAnh) <= 500),
+	CONSTRAINT "ck_SanPham_nguongCanhBao_int" CHECK (typeof(nguongCanhBao) = 'integer' AND nguongCanhBao >= 0),
+	CONSTRAINT visible_flag CHECK ("hienThi" IN (0, 1))
 );
-CREATE TABLE employees (
-	id INTEGER NOT NULL, 
-	full_name VARCHAR(200) NOT NULL, 
-	phone VARCHAR(20) NOT NULL, 
-	email VARCHAR(254) NOT NULL, 
-	position VARCHAR(100) NOT NULL, 
-	hired_on DATE NOT NULL, 
-	PRIMARY KEY (id)
+
+CREATE TABLE "DonHang" (
+	"maDonHang" INTEGER NOT NULL,
+	"maKhachHang" BIGINT NOT NULL,
+	"maNguoiLap" BIGINT NOT NULL,
+	"thoiDiemLap" DATETIME NOT NULL,
+	"trangThai" VARCHAR(20) NOT NULL,
+	"tongTien" DECIMAL(18, 2) NOT NULL,
+	"phuongThucThanhToan" VARCHAR(20),
+	"soTienNhan" DECIMAL(18, 2),
+	"maNguoiThanhToan" BIGINT,
+	"thoiDiemThanhToan" DATETIME,
+	"maNguoiHuy" BIGINT,
+	"thoiDiemHuy" DATETIME,
+	PRIMARY KEY ("maDonHang"),
+	CONSTRAINT "ck_DonHang_tongTien_money" CHECK (typeof(tongTien) = 'integer' AND tongTien BETWEEN 0 AND 999999999999999999),
+	CONSTRAINT "ck_DonHang_soTienNhan_money" CHECK (typeof(soTienNhan) = 'integer' AND soTienNhan BETWEEN 0 AND 999999999999999999 OR soTienNhan IS NULL),
+	FOREIGN KEY("maKhachHang") REFERENCES "KhachHang" ("maKhachHang"),
+	FOREIGN KEY("maNguoiLap") REFERENCES "NhanVien" ("maNhanVien"),
+	CONSTRAINT orderstatus CHECK ("trangThai" IN ('ChoThanhToan', 'DaThanhToan', 'DaHuy')),
+	CONSTRAINT paymentmethod CHECK ("phuongThucThanhToan" IN ('TienMat', 'ChuyenKhoan')),
+	FOREIGN KEY("maNguoiThanhToan") REFERENCES "NhanVien" ("maNhanVien"),
+	FOREIGN KEY("maNguoiHuy") REFERENCES "NhanVien" ("maNhanVien")
 );
-CREATE TABLE goods_receipts (
-	id INTEGER NOT NULL, 
-	creator_id INTEGER NOT NULL, 
-	created_at DATETIME NOT NULL, 
-	status VARCHAR(10) NOT NULL, 
-	total_amount NUMERIC(14, 2) NOT NULL, 
-	confirmed_by_id INTEGER, 
-	confirmed_at DATETIME, 
-	lines JSON NOT NULL, 
-	PRIMARY KEY (id), 
-	CONSTRAINT ck_receipts_total_nonnegative CHECK (total_amount >= 0), 
-	FOREIGN KEY(confirmed_by_id) REFERENCES employees (id), 
-	FOREIGN KEY(creator_id) REFERENCES employees (id), 
-	CONSTRAINT receipt_status CHECK (status IN ('ChoXacNhan', 'DaXacNhan', 'DaHuy'))
+
+CREATE TABLE "PhieuNhap" (
+	"maPhieuNhap" INTEGER NOT NULL,
+	"maNguoiLap" BIGINT NOT NULL,
+	"ngayLap" DATETIME NOT NULL,
+	"trangThai" VARCHAR(20) NOT NULL,
+	"tongGiaTri" DECIMAL(18, 2) NOT NULL,
+	"maNguoiXacNhan" BIGINT,
+	"thoiDiemXacNhan" DATETIME,
+	PRIMARY KEY ("maPhieuNhap"),
+	CONSTRAINT "ck_PhieuNhap_tongGiaTri_money" CHECK (typeof(tongGiaTri) = 'integer' AND tongGiaTri BETWEEN 0 AND 999999999999999999),
+	FOREIGN KEY("maNguoiLap") REFERENCES "NhanVien" ("maNhanVien"),
+	CONSTRAINT receiptstatus CHECK ("trangThai" IN ('ChoXacNhan', 'DaXacNhan', 'DaHuy')),
+	FOREIGN KEY("maNguoiXacNhan") REFERENCES "NhanVien" ("maNhanVien")
 );
-CREATE TABLE order_items (
-	order_id INTEGER NOT NULL, 
-	product_code VARCHAR(64) NOT NULL, 
-	size VARCHAR(50) NOT NULL, 
-	quantity INTEGER NOT NULL, 
-	unit_price NUMERIC(14, 2) NOT NULL, 
-	line_total NUMERIC(14, 2) NOT NULL, 
-	PRIMARY KEY (order_id, product_code, size), 
-	CONSTRAINT ck_order_items_total_nonnegative CHECK (line_total >= 0), 
-	CONSTRAINT ck_order_items_quantity_positive CHECK (quantity > 0), 
-	CONSTRAINT ck_order_items_price_nonnegative CHECK (unit_price >= 0), 
-	FOREIGN KEY(order_id) REFERENCES orders (id), 
-	FOREIGN KEY(product_code) REFERENCES products (code)
+
+CREATE TABLE "SanPhamKichCo" (
+	"maSanPham" VARCHAR(30) NOT NULL,
+	"kichCo" VARCHAR(50) NOT NULL,
+	"soLuongTon" INTEGER NOT NULL,
+	PRIMARY KEY ("maSanPham", "kichCo"),
+	CONSTRAINT "ck_SanPhamKichCo_maSanPham_length" CHECK (length(maSanPham) <= 30),
+	CONSTRAINT "ck_SanPhamKichCo_kichCo_length" CHECK (length(kichCo) <= 50),
+	CONSTRAINT "ck_SanPhamKichCo_soLuongTon_int" CHECK (typeof(soLuongTon) = 'integer' AND soLuongTon >= 0),
+	FOREIGN KEY("maSanPham") REFERENCES "SanPham" ("maSanPham")
 );
-CREATE TABLE orders (
-	id INTEGER NOT NULL, 
-	customer_id INTEGER NOT NULL, 
-	creator_id INTEGER NOT NULL, 
-	created_at DATETIME NOT NULL, 
-	status VARCHAR(12) NOT NULL, 
-	total_amount NUMERIC(14, 2) NOT NULL, 
-	payment_method VARCHAR(11), 
-	amount_received NUMERIC(14, 2), 
-	paid_by_id INTEGER, 
-	paid_at DATETIME, 
-	cancelled_by_id INTEGER, 
-	cancelled_at DATETIME, 
-	PRIMARY KEY (id), 
-	CONSTRAINT ck_orders_received_nonnegative CHECK (amount_received >= 0), 
-	CONSTRAINT ck_orders_total_nonnegative CHECK (total_amount >= 0), 
-	FOREIGN KEY(cancelled_by_id) REFERENCES employees (id), 
-	FOREIGN KEY(creator_id) REFERENCES employees (id), 
-	FOREIGN KEY(customer_id) REFERENCES customers (id), 
-	FOREIGN KEY(paid_by_id) REFERENCES employees (id), 
-	CONSTRAINT order_status CHECK (status IN ('ChoThanhToan', 'DaThanhToan', 'DaHuy')), 
-	CONSTRAINT payment_method CHECK (payment_method IN ('TienMat', 'ChuyenKhoan'))
+
+CREATE TABLE "TaiKhoan" (
+	"maTaiKhoan" INTEGER NOT NULL,
+	"maNhanVien" BIGINT NOT NULL,
+	"tenDangNhap" VARCHAR(100) NOT NULL,
+	"matKhau" VARCHAR(255) NOT NULL,
+	"vaiTro" VARCHAR(20) NOT NULL,
+	"trangThai" VARCHAR(20) NOT NULL,
+	PRIMARY KEY ("maTaiKhoan"),
+	CONSTRAINT "ck_TaiKhoan_tenDangNhap_length" CHECK (length(tenDangNhap) <= 100),
+	CONSTRAINT "ck_TaiKhoan_matKhau_length" CHECK (length(matKhau) <= 255),
+	UNIQUE ("maNhanVien"),
+	FOREIGN KEY("maNhanVien") REFERENCES "NhanVien" ("maNhanVien"),
+	UNIQUE ("tenDangNhap"),
+	CONSTRAINT accountrole CHECK ("vaiTro" IN ('QuanLy', 'NhanVien')),
+	CONSTRAINT accountstatus CHECK ("trangThai" IN ('DangHoatDong', 'VoHieuHoa'))
 );
-CREATE TABLE "products" (
-	code VARCHAR(64) NOT NULL, 
-	name VARCHAR(200) NOT NULL, 
-	price NUMERIC(14, 2) NOT NULL, 
-	is_visible BOOLEAN NOT NULL, 
-	category VARCHAR(100) DEFAULT '' NOT NULL, 
-	unit VARCHAR(50) DEFAULT '' NOT NULL, 
-	description TEXT DEFAULT '' NOT NULL, 
-	image_url VARCHAR(1000) DEFAULT '' NOT NULL, 
-	low_stock_threshold INTEGER DEFAULT '5' NOT NULL, 
-	stock_by_size JSON DEFAULT '{}' NOT NULL, 
-	PRIMARY KEY (code), 
-	CONSTRAINT ck_products_price_nonnegative CHECK (price >= 0), 
-	CONSTRAINT ck_products_threshold_nonnegative CHECK (low_stock_threshold >= 0)
+
+CREATE TABLE "ChiTietDonHang" (
+	"maDonHang" BIGINT NOT NULL,
+	"maSanPham" VARCHAR(30) NOT NULL,
+	"kichCo" VARCHAR(50) NOT NULL,
+	"soLuong" INTEGER NOT NULL,
+	"donGiaBan" DECIMAL(18, 2) NOT NULL,
+	"thanhTien" DECIMAL(18, 2) NOT NULL,
+	PRIMARY KEY ("maDonHang", "maSanPham", "kichCo"),
+	CONSTRAINT "ck_ChiTietDonHang_maSanPham_length" CHECK (length(maSanPham) <= 30),
+	CONSTRAINT "ck_ChiTietDonHang_kichCo_length" CHECK (length(kichCo) <= 50),
+	CONSTRAINT "ck_ChiTietDonHang_soLuong_int" CHECK (typeof(soLuong) = 'integer' AND soLuong >= 1),
+	CONSTRAINT "ck_ChiTietDonHang_donGiaBan_money" CHECK (typeof(donGiaBan) = 'integer' AND donGiaBan BETWEEN 0 AND 999999999999999999),
+	CONSTRAINT "ck_ChiTietDonHang_thanhTien_money" CHECK (typeof(thanhTien) = 'integer' AND thanhTien BETWEEN 0 AND 999999999999999999),
+	FOREIGN KEY("maSanPham", "kichCo") REFERENCES "SanPhamKichCo" ("maSanPham", "kichCo"),
+	FOREIGN KEY("maDonHang") REFERENCES "DonHang" ("maDonHang")
 );
-CREATE TABLE stock_movements (
-	id INTEGER NOT NULL, 
-	product_code VARCHAR(64) NOT NULL, 
-	size VARCHAR(50) NOT NULL, 
-	movement_type VARCHAR(10) NOT NULL, 
-	quantity_before INTEGER NOT NULL, 
-	quantity_after INTEGER NOT NULL, 
-	reason VARCHAR(500), 
-	performed_by_id INTEGER NOT NULL, 
-	performed_at DATETIME NOT NULL, 
-	receipt_id INTEGER, 
-	order_id INTEGER, 
-	PRIMARY KEY (id), 
-	CONSTRAINT ck_movements_source CHECK ((movement_type = 'NHAP' AND receipt_id IS NOT NULL AND order_id IS NULL) OR (movement_type = 'BAN' AND order_id IS NOT NULL AND receipt_id IS NULL) OR (movement_type = 'DIEU_CHINH' AND receipt_id IS NULL AND order_id IS NULL AND reason IS NOT NULL AND length(trim(reason)) > 0)), 
-	CONSTRAINT ck_movements_after_nonnegative CHECK (quantity_after >= 0), 
-	CONSTRAINT ck_movements_before_nonnegative CHECK (quantity_before >= 0), 
-	FOREIGN KEY(order_id) REFERENCES orders (id), 
-	FOREIGN KEY(performed_by_id) REFERENCES employees (id), 
-	FOREIGN KEY(product_code) REFERENCES products (code), 
-	FOREIGN KEY(receipt_id) REFERENCES goods_receipts (id), 
-	CONSTRAINT movement_type CHECK (movement_type IN ('NHAP', 'BAN', 'DIEU_CHINH'))
+
+CREATE TABLE "ChiTietPhieuNhap" (
+	"maPhieuNhap" BIGINT NOT NULL,
+	"soDong" INTEGER NOT NULL,
+	"maSanPham" VARCHAR(30) NOT NULL,
+	"kichCo" VARCHAR(50) NOT NULL,
+	"soLuong" INTEGER NOT NULL,
+	"donGiaNhap" DECIMAL(18, 2) NOT NULL,
+	"thanhTien" DECIMAL(18, 2) NOT NULL,
+	PRIMARY KEY ("maPhieuNhap", "soDong"),
+	CONSTRAINT "ck_ChiTietPhieuNhap_soDong_int" CHECK (typeof(soDong) = 'integer' AND soDong >= 1),
+	CONSTRAINT "ck_ChiTietPhieuNhap_maSanPham_length" CHECK (length(maSanPham) <= 30),
+	CONSTRAINT "ck_ChiTietPhieuNhap_kichCo_length" CHECK (length(kichCo) <= 50),
+	CONSTRAINT "ck_ChiTietPhieuNhap_soLuong_int" CHECK (typeof(soLuong) = 'integer' AND soLuong >= 1),
+	CONSTRAINT "ck_ChiTietPhieuNhap_donGiaNhap_money" CHECK (typeof(donGiaNhap) = 'integer' AND donGiaNhap BETWEEN 1 AND 999999999999999999),
+	CONSTRAINT "ck_ChiTietPhieuNhap_thanhTien_money" CHECK (typeof(thanhTien) = 'integer' AND thanhTien BETWEEN 0 AND 999999999999999999),
+	FOREIGN KEY("maSanPham", "kichCo") REFERENCES "SanPhamKichCo" ("maSanPham", "kichCo"),
+	FOREIGN KEY("maPhieuNhap") REFERENCES "PhieuNhap" ("maPhieuNhap")
 );
+
+CREATE TABLE "LichSuTonKho" (
+	"maBienDong" INTEGER NOT NULL,
+	"maSanPham" VARCHAR(30) NOT NULL,
+	"kichCo" VARCHAR(50) NOT NULL,
+	"loaiBienDong" VARCHAR(20) NOT NULL,
+	"soLuongTruoc" INTEGER NOT NULL,
+	"soLuongSau" INTEGER NOT NULL,
+	"lyDo" VARCHAR(500),
+	"maNguoiThucHien" BIGINT NOT NULL,
+	"thoiDiem" DATETIME NOT NULL,
+	"maPhieuNhap" BIGINT,
+	"maDonHang" BIGINT,
+	PRIMARY KEY ("maBienDong"),
+	CONSTRAINT "ck_LichSuTonKho_maSanPham_length" CHECK (length(maSanPham) <= 30),
+	CONSTRAINT "ck_LichSuTonKho_kichCo_length" CHECK (length(kichCo) <= 50),
+	CONSTRAINT "ck_LichSuTonKho_soLuongTruoc_int" CHECK (typeof(soLuongTruoc) = 'integer' AND soLuongTruoc >= 0),
+	CONSTRAINT "ck_LichSuTonKho_soLuongSau_int" CHECK (typeof(soLuongSau) = 'integer' AND soLuongSau >= 0),
+	CONSTRAINT "ck_LichSuTonKho_lyDo_length" CHECK (length(lyDo) <= 500),
+	FOREIGN KEY("maSanPham", "kichCo") REFERENCES "SanPhamKichCo" ("maSanPham", "kichCo"),
+	CONSTRAINT ck_movement_source CHECK ((loaiBienDong='NHAP' AND maPhieuNhap IS NOT NULL AND maDonHang IS NULL) OR (loaiBienDong='BAN' AND maDonHang IS NOT NULL AND maPhieuNhap IS NULL) OR (loaiBienDong='DIEU_CHINH' AND maPhieuNhap IS NULL AND maDonHang IS NULL AND lyDo IS NOT NULL AND length(trim(lyDo))>0)),
+	CONSTRAINT movementtype CHECK ("loaiBienDong" IN ('NHAP', 'BAN', 'DIEU_CHINH')),
+	FOREIGN KEY("maNguoiThucHien") REFERENCES "NhanVien" ("maNhanVien"),
+	FOREIGN KEY("maPhieuNhap") REFERENCES "PhieuNhap" ("maPhieuNhap"),
+	FOREIGN KEY("maDonHang") REFERENCES "DonHang" ("maDonHang")
+);
+CREATE TABLE alembic_version (version_num VARCHAR(32) NOT NULL PRIMARY KEY);
+INSERT INTO alembic_version VALUES ('0003_rdm');
 COMMIT;

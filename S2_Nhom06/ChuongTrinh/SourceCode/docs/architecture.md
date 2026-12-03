@@ -1,51 +1,27 @@
-# Kiến trúc skeleton
+# Kiến trúc ứng dụng Mộc
 
-Ứng dụng dùng FastAPI và Jinja2 trong một process. Một module sản phẩm mẫu chạy xuyên
-suốt các tầng để nhóm có thể triển khai tiếp các UC theo cùng quy ước.
+FastAPI phục vụ các trang Jinja2 và API JSON từ cùng một tiến trình. Giao diện dùng JavaScript để gửi biểu mẫu, giữ giỏ hàng và hiển thị kết quả. Cả giao diện và người gọi API đi qua cùng controller, DTO và service.
 
-```mermaid
-flowchart LR
-    UI[Jinja2 / JavaScript] --> C[Controller]
-    API[HTTP client] --> C
-    C --> DTO[DTO Pydantic]
-    C --> S[ProductService]
-    S --> P[ProductRepository Protocol]
-    R[SQLAlchemyProductRepository] -. implements .-> P
-    R --> ORM[ProductModel]
-    ORM --> DB[(SQLite)]
-```
+| Thành phần | Trách nhiệm |
+| --- | --- |
+| `controllers/`, `dto/` | Kiểm tra vai trò, phân tích dữ liệu nhập, định dạng dữ liệu trả về. |
+| `services/people.py`, `product_service.py` | Đăng nhập, hồ sơ nhân viên, khách hàng và danh mục sản phẩm. |
+| `services/trading.py` | Điều phối chứng từ, kiểm đủ tất cả các dòng và ghi lịch sử trong giao dịch. |
+| `services/reports.py` | Tổng hợp doanh thu, số lượng bán, cảnh báo tồn và thứ hạng khách hàng. |
+| `domain/` | Giá tiền, dòng hàng, giỏ hàng, số dư và hợp đồng truy cập dữ liệu. |
+| `repositories/`, `models/` | Chuyển đổi thực thể với SQLAlchemy, quản lý bản ghi và khóa ngoại. |
+| `dependencies.py` | Tạo Session, kết nối các tầng và kết thúc giao dịch trước khi gửi phản hồi. |
 
-`dependencies.py` tạo Repository và inject vào Service. Domain chỉ sử dụng thư viện
-chuẩn Python. ORM model nằm riêng trong `models/` và repository chuyển đổi sang domain
-entity trước khi trả kết quả. DTO và HTTP exception handler nằm ở biên giao tiếp.
+## Phiên và quyền
 
-## Luồng tạo sản phẩm mẫu
+Đăng nhập thành công tạo một mã phiên ngẫu nhiên trong cookie HttpOnly. Máy chủ kiểm tra trạng thái tài khoản trên từng yêu cầu. Vô hiệu hóa tài khoản thu hồi các phiên của nhân viên. Phiên nằm trong bộ nhớ của một tiến trình, thời hạn 12 giờ. Sau khi khởi động lại ứng dụng, người dùng đăng nhập lại. Người thực hiện và thời điểm phát sinh lấy từ máy chủ.
 
-1. UI gửi JSON đến `POST /api/v1/products`.
-2. DTO kiểm tra trường, độ dài, mã và giá tiền.
-3. Controller gọi Service bằng dữ liệu đã parse.
-4. Service tạo domain entity, kiểm tra mã đã tồn tại rồi gọi repository.
-5. Repository lưu SQL và commit. Khóa chính bảo vệ cả trường hợp request đồng thời;
-   nếu trùng mã, repository rollback rồi chuyển thành ngoại lệ nghiệp vụ cụ thể.
-6. Controller trả response DTO, status 201 và Location. Ngoại lệ domain được ánh xạ
-   sang 404/409/422 tại error handler.
+## Chứng từ và giao dịch
 
-UI và API dùng chung Service. Template tự escape dữ liệu; JavaScript hiển thị lỗi bằng
-`textContent`. Endpoint ví dụ chưa có đăng nhập/phân quyền. Khi triển khai UC1 và UC2,
-phải ghép quyền Quản lý trước khi coi thao tác ghi là chức năng hoàn chỉnh.
+Các yêu cầu ghi lấy quyền ghi của SQLite khi bắt đầu bằng `BEGIN IMMEDIATE`. Lập phiếu hoặc đơn chỉ lưu chứng từ chờ. Xác nhận nhập hàng kiểm tra dòng, cập nhật tồn, ghi biến động rồi ghi trạng thái và người xác nhận. Thanh toán kiểm tra thông tin tiền, kiểm đủ tất cả các dòng, cập nhật tồn, ghi biến động rồi ghi thông tin thanh toán. Mỗi yêu cầu dùng một transaction. Nếu có lỗi ở bất kỳ bước nào, dữ liệu đã ghi trong yêu cầu được hoàn tác.
 
-## Database và transaction
+Mỗi dòng bán lưu đơn giá tại thời điểm lập. Báo cáo theo ngày thanh toán dùng số lượng và đơn giá đã lưu. Thời điểm lưu theo UTC, còn ngày giao dịch hiển thị theo UTC+7. UI và DTO giữ tiền ở dạng số thập phân chính xác.
 
-SQLite phục vụ local; cấu hình qua `OOAD_DATABASE_URL`. App không tự tạo bảng khi chạy.
-Alembic quản lý schema; database test độc lập trong thư mục tạm của pytest.
+## Truy vết
 
-Repository hiện commit cho thao tác tạo một sản phẩm. Khi triển khai thanh toán hoặc
-nhập kho, cần một transaction ở cấp nghiệp vụ cho toàn bộ đơn/phiếu, thay đổi tồn và
-lịch sử. Khi đó điều chỉnh ranh giới commit; không ghép nhiều repository tự commit
-thành một nghiệp vụ tưởng là nguyên tử.
-
-## Phạm vi tiếp theo
-
-Triển khai UC1–UC8 từng module sau khi đối chiếu đặc tả. Skeleton chưa hiện thực các
-entity còn lại, tồn theo kích cỡ, tài khoản, đơn hàng, phiếu nhập hoặc báo cáo. Thêm
-ORM, DTO, repository, service, controller, migration và test khi bắt đầu module đó.
+Tên phương thức trong Class Diagram được đối chiếu với hàm thực thi và phép chiếu dữ liệu trong [METHOD_MAP](../../../../outputs/claude_handoff/METHOD_MAP.csv). [Bảng UC và SD](../../../../outputs/claude_handoff/UC_SD_MAP.csv) liên kết đoạn đặc tả, trang sơ đồ, frame và bài kiểm thử.

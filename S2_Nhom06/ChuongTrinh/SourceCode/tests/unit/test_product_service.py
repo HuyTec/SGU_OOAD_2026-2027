@@ -13,6 +13,9 @@ class FakeProductRepository:
     def __init__(self) -> None:
         self.products: dict[str, Product] = {}
 
+    def code_exists(self, code: str) -> bool:
+        return code in self.products
+
     def get(self, code: str) -> Product | None:
         return self.products.get(code)
 
@@ -44,7 +47,7 @@ def test_duplicate_code_does_not_replace_existing_product() -> None:
     assert service.get("SP001").name == "Trầu bà"
 
 
-@pytest.mark.parametrize("price", ["-1", "NaN", "Infinity", "1.001", "1000000000000"])
+@pytest.mark.parametrize("price", ["-1", "NaN", "Infinity", "1.001", "10000000000000000"])
 def test_domain_rejects_invalid_price_without_http(price: str) -> None:
     with pytest.raises(InvalidProductError):
         ProductService(FakeProductRepository()).create(

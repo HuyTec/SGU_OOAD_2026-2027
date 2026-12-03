@@ -15,6 +15,8 @@ from ooad.models import (
     OrderItemModel,
     OrderModel,
     ProductModel,
+    ProductSizeModel,
+    ReceiptLineModel,
     StockMovementModel,
 )
 from ooad.models.enums import AccountRole, AccountStatus, MovementType, OrderStatus
@@ -37,8 +39,13 @@ def test_relationships_and_money_round_trip(session: Session) -> None:
     account = AccountModel(employee=staff, username="staff", password_hash="test-hash")
     customer = CustomerModel(full_name="Khách mẫu", phone="0910000000", address="TP.HCM")
     product = ProductModel(
-        code="SP01", name="Trầu bà", price=Decimal("150000.25"), stock_by_size={"M": 8}
+        code="SP01",
+        name="Trầu bà",
+        price=Decimal("150000.25"),
+        sizes=[ProductSizeModel(size="M", quantity=8)],
     )
+    session.add(product)
+    session.flush()
     order = OrderModel(
         customer=customer,
         creator=staff,
@@ -47,7 +54,7 @@ def test_relationships_and_money_round_trip(session: Session) -> None:
     )
     order.items.append(
         OrderItemModel(
-            product=product,
+            product_code=product.code,
             size="M",
             quantity=2,
             unit_price=Decimal("150000.25"),
@@ -59,17 +66,18 @@ def test_relationships_and_money_round_trip(session: Session) -> None:
         created_at=datetime.now(UTC),
         total_amount=Decimal("100000.00"),
         lines=[
-            {
-                "product_code": "SP01",
-                "size": "M",
-                "quantity": 1,
-                "unit_price": "100000.00",
-                "line_total": "100000.00",
-            }
+            ReceiptLineModel(
+                line_number=1,
+                product_code="SP01",
+                size="M",
+                quantity=1,
+                unit_price=Decimal("100000.00"),
+                line_total=Decimal("100000.00"),
+            )
         ],
     )
     movement = StockMovementModel(
-        product=product,
+        product_code=product.code,
         performed_by=staff,
         performed_at=datetime.now(UTC),
         size="M",
@@ -86,17 +94,17 @@ def test_relationships_and_money_round_trip(session: Session) -> None:
     assert account.role == AccountRole.EMPLOYEE
     assert account.status == AccountStatus.ACTIVE
     assert order.status == OrderStatus.PENDING
-    assert order.items[0].product is product
+    assert order.items[0].product_code == product.code
     assert order.items[0].unit_price == Decimal("150000.25")
     assert order.items[0].order is order
-    assert receipt.lines[0]["unit_price"] == "100000.00"
+    assert receipt.lines[0].unit_price == Decimal("100000.00")
     assert movement.performed_by is staff
     # Lưu đơn chờ thanh toán không tự trừ tồn kho.
-    assert product.stock_by_size == {"M": 8}
-    product.stock_by_size["M"] = 7
+    assert product.sizes[0].quantity == 8
+    product.sizes[0].quantity = 7
     session.commit()
     session.expire_all()
-    assert product.stock_by_size == {"M": 7}
+    assert product.sizes[0].quantity == 7
 
 
 def test_account_requires_existing_employee(session: Session) -> None:
@@ -131,8 +139,17 @@ def test_stock_movement_requires_source_or_adjustment_reason(
     reason: str | None,
 ) -> None:
     session.add(
+        ProductModel(
+            code="SP01",
+            name="Trầu bà",
+            price=Decimal("100"),
+            sizes=[ProductSizeModel(size="M", quantity=1)],
+        )
+    )
+    session.flush()
+    session.add(
         StockMovementModel(
-            product=ProductModel(code="SP01", name="Trầu bà", price=Decimal("100")),
+            product_code="SP01",
             performed_by=employee(),
             performed_at=datetime.now(UTC),
             size="M",

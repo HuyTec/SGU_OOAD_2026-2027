@@ -21,6 +21,7 @@ def build_engine(database_url: str) -> Engine:
 
 def _enable_sqlite_foreign_keys(connection: Connection, connection_record: object) -> None:
     """SQLite phải bật FK cho từng connection để từ chối tham chiếu không tồn tại."""
+    connection.create_function("casefold", 1, str.casefold, deterministic=True)
     cursor = connection.cursor()
     try:
         cursor.execute("PRAGMA foreign_keys=ON")

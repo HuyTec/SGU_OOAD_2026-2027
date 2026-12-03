@@ -25,7 +25,9 @@ def run_migrations_online() -> None:
     """Thực thi migration trên database được chọn trong môi trường."""
     engine = build_engine(Settings().database_url)
     try:
-        with engine.connect() as connection:
+        with engine.begin() as connection:
+            if connection.dialect.name == "sqlite":
+                connection.exec_driver_sql("BEGIN IMMEDIATE")
             context.configure(
                 connection=connection,
                 target_metadata=target_metadata,

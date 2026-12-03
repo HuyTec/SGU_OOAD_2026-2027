@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Đăng nhập{% endblock %}
+{% block body %}
+<main class="login">
+  <aside class="login-brand">
+    <div class="wordmark">mộc.</div>
+    <h1>Không gian xanh.<br>Quản lý gọn gàng.</h1>
+    <p>Ứng dụng quản lý và bán hàng<br>tại cửa hàng cây cảnh.</p>
+  </aside>
+  <section class="signin">
+    <form id="login" class="login-form">
+      <h2>Chào mừng trở lại</h2>
+      <p class="muted">Đăng nhập để bắt đầu làm việc tại cửa hàng.</p>
+      <label>Tên đăng nhập<input name="username" required autocomplete="username" placeholder="Nhập tên đăng nhập"></label>
+      <label>Mật khẩu<input type="password" name="password" required autocomplete="current-password" placeholder="Nhập mật khẩu"></label>
+      <p id="notice" role="alert" hidden></p>
+      <button class="primary">Đăng nhập</button>
+    </form>
+  </section>
+</main>
+<script type="module" src="/static/js/login.js"></script>
+{% endblock %}

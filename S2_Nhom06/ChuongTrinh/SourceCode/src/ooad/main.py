@@ -9,10 +9,11 @@ from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 from sqlalchemy.orm import sessionmaker
 
-from ooad.controllers import product_controller, web_controller
+from ooad.controllers import people, product_controller, trading, web_controller
 from ooad.core.config import Settings
 from ooad.core.database import build_engine
 from ooad.core.error_handlers import register_error_handlers
+from ooad.core.sessions import Sessions
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
@@ -30,7 +31,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     app = FastAPI(title=settings.app_name, debug=settings.debug, lifespan=lifespan)
     app.state.session_factory = sessionmaker(engine, expire_on_commit=False)
+    app.state.sessions = Sessions()
+    app.state.image_dir = settings.image_dir
     register_error_handlers(app)
+    app.include_router(people.router)
+    app.include_router(trading.router)
     app.include_router(product_controller.router)
     app.include_router(web_controller.router)
     app.mount(

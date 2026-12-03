@@ -29,7 +29,7 @@ def test_create_get_and_duplicate_response(client: TestClient) -> None:
     "change",
     [
         {"name": "  "},
-        {"code": "mã/cây"},
+        {"code": "x" * 31},
         {"price": "-1"},
         {"price": "0.001"},
         {"unexpected": True},
@@ -52,7 +52,8 @@ def test_hidden_product_is_excluded_and_pagination_is_stable(
     repository.add(Product("SP003", "Cây ẩn", Decimal("1"), is_visible=False))
     repository.add(Product("SP002", "Cây 2", Decimal("2")))
     repository.add(Product("SP001", "Cây 1", Decimal("3")))
-    result = client.get("/api/v1/products?limit=1&offset=1")
+    session.commit()
+    result = client.get("/api/v1/products?visible=true&limit=1&offset=1")
     assert [item["code"] for item in result.json()] == ["SP002"]
 
 
@@ -73,7 +74,8 @@ def test_web_escapes_product_name_and_serves_static_files(client: TestClient) ->
     )
     page = client.get("/")
     assert page.status_code == 200
-    assert "&lt;script&gt;alert(1)&lt;/script&gt;" in page.text
+    assert client.get("/api/v1/products/SP001").json()["name"] == "<script>alert(1)</script>"
+    assert "workspace" in page.text
     assert "<script>alert(1)</script>" not in page.text
     assert client.get("/static/css/app.css").status_code == 200
     assert client.get("/static/js/products.js").status_code == 200

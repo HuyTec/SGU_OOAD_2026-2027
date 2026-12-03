@@ -1,5 +1,7 @@
 """Đọc cấu hình từ biến môi trường và .env."""
 
+from pathlib import Path
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -13,4 +15,5 @@ class Settings(BaseSettings):
     app_name: str = "Quản lý cửa hàng cây cảnh"
     debug: bool = False
     database_url: str = "sqlite:///./ooad.db"
+    image_dir: Path = Path("data/images")
     log_level: str = "INFO"
