@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ app_name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/app.css') }}">
+    <script src="{{ url_for('static', path='/js/products.js') }}" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Cửa hàng cây cảnh</a>
+      <nav aria-label="Điều hướng chính"><a href="/docs">Tài liệu API</a></nav>
+    </header>
+    <main>{% block content %}{% endblock %}</main>
+    <footer>SGU · Phân tích và thiết kế hướng đối tượng</footer>
+  </body>
+</html>

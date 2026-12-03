@@ -1,0 +1,37 @@
+# Moi truong Python va cau hinh rieng
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Bytecode, cache va ket qua kiem tra
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Database SQLite local
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Build va metadata cai dat
+build/
+dist/
+*.egg-info/
+
+# Tep tam cua editor va he dieu hanh
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

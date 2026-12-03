@@ -1,0 +1,32 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #1e3026; background: #f5f7f2; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #226542; text-underline-offset: 4px; }
+.site-header, main, footer { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+.site-header { display: flex; justify-content: space-between; gap: 24px; align-items: center; min-height: 84px; border-bottom: 1px solid #d5dfd2; }
+.brand { font-weight: 750; text-decoration: none; font-size: 1.1rem; }
+.intro { padding: 46px 0 26px; }
+.eyebrow { font-weight: 650; color: #456b4e; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.15; letter-spacing: -.035em; margin: 12px 0 18px; }
+h2 { font-size: 1.15rem; margin: 0 0 24px; }
+p { line-height: 1.6; }
+.workspace { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; align-items: start; }
+.panel { background: #fff; padding: 28px; border: 1px solid #d5dfd2; border-radius: 12px; }
+.panel-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.panel-heading span, .hint { font-size: .85rem; color: #58655b; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 15px 10px; border-bottom: 1px solid #e4e9e1; }
+th { font-size: .85rem; color: #58655b; }
+td:last-child, th:last-child { text-align: right; white-space: nowrap; }
+.empty-state { padding: 28px 0; color: #58655b; }
+label { display: block; font-size: .9rem; font-weight: 650; margin: 20px 0 8px; }
+input, button { font: inherit; min-height: 44px; width: 100%; border-radius: 6px; }
+input { border: 1px solid #96a99b; padding: 10px 12px; background: #fff; color: inherit; }
+button { border: 0; padding: 12px 18px; background: #226542; color: #fff; font-weight: 650; margin-top: 24px; cursor: pointer; }
+button:hover { background: #174d31; }
+button:disabled { opacity: .65; cursor: wait; }
+:focus-visible { outline: 3px solid #a67516; outline-offset: 3px; }
+#form-message { min-height: 24px; color: #9b2525; overflow-wrap: anywhere; }
+footer { padding: 36px 0; font-size: .85rem; color: #58655b; }
+@media (max-width: 760px) { .workspace { grid-template-columns: 1fr; } .panel { padding: 20px; } .panel-heading { flex-wrap: wrap; } .site-header { gap: 12px; } }

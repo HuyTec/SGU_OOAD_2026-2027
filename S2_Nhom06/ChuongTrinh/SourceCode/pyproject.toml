@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sgu-ooad"
+version = "0.1.0"
+description = "Website quản lý cửa hàng cây cảnh — skeleton OOAD"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.34,<1",
+    "pydantic-settings>=2.8,<3",
+    "sqlalchemy>=2.0.38,<3",
+    "alembic>=1.15,<2",
+    "jinja2>=3.1.6,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx2>=2.17,<3",
+    "pytest>=8.3,<10",
+    "pytest-cov>=6,<8",
+    "ruff>=0.11,<1",
+    "mypy>=1.15,<2",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ooad"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["agents/skills"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src/ooad"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["integration: kiểm tra HTTP và cơ sở dữ liệu"]
+
+[tool.coverage.run]
+source = ["ooad"]
+
+[tool.coverage.report]
+show_missing = true

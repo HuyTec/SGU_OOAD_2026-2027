@@ -1,0 +1,4 @@
+OOAD_APP_NAME=Quản lý cửa hàng cây cảnh
+OOAD_DEBUG=false
+OOAD_DATABASE_URL=sqlite:///./ooad.db
+OOAD_LOG_LEVEL=INFO
