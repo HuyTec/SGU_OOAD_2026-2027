@@ -70,15 +70,16 @@ export async function documents(kind, params = {}) {
         value: params.end,
       }),
     );
-  const bar = filters(fields, (v) => documents(kind, v));
-  if (sale ? !manager : manager)
-    bar.append(
+  const bar = filters(
+    fields,
+    (v) => documents(kind, v),
+    (sale ? !manager : manager) &&
       action(
         sale ? "Lập đơn hàng" : "Lập phiếu nhập",
         () => (sale ? saleDraft() : receiptDraft()),
         "primary",
       ),
-    );
+  );
   show(
     setting.title,
     bar,
@@ -235,6 +236,11 @@ function payment(d, back) {
     content,
   );
 }
+function draftTotal(amount) {
+  const row = el("div", null, "draft-total");
+  row.append(el("b", "Tổng giá trị"), amount);
+  return row;
+}
 async function receiptDraft() {
   const catalog = await api("/products"),
     lines = [];
@@ -250,10 +256,13 @@ async function receiptDraft() {
   function changeProduct() {
     const p = catalog.find((x) => x.code === product.querySelector("select").value);
     sizeSelect.replaceChildren();
-    for (const name of Object.keys(p?.stock_by_size || {})) {
-      const opt = el("option", name);
-      opt.value = name;
-      sizeSelect.append(opt);
+    const sizes = Object.keys(p?.stock_by_size || {});
+    sizeSelect.disabled = sizes.length === 0;
+    add.querySelector("[type=submit]").disabled = sizeSelect.disabled;
+    if (sizeSelect.disabled) {
+      sizeSelect.add(new Option(p ? "Sản phẩm chưa có kích cỡ" : "Chọn sản phẩm trước", ""));
+    } else {
+      for (const name of sizes) sizeSelect.add(new Option(name, name));
     }
   }
   product.querySelector("select").addEventListener("change", changeProduct);
@@ -321,6 +330,7 @@ async function receiptDraft() {
     "filters",
   );
   add.className = "receipt-line";
+  changeProduct();
   const save = async () => {
     if (!lines.length) throw new Error("Phiếu nhập cần ít nhất một dòng hàng.");
     const d = await api("/receipts", "POST", {
@@ -329,14 +339,12 @@ async function receiptDraft() {
     await documentDetail("receipts", d.id);
     notice("Lập phiếu nhập thành công.");
   };
-  const footer = el("div", null, "receipt-total");
-  footer.append(el("b", "Tổng giá trị"), total);
   show(
     "Lập phiếu nhập",
     panel(add),
     panel(
       list,
-      footer,
+      draftTotal(total),
       buttons(
         action("Hủy", () => documents("receipts")),
         action("Lưu phiếu", save, "primary"),
@@ -350,7 +358,7 @@ async function saleDraft() {
     lines = [];
   let customer = null;
   const selected = el("p", "Chưa chọn khách hàng.", "muted"),
-    draftList = el("div"),
+    draftList = el("div", null, "cart-lines"),
     total = el("strong"),
     items = el("div", null, "tiles"),
     find = field("search", "Tìm sản phẩm", {
@@ -402,7 +410,7 @@ async function saleDraft() {
   function refresh() {
     draftList.replaceChildren(
       table(
-        ["Sản phẩm", "Cỡ", "SL", "Đơn giá", "Thành tiền", ""],
+        ["Sản phẩm", "Cỡ", "Số lượng", "Đơn giá", "Thành tiền", ""],
         lines.map((l, i) => [
           l.name,
           l.size,
@@ -491,8 +499,9 @@ async function saleDraft() {
   find.querySelector("input").addEventListener("input", renderCatalog);
   renderCatalog();
   const cart = panel(el("h2", "Đơn hàng mới"));
-  cart.append(selected, action("Chọn khách hàng", selectCustomer));
-  cart.append(draftList, details([["Tổng giá trị", ""]]), total);
+  const customerRow = el("div", null, "customer-row");
+  customerRow.append(selected, action("Chọn khách hàng", selectCustomer));
+  cart.append(customerRow, draftList, draftTotal(total));
   cart.append(
     buttons(
       action("Hủy", () => documents("orders")),

@@ -248,7 +248,10 @@ async function relay(route) {
     await msg("Quận 8");
     await nav("Nhập hàng");
     await click("Lập phiếu nhập");
+    assert(await label("Kích cỡ").isDisabled());
+    assert(await btn("Thêm dòng").isDisabled());
     await label("Sản phẩm").selectOption("SP-BR");
+    assert(await label("Kích cỡ").isEnabled());
     await fill("Số lượng", "11");
     await click("Hủy");
     await heading("Nhập hàng");
@@ -367,6 +370,16 @@ async function relay(route) {
     }
     await msg("KH001 · Khách thử");
     await capture("pos-1366x768.png");
+    for (const width of [320, 390, 900]) {
+      await page.setViewportSize({ width, height: 768 });
+      await fit();
+      const remove = btn("Bỏ");
+      await remove.scrollIntoViewIfNeeded();
+      const bounds = await remove.boundingBox();
+      assert(bounds && bounds.x >= 0 && bounds.x + bounds.width <= width);
+      assert.equal(await page.locator(".draft-total strong").innerText(), "450.000,75 ₫");
+    }
+    await page.setViewportSize({ width: 1366, height: 768 });
     assert.equal(
       await page
         .getByRole("cell", {

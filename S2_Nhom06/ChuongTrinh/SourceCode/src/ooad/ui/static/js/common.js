@@ -157,6 +157,7 @@ export function table(headers, rows, empty = "Không có kết quả phù hợp.
     const tr = b.insertRow();
     for (const value of values) {
       const cell = tr.insertCell();
+      cell.dataset.label = headers[cell.cellIndex];
       if (value instanceof Node) cell.append(value);
       else cell.textContent = value ?? "—";
     }
@@ -185,7 +186,10 @@ export function modal(title, ...nodes) {
     msg = el("p", null, "notice");
   msg.hidden = true;
   msg.setAttribute("role", "alert");
-  body.replaceChildren(el("h2", title), msg, ...nodes);
+  const heading = el("h2", title);
+  heading.id = "modal-title";
+  d.setAttribute("aria-labelledby", heading.id);
+  body.replaceChildren(heading, msg, ...nodes);
   if (!d.open) d.showModal();
   return d;
 }
@@ -208,9 +212,13 @@ export function confirmAction(title, run) {
     ),
   );
 }
-export function filters(fields, run) {
+export function filters(fields, run, create = null) {
   const f = form(fields, run, "Tìm kiếm", null, "filters");
-  f.className = "filters";
+  f.className = "filter-form";
+  if (create) {
+    f.querySelector("[type=submit]").classList.remove("primary");
+    f.querySelector(".actions").append(create);
+  }
   return panel(f);
 }
 export function query(values) {

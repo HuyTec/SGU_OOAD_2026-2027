@@ -32,8 +32,8 @@ export async function products(params = {}) {
       }),
     ],
     (v) => products(v),
+    manager && action("Thêm sản phẩm", () => productForm(), "primary"),
   );
-  if (manager) finder.append(action("Thêm sản phẩm", () => productForm(), "primary"));
   show(
     "Sản phẩm",
     finder,
@@ -140,7 +140,7 @@ function productForm(p = null, params = {}) {
   }
   if (p) fields[0].querySelector("input").disabled = true;
   const sizes = el("div"),
-    list = el("div");
+    list = el("div", null, "size-list");
   sizes.append(el("h3", "Kích cỡ"), list);
   function addSize(value = "") {
     const row = el("div", null, "row");

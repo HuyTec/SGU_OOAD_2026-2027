@@ -86,6 +86,7 @@ button:disabled {
 
 button:focus-visible,
 a:focus-visible,
+summary:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
@@ -147,6 +148,8 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
+  overflow-wrap: anywhere;
   border-bottom: 1px solid var(--border);
 }
 
@@ -158,17 +161,38 @@ header small {
 header details {
   text-align: right;
   position: relative;
+  flex: 0 1 auto;
+  max-width: 45%;
+  min-width: 0;
 }
 
 header summary {
   list-style: none;
   cursor: pointer;
+  padding-right: 17px;
+}
+
+header summary::after {
+  content: "";
+  position: absolute;
+  right: 2px;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  border: solid var(--green);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+header details[open] summary::after {
+  transform: rotate(225deg);
 }
 
 header details button {
   position: absolute;
   z-index: 2;
   right: 0;
+  top: calc(100% + 6px);
   white-space: nowrap;
 }
 
@@ -179,6 +203,7 @@ header details button {
 }
 
 .panel {
+  min-width: 0;
   padding: 24px;
   border-radius: 9px;
   margin: 0 0 18px;
@@ -188,6 +213,7 @@ header details button {
 .panel h2,
 .panel h3 {
   margin-bottom: 14px;
+  overflow-wrap: anywhere;
 }
 
 .row,
@@ -204,13 +230,25 @@ header details button {
   margin-top: 20px;
 }
 
-.filters {
-  margin-bottom: 0;
+.filter-form {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-form > .filters {
+  flex: 1 1 max-content;
+  min-width: 0;
+}
+
+.filter-form > .actions {
+  margin: 0;
 }
 
 .filters label {
-  min-width: 145px;
-  flex: 1;
+  min-width: 0;
+  flex: 1 1 145px;
 }
 
 .grid {
@@ -219,9 +257,13 @@ header details button {
   gap: 18px 22px;
 }
 
+.grid > :only-child {
+  grid-column: 1 / -1;
+}
+
 .split {
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   gap: 18px;
   align-items: start;
 }
@@ -230,6 +272,7 @@ header details button {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
+  margin-top: 12px;
 }
 
 .tile {
@@ -238,6 +281,8 @@ header details button {
   text-align: left;
   padding: 14px;
   color: inherit;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .tile b {
@@ -249,6 +294,7 @@ label {
   gap: 7px;
   font-size: 13px;
   font-weight: 600;
+  min-width: 0;
 }
 
 input,
@@ -281,8 +327,15 @@ input[type="checkbox"] {
   gap: 8px;
 }
 
-input:disabled {
+input:disabled,
+select:disabled {
   background: #f3f5f2;
+}
+
+.size-list:not(:empty) {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 12px;
 }
 
 .scroll {
@@ -397,6 +450,11 @@ dialog::backdrop {
 
 dialog h2 {
   margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+
+#modal-body > button {
+  margin: 12px 8px 0 0;
 }
 
 .login {
@@ -469,8 +527,12 @@ dialog h2 {
   .panel {
     padding: 14px;
   }
+}
+
+@media (max-width: 1050px) {
   .split {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
   }
 }
 
@@ -488,6 +550,7 @@ dialog h2 {
   .sidebar nav {
     display: flex;
     overflow: auto;
+    position: relative;
     gap: 3px;
   }
   .sidebar nav a {
@@ -518,6 +581,12 @@ dialog h2 {
   header {
     padding: 14px;
   }
+  header h1 {
+    font-size: 21px;
+  }
+  .filter-form > .actions {
+    justify-content: flex-start;
+  }
 }
 
 .receipt-line {
@@ -534,15 +603,79 @@ dialog h2 {
   margin: 0;
 }
 
-.receipt-total {
+.customer-row,
+.draft-total {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
-  margin: 32px 0 12px;
+  gap: 10px;
+  overflow-wrap: anywhere;
 }
 
-.receipt-total strong {
+.customer-row {
+  margin-bottom: 16px;
+}
+
+.draft-total {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.draft-total strong {
   font-size: 20px;
   color: var(--green);
+}
+
+.cart-lines {
+  container-type: inline-size;
+}
+
+@container (max-width: 32rem) {
+  .cart-lines .data,
+  .cart-lines tbody {
+    display: block;
+  }
+  .cart-lines thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .cart-lines tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 10px 16px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+  }
+  .cart-lines tr + tr {
+    margin-top: 8px;
+  }
+  .cart-lines td {
+    padding: 0;
+    border: 0;
+    overflow-wrap: anywhere;
+  }
+  .cart-lines td:first-child {
+    font-weight: 700;
+  }
+  .cart-lines td:last-child {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .cart-lines td:not(:first-child):not(:last-child)::before {
+    content: attr(data-label) / "";
+    display: block;
+    margin-bottom: 3px;
+    font-size: 12px;
+    color: var(--gray);
+  }
 }
 
 @media (max-width: 850px) {

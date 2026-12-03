@@ -38,18 +38,16 @@ export async function customers(q = "") {
         }),
       ],
       (v) => customers(v.q),
+      action(
+        "Thêm khách hàng",
+        () =>
+          customerForm(null, async () => {
+            await customers();
+            notice("Đã lưu hồ sơ khách hàng.");
+          }),
+        "primary",
+      ),
     );
-  toolbar.append(
-    action(
-      "Thêm khách hàng",
-      () =>
-        customerForm(null, async () => {
-          await customers();
-          notice("Đã lưu hồ sơ khách hàng.");
-        }),
-      "primary",
-    ),
-  );
   show(
     "Khách hàng",
     toolbar,
@@ -166,8 +164,8 @@ export async function employees(q = "", status = "DangHoatDong") {
       }),
     ],
     (v) => employees(v.q, v.status),
+    action("Thêm nhân viên", () => employeeForm(), "primary"),
   );
-  bar.append(action("Thêm nhân viên", () => employeeForm(), "primary"));
   show(
     "Nhân viên",
     bar,
