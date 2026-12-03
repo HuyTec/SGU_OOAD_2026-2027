@@ -1,0 +1,82 @@
+{
+  "BaoCao_Docs.txt": {
+    "bytes": 177986,
+    "sha256": "b9f8cc94fc6274b8eefedf824152a3837b6331db8246f198833228a1c8a46d2b"
+  },
+  "Figma_Desktop_Export.zip": {
+    "bytes": 6940626,
+    "sha256": "9906088d6fe5ace7e02c89f2e7ee52d8a9bbc510d9be174bb0fe8da10ed1305f"
+  },
+  "Figma_Export_Manifest.json": {
+    "bytes": 15916,
+    "sha256": "cc08fa680c16e75fd2c0885d39e38c40ddc101e3db489929fe2f185722a0b52f"
+  },
+  "Figma_Frame_Snapshot.json": {
+    "bytes": 5018,
+    "sha256": "e4e9104362e73ca0dfef7d93c42cfa6f4ad9ddcda7423af8c35cd76563750d63"
+  },
+  "HopDong_Lop_PhuongThuc.json": {
+    "bytes": 6722,
+    "sha256": "4ebc9f6750b011a1ee406198704863c37fda9c83a6992eef3067f24db111b148"
+  },
+  "HopDong_RDM.json": {
+    "bytes": 8563,
+    "sha256": "e14aed6e5c48d4224b9e6fee65c5fa8896b8f0f0a5f46e29321e76f3ab798f17"
+  },
+  "HopDong_SD.json": {
+    "bytes": 56408,
+    "sha256": "a4cf69f82d8a309b02b63cc5285480bbe174c354b39e5fa7c383ba71099a057d"
+  },
+  "HopDong_UseCase.json": {
+    "bytes": 55212,
+    "sha256": "0d0d144567c4a877f0ecb198015ef706443bd6cd48185a046a22337cf1de97ed"
+  },
+  "MaNguon_HienTai.txt": {
+    "bytes": 31462,
+    "sha256": "246e939a2cf401898a2d0eeab610f2d2285fedcb2ef759450627b11f2d68ad08"
+  },
+  "Nguon.json": {
+    "bytes": 439,
+    "sha256": "a0dc079d795e67bd7e90eb836de8038fe6a30bf8740d1552384533793272a8bd"
+  },
+  "ORM_HienTai.json": {
+    "bytes": 33499,
+    "sha256": "f2cdcbc7539d4ab31b1f56a7ed8cd31b6a16efd1d50b69f6e72033e4ff1bb55a"
+  },
+  "pending_prototype_TODO.md": {
+    "bytes": 2079,
+    "sha256": "59096343bb758fe14ff60d56ec7ba143b52d74473b5e0dc5ec091d634b81c38d"
+  },
+  "PhuongThuc_Code_HienTai.json": {
+    "bytes": 2859,
+    "sha256": "a3e234bc76f2792257d347a56842a5c009ca651dcda68e2a1f72111506f10952"
+  },
+  "QuyTac_SD.docx": {
+    "bytes": 22219,
+    "sha256": "47d5b9b5ab163a64abd2fda943aa7c7babe0321a2c728790bed5f9b668ded6e3"
+  },
+  "QuyTac_SD.txt": {
+    "bytes": 10168,
+    "sha256": "0d6983ee937fce30e104029398f8a19955d97e6a1e31f90f7e87a841f3ab82e6"
+  },
+  "RESUME.md": {
+    "bytes": 3660,
+    "sha256": "375b54a30a12be9976d5832d5acd33f227c06c165cecefc4adf6765b5909c4b7"
+  },
+  "SoDo.drawio": {
+    "bytes": 958996,
+    "sha256": "691b60b5ffb008bf03d60992baecef70f50977c93a3838f5eec6f19e90df7cc3"
+  },
+  "SoDo_TrichXuat.json": {
+    "bytes": 351954,
+    "sha256": "13063f85cf7406a3395b816c3d922ba97c2ade1c79c6087f8f7f24af095a1f5b"
+  },
+  "SoDo_TrichXuat.txt": {
+    "bytes": 72537,
+    "sha256": "d7ae6e0890e038e0301f3ca98284e2334a88a9efe7e23b1af40ac28efe4b542b"
+  },
+  "source_audit.md": {
+    "bytes": 17502,
+    "sha256": "156ce64e66ab89e0a681a72005f2a428acab43558dd4bc6d4ae5ee027e5ce0e3"
+  }
+}

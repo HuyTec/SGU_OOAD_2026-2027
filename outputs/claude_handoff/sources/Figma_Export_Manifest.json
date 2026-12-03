@@ -1,0 +1,812 @@
+{
+  "original_filename": "Mộc • Quản lý cửa hàng cây cảnh — Desktop UC1–UC8 (1).zip",
+  "sha256": "9906088d6fe5ace7e02c89f2e7ee52d8a9bbc510d9be174bb0fe8da10ed1305f",
+  "screenshots": [
+    {
+      "name": "Button/danger.png",
+      "width": 164,
+      "height": 44
+    },
+    {
+      "name": "Button/ghost.png",
+      "width": 164,
+      "height": 44
+    },
+    {
+      "name": "Button/primary.png",
+      "width": 164,
+      "height": 44
+    },
+    {
+      "name": "Button/secondary.png",
+      "width": 164,
+      "height": 44
+    },
+    {
+      "name": "Dialog/Confirmation.png",
+      "width": 560,
+      "height": 300
+    },
+    {
+      "name": "Empty/NoResults.png",
+      "width": 1128,
+      "height": 280
+    },
+    {
+      "name": "Header/Employee.png",
+      "width": 1224,
+      "height": 84
+    },
+    {
+      "name": "Header/Manager.png",
+      "width": 1224,
+      "height": 84
+    },
+    {
+      "name": "Input/Default.png",
+      "width": 320,
+      "height": 80
+    },
+    {
+      "name": "Navigation/Active.png",
+      "width": 184,
+      "height": 48
+    },
+    {
+      "name": "Navigation/Default.png",
+      "width": 184,
+      "height": 48
+    },
+    {
+      "name": "Notice/Error.png",
+      "width": 1128,
+      "height": 52
+    },
+    {
+      "name": "Notice/Info.png",
+      "width": 1128,
+      "height": 52
+    },
+    {
+      "name": "Product/POS.png",
+      "width": 300,
+      "height": 144
+    },
+    {
+      "name": "Select/Default.png",
+      "width": 248,
+      "height": 80
+    },
+    {
+      "name": "Sidebar/Bán hàng và đơn hàng.png",
+      "width": 216,
+      "height": 784
+    },
+    {
+      "name": "Sidebar/Employee/0.png",
+      "width": 216,
+      "height": 868
+    },
+    {
+      "name": "Sidebar/Employee/1.png",
+      "width": 216,
+      "height": 868
+    },
+    {
+      "name": "Sidebar/Employee/3.png",
+      "width": 216,
+      "height": 868
+    },
+    {
+      "name": "Sidebar/Employee/4.png",
+      "width": 216,
+      "height": 868
+    },
+    {
+      "name": "Sidebar/Khách hàng.png",
+      "width": 216,
+      "height": 784
+    },
+    {
+      "name": "Sidebar/Nhân viên.png",
+      "width": 216,
+      "height": 784
+    },
+    {
+      "name": "Sidebar/Nhập hàng.png",
+      "width": 216,
+      "height": 784
+    },
+    {
+      "name": "Sidebar/Sản phẩm.png",
+      "width": 216,
+      "height": 784
+    },
+    {
+      "name": "Sidebar/Thống kê và báo cáo.png",
+      "width": 216,
+      "height": 784
+    },
+    {
+      "name": "Sidebar/Tồn kho.png",
+      "width": 216,
+      "height": 784
+    },
+    {
+      "name": "Status/cancelled.png",
+      "width": 144,
+      "height": 30
+    },
+    {
+      "name": "Status/neutral.png",
+      "width": 144,
+      "height": 30
+    },
+    {
+      "name": "Status/pending.png",
+      "width": 144,
+      "height": 30
+    },
+    {
+      "name": "Status/success.png",
+      "width": 144,
+      "height": 30
+    },
+    {
+      "name": "Table/InventoryHeader.png",
+      "width": 1128,
+      "height": 48
+    },
+    {
+      "name": "Table/InventoryRow.png",
+      "width": 1128,
+      "height": 60
+    },
+    {
+      "name": "Table/row.png",
+      "width": 1128,
+      "height": 60
+    },
+    {
+      "name": "Table/tablehead.png",
+      "width": 1128,
+      "height": 48
+    },
+    {
+      "name": "UC1_DangNhap.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC1_DangNhapNhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC1_DaNhap.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC1_NgungHoatDong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC1_SaiThongTin.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC1_ThieuDuLieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_ChiTiet.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_ChiTiet_NhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_ChiTietAn.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_ChiTietMoi.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_DanhSach.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_DanhSach_NhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_KhongKetQua.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_LoiDuLieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_SauAn.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_SauThem.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_Sua.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_ThanhCong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_Them.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_XacNhanAn.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_XacNhanKhoiPhuc.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_ChiTiet.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_ChiTiet_NhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_DanhSach.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_DanhSach_NhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_KhongKetQua.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_LoiDuLieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_SauThem.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_SauThem_NhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_Sua.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_ThanhCong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_Them.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_Them_NhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.1_LoiNhapLieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.1_ThanhCong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.1_ThemNhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.1_TrungTenDangNhap.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_DaKichHoat.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_DaVoHieuHoa.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_TrungTrangThai.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_XacNhanDoiTrangThai.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_XacNhanKichHoat.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_KhongThayDoi.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_KhongThayDoiNV004.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_KhongTimThay.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_LoiDuLieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_SuaNV004.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_SuaThongTin.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_ThanhCong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_ChiTiet.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_ChiTietVoHieuHoa.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_DanhSachTrong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_KhongKetQua.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_SauKichHoat.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_SauThem.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_SauVoHieuHoa.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_TatCa.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_TraCuu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_VoHieuHoa.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.1_DaThemDong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.1_LapPhieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.1_LoiDuLieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.2_DaXacNhan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.2_XacNhanNhapHang.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.3_DaHuy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.3_XacNhanHuy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_ChiTiet.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_ChiTiet_NhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_DanhSach.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_DanhSach_NhanVien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_KhongKetQua.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_SauHuy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_SauXacNhan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_ChonKhachHang.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_ChonKichCo.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_ChonThemKimTien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_ChonTrauBa.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_Desktop1366x768.png",
+      "width": 1366,
+      "height": 768
+    },
+    {
+      "name": "UC6.1_GioHang.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_GopDong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_LapDon.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_MotDong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_ThieuKhachHang.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_ThieuTon.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_ChuaXacNhanNhanTien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_ChuyenKhoan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_DaThanhToan300.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_DaThanhToan540.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_DaThanhToanChuyenKhoan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_ThanhToan300.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_ThanhToan540.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_ThieuTien.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_ThieuTon.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_XacNhanThanhToan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_ChiTiet.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_ChiTiet_QuanLy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_DanhSach.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_DanhSach_QuanLy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_DaThanhToan_QuanLy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_Don300.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_Don540.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_KhongKetQua.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_SauHuy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_SauThanhToan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_SauThanhToan_QuanLy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.4_DaHuy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.4_DaHuy_QuanLy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.4_XacNhanHuy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.4_XacNhanHuy_QuanLy.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6_DaThanhToan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.1_CanhBao.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.1_HetHang.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.1_KhongKetQua.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.1_TraCuu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_DieuChinh.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_KhongThayDoi.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_LoiDuLieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_SauDieuChinh.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_ThanhCong.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_XacNhan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.1_DoanhThu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.2_SanPham.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.2_TangDan.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.3_TonKho.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.4_KhachHang.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8_KhongCoDuLieu.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8_LoiKhoangNgay.png",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "limitations": "PNG export verifies appearance; it does not preserve editable layers or prototype reactions."
+}

@@ -1,0 +1,72 @@
+﻿SourceTable,SourceColumn,SourceSQLType,SourceKeyMarks,SourceLocation,ORMFileSymbol,DTOField,UIField,ConstraintTest,Status
+TaiKhoan,maTaiKhoan,BIGINT,PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+TaiKhoan,maNhanVien,BIGINT,"FK, UQ",Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+TaiKhoan,tenDangNhap,VARCHAR(100),UQ,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+TaiKhoan,matKhau,VARCHAR(255),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+TaiKhoan,vaiTro,VARCHAR(20),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+TaiKhoan,trangThai,VARCHAR(20),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+NhanVien,maNhanVien,BIGINT,PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+NhanVien,hoTen,VARCHAR(150),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+NhanVien,soDienThoai,VARCHAR(20),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+NhanVien,email,VARCHAR(254),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+NhanVien,chucVu,VARCHAR(100),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+NhanVien,ngayVaoLam,DATE,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+PhieuNhap,maPhieuNhap,BIGINT,PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+PhieuNhap,maNguoiLap,BIGINT,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+PhieuNhap,ngayLap,DATETIME,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+PhieuNhap,trangThai,VARCHAR(20),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+PhieuNhap,tongGiaTri,"DECIMAL(18,2)",,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+PhieuNhap,maNguoiXacNhan,BIGINT NULL,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+PhieuNhap,thoiDiemXacNhan,DATETIME NULL,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietPhieuNhap,maPhieuNhap,BIGINT,"PK, FK",Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietPhieuNhap,soDong,INT,PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietPhieuNhap,maSanPham,VARCHAR(30),FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietPhieuNhap,kichCo,VARCHAR(50),FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietPhieuNhap,soLuong,INT,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietPhieuNhap,donGiaNhap,"DECIMAL(18,2)",,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietPhieuNhap,thanhTien,"DECIMAL(18,2)",,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+KhachHang,maKhachHang,BIGINT,PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+KhachHang,hoTen,VARCHAR(150),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+KhachHang,soDienThoai,VARCHAR(20),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+KhachHang,diaChi,VARCHAR(255),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,maDonHang,BIGINT,PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,maKhachHang,BIGINT,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,maNguoiLap,BIGINT,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,thoiDiemLap,DATETIME,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,trangThai,VARCHAR(20),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,tongTien,"DECIMAL(18,2)",,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,phuongThucThanhToan,VARCHAR(20) NULL,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,soTienNhan,"DECIMAL(18,2) NULL",,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,maNguoiThanhToan,BIGINT NULL,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,thoiDiemThanhToan,DATETIME NULL,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,maNguoiHuy,BIGINT NULL,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+DonHang,thoiDiemHuy,DATETIME NULL,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietDonHang,maDonHang,BIGINT,"PK, FK",Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietDonHang,maSanPham,VARCHAR(30),"PK, FK",Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietDonHang,kichCo,VARCHAR(50),"PK, FK",Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietDonHang,soLuong,INT,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietDonHang,donGiaBan,"DECIMAL(18,2)",,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+ChiTietDonHang,thanhTien,"DECIMAL(18,2)",,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,maSanPham,VARCHAR(30),PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,tenSanPham,VARCHAR(150),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,loaiSanPham,VARCHAR(100),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,donViTinh,VARCHAR(30),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,giaBan,"DECIMAL(18,2)",,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,moTa,TEXT,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,hinhAnh,VARCHAR(500),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,hienThi,BOOLEAN,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPham,nguongCanhBao,INT DEFAULT 5,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPhamKichCo,maSanPham,VARCHAR(30),"PK, FK",Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPhamKichCo,kichCo,VARCHAR(50),PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+SanPhamKichCo,soLuongTon,INT,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,maBienDong,BIGINT,PK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,maSanPham,VARCHAR(30),FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,kichCo,VARCHAR(50),FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,loaiBienDong,VARCHAR(20),,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,soLuongTruoc,INT,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,soLuongSau,INT,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,lyDo,VARCHAR(500) NULL,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,maNguoiThucHien,BIGINT,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,thoiDiem,DATETIME,,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,maPhieuNhap,BIGINT NULL,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION
+LichSuTonKho,maDonHang,BIGINT NULL,FK,Drawio page 40; Docs 3.4,,,,,NEEDS_RECONCILIATION

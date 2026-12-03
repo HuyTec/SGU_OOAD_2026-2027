@@ -1,0 +1,107 @@
+Đồ án chương 4: Xây dựng Sequence Diagram cho các Use Case
+Mục tiêu
+Xây dựng Sequence Diagram cho từng Use Case đã được xác định và đặc tả ở các bước trước.
+Sequence Diagram phải mô tả trình tự tương tác giữa Actor và các đối tượng bên trong hệ thống để thực hiện một Use Case. Qua đó, biểu đồ làm rõ cách hệ thống tiếp nhận yêu cầu, điều phối xử lý nghiệp vụ, truy xuất hoặc cập nhật thông tin và trả kết quả cho Actor.
+Trong đồ án này, Sequence Diagram được xây dựng ở mức phân tích theo mô hình 
+Boundary–Control–Entity (BCE)
+. Đây là bước trung gian giữa đặc tả Use Case và Class Diagram, giúp phân rã chức năng thành các đối tượng có trách nhiệm cụ thể trước khi thiết kế lớp chi tiết.
+Phạm vi biểu đồ
+Xây dựng Sequence Diagram cho từng Use Case đã xác định trong Use Case Diagram và đặc tả Use Case.
+Mỗi biểu đồ phải tương ứng với một Use Case cụ thể, có tên thống nhất với Use Case đã đặc tả.
+Biểu đồ phải thể hiện luồng tương tác giữa Actor và các đối tượng tham gia thực hiện Use Case.
+Phải thể hiện được luồng chính và các luồng thay thế hoặc ngoại lệ quan trọng trong đặc tả Use Case.
+Đối với các luồng có điều kiện hoặc lặp lại, sử dụng các khung tương tác phù hợp để biểu diễn.
+Các đối tượng và thông điệp phải phù hợp với nghiệp vụ, không mâu thuẫn với đặc tả Use Case.
+Mô hình đối tượng BCE
+Các đối tượng tham gia Sequence Diagram được xác định dựa trên ba nhóm trách nhiệm sau:
+Boundary (đối tượng giao tiếp)
+Đại diện cho điểm giao tiếp giữa Actor và hệ thống, chẳng hạn giao diện màn hình, biểu mẫu hoặc giao diện lập trình ứng dụng (API) khi phù hợp với phạm vi đề tài.
+Trách nhiệm chính:
+Tiếp nhận dữ liệu và thao tác do Actor cung cấp.
+Chuyển yêu cầu đến đối tượng điều khiển.
+Hiển thị kết quả, thông báo hoặc phản hồi cho Actor.
+Boundary không nên đảm nhận các xử lý nghiệp vụ phức tạp.
+Control (đối tượng điều khiển)
+Điều phối luồng xử lý của Use Case và kết nối các đối tượng cần thiết để hoàn thành chức năng.
+Trách nhiệm chính:
+Tiếp nhận yêu cầu từ Boundary.
+Điều phối các bước xử lý theo đặc tả Use Case.
+Thực hiện hoặc gọi các bước kiểm tra điều kiện nghiệp vụ.
+Yêu cầu Entity cung cấp hoặc cập nhật thông tin.
+Điều phối việc tạo kết quả nghiệp vụ và trả kết quả về Boundary.
+Control không nên trực tiếp đảm nhận toàn bộ trách nhiệm quản lý dữ liệu của các đối tượng nghiệp vụ.
+Entity (đối tượng nghiệp vụ)
+Đại diện cho các đối tượng hoặc thông tin thuộc lĩnh vực nghiệp vụ của hệ thống, chẳng hạn Độc giả, Sách, Phiếu mượn, Đơn hàng, Sản phẩm hoặc Hóa đơn.
+Trách nhiệm chính:
+Cung cấp thông tin nghiệp vụ cần thiết.
+Thực hiện các thao tác nghiệp vụ gắn với đối tượng khi phù hợp.
+Thay đổi trạng thái hoặc thông tin của đối tượng theo yêu cầu xử lý.
+Entity không nên đảm nhận vai trò giao tiếp trực tiếp với Actor hoặc điều phối toàn bộ Use Case.
+Ở mức BCE, Entity là đối tượng nghiệp vụ, không đồng nghĩa với bảng dữ liệu hay hệ quản trị cơ sở dữ liệu.
+Sinh viên cần xác định các đối tượng phù hợp với từng Use Case. Không bắt buộc mỗi biểu đồ phải có đúng một đối tượng thuộc mỗi nhóm; số lượng đối tượng phụ thuộc vào nghiệp vụ và trách nhiệm cần thể hiện.
+Mức độ chi tiết
+Sequence Diagram được xây dựng ở mức phân tích theo BCE, do đó:
+Phải chỉ ra được các đối tượng tham gia và trách nhiệm của chúng.
+Phải thể hiện được trình tự xử lý và trao đổi thông điệp giữa các đối tượng.
+Có thể đặt tên thông điệp theo dạng động từ hoặc thao tác nghiệp vụ, chẳng hạn kiemTraDieuKien(), timSachTheoMa() hoặc taoPhieuMuon().
+Chưa yêu cầu mô tả chi tiết kiểu dữ liệu tham số, kiểu trả về, thuật toán, câu lệnh SQL hoặc cách cài đặt cụ thể.
+Không yêu cầu xác định đầy đủ thuộc tính, phương thức và quan hệ lớp ở mức thiết kế chi tiết trong bước này.
+Sinh viên không cần xây dựng Class Diagram trước để xác định các lifeline. Các đối tượng được đề xuất từ việc phân tích trách nhiệm của Use Case; sau đó sẽ được rà soát và hoàn thiện khi xây dựng Class Diagram.
+Quy trình thực hiện
+Đọc và phân tích đặc tả Use Case
+Với mỗi Use Case, xác định:
+Actor khởi tạo và các Actor liên quan.
+Tiền điều kiện và hậu điều kiện.
+Các bước trong luồng chính.
+Các luồng thay thế và ngoại lệ.
+Dữ liệu cần tiếp nhận, tra cứu, tạo mới hoặc cập nhật.
+Kết quả cần trả về cho Actor.
+Đặc biệt, phải xác định rõ tại mỗi bước: ai thực hiện, đối tượng nào xử lý và điều kiện nào làm thay đổi luồng.
+ Xác định các đối tượng tham gia
+Từ đặc tả Use Case, xác định các đối tượng theo BCE:
+Actor nào khởi tạo hoặc tham gia tương tác?
+Boundary nào tiếp nhận yêu cầu và trả kết quả?
+Control nào điều phối việc thực hiện Use Case?
+Các Entity nào cần cung cấp hoặc cập nhật thông tin nghiệp vụ?
+Không tạo đối tượng chỉ để đủ ba nhóm BCE. Mỗi đối tượng được đưa vào biểu đồ phải có trách nhiệm cụ thể và cần thiết đối với luồng xử lý.
+Xác định trách nhiệm và thông điệp
+Với từng bước của Use Case, xác định:
+Actor gửi yêu cầu gì đến Boundary?
+Boundary chuyển yêu cầu nào đến Control?
+Control cần gọi đối tượng nào và theo trình tự nào?
+Entity cung cấp thông tin hoặc thực hiện thay đổi nào?
+Kết quả được trả về qua những đối tượng nào để đến Actor?
+Thông điệp phải phản ánh sự cộng tác giữa các đối tượng, không chỉ liệt kê lại các bước trong đặc tả.
+Xây dựng luồng chính
+Vẽ trình tự thông điệp cho trường hợp thực hiện Use Case thành công theo luồng chính.
+Bố trí các lifeline từ trái sang phải theo vai trò hợp lý, thông thường gồm Actor, Boundary, Control và các Entity liên quan. Thứ tự cụ thể có thể thay đổi tùy nghiệp vụ.
+Bổ sung luồng thay thế và ngoại lệ
+Dựa vào đặc tả Use Case, bổ sung các nhánh xử lý bằng alt, opt hoặc các khung tương tác phù hợp.
+Không được bỏ qua các ngoại lệ quan trọng đã nêu trong đặc tả Use Case.
+Bổ sung vòng lặp và các đoạn tương tác cần thiết
+Nếu Use Case xử lý nhiều đối tượng, chẳng hạn nhiều sản phẩm, nhiều chi tiết đơn hàng hoặc nhiều cuốn sách, sử dụng loop để thể hiện đoạn xử lý được lặp lại.
+Điều kiện lặp phải phản ánh nghiệp vụ, ví dụ [còn sản phẩm cần xử lý]. Không vẽ các thông điệp lặp lại bằng cách sao chép nhiều lần cùng một chuỗi tương tác.
+Kiểm tra tính nhất quán
+Đối chiếu Sequence Diagram với Use Case Specification để bảo đảm:
+Các bước quan trọng trong luồng chính đều được phản ánh.
+Các luồng thay thế hoặc ngoại lệ quan trọng không bị bỏ sót.
+Các điều kiện và kết quả xử lý nhất quán với đặc tả.
+Mỗi đối tượng có trách nhiệm phù hợp với nhóm BCE.
+Không có đối tượng đảm nhận toàn bộ chức năng trong khi các đối tượng khác chỉ đóng vai trò hình thức.
+Tên Use Case, tên đối tượng và thông điệp nhất quán trong toàn bộ đồ án.
+Chuẩn bị cho Class Diagram
+Sau khi hoàn thành Sequence Diagram, tổng hợp các đối tượng đã sử dụng để làm cơ sở xây dựng Class Diagram.
+Ở bước tiếp theo, sinh viên cần xác định:
+Những đối tượng nào tương ứng với các lớp nghiệp vụ.
+Trách nhiệm nào cần được thể hiện thành phương thức.
+Các lớp cần lưu trữ những thông tin nào.
+Các lớp cộng tác với nhau như thế nào.
+Không mặc định rằng mọi lifeline đều phải trở thành một lớp độc lập trong thiết kế cuối cùng. Các đối tượng phân tích có thể được gộp, tách hoặc điều chỉnh khi thiết kế chi tiết, miễn là có cơ sở và bảo đảm tính nhất quán.
+Một số t
+iêu chí đánh giá
+Tính đúng đắn nghiệp vụ: Biểu đồ phản ánh chính xác đặc tả Use Case.
+Phân rã đối tượng: Xác định được các đối tượng BCE phù hợp, có trách nhiệm rõ ràng.
+Trình tự tương tác: Thông điệp giữa các đối tượng hợp lý, đúng thứ tự và có mục đích.
+Xử lý các luồng: Thể hiện đầy đủ các nhánh điều kiện, ngoại lệ và vòng lặp quan trọng.
+Tính nhất quán: Phù hợp với Use Case Specification và có thể dùng làm cơ sở xây dựng Class Diagram.
+Chất lượng biểu đồ: Tên gọi rõ ràng, ký pháp UML phù hợp và bố cục dễ theo dõi.

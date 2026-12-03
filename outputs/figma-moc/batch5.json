@@ -1,0 +1,355 @@
+{
+  "frames": {
+    "UC7.1_TraCuu": "7:3481",
+    "UC7.1_CanhBao": "7:3624",
+    "UC7.1_HetHang": "7:3715",
+    "UC7.1_KhongKetQua": "7:3793",
+    "UC7.2_DieuChinh": "7:3844",
+    "UC7.2_XacNhan": "7:3907",
+    "UC7.2_ThanhCong": "7:3950",
+    "UC7.2_SauDieuChinh": "7:4019",
+    "UC7.2_LoiDuLieu": "7:4108",
+    "UC7.2_KhongThayDoi": "7:4173",
+    "UC8.1_DoanhThu": "7:4238",
+    "UC8.2_SanPham": "7:4332",
+    "UC8.2_TangDan": "7:4435",
+    "UC8.3_TonKho": "7:4538",
+    "UC8.4_KhachHang": "7:4653",
+    "UC8_LoiKhoangNgay": "7:4740",
+    "UC8_KhongCoDuLieu": "7:4797"
+  },
+  "links": [
+    {
+      "from": "7:3517",
+      "to": "UC7.1_KhongKetQua"
+    },
+    {
+      "from": "7:3521",
+      "to": "UC7.1_CanhBao"
+    },
+    {
+      "from": "7:3526",
+      "to": "UC7.2_DieuChinh"
+    },
+    {
+      "from": "7:3543",
+      "to": "UC7.2_DieuChinh"
+    },
+    {
+      "from": "7:3664",
+      "to": "UC7.1_HetHang"
+    },
+    {
+      "from": "7:3713",
+      "to": "UC7.1_TraCuu"
+    },
+    {
+      "from": "7:3755",
+      "to": "UC7.1_TraCuu"
+    },
+    {
+      "from": "7:3791",
+      "to": "UC7.1_TraCuu"
+    },
+    {
+      "from": "7:3842",
+      "to": "UC7.1_TraCuu"
+    },
+    {
+      "from": "7:3903",
+      "to": "UC7.1_TraCuu"
+    },
+    {
+      "from": "7:3905",
+      "to": "UC7.2_XacNhan"
+    },
+    {
+      "from": "7:3946",
+      "to": "UC7.2_DieuChinh"
+    },
+    {
+      "from": "7:3948",
+      "to": "UC7.2_ThanhCong"
+    },
+    {
+      "from": "7:4017",
+      "to": "UC7.2_SauDieuChinh"
+    },
+    {
+      "from": "7:4169",
+      "to": "UC7.1_TraCuu"
+    },
+    {
+      "from": "7:4171",
+      "to": "UC7.2_LoiDuLieu"
+    },
+    {
+      "from": "7:4234",
+      "to": "UC7.1_TraCuu"
+    },
+    {
+      "from": "7:4236",
+      "to": "UC7.2_KhongThayDoi"
+    },
+    {
+      "from": "7:4273",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4275",
+      "to": "UC8.2_SanPham"
+    },
+    {
+      "from": "7:4277",
+      "to": "UC8.3_TonKho"
+    },
+    {
+      "from": "7:4279",
+      "to": "UC8.4_KhachHang"
+    },
+    {
+      "from": "7:4291",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4367",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4369",
+      "to": "UC8.2_SanPham"
+    },
+    {
+      "from": "7:4371",
+      "to": "UC8.3_TonKho"
+    },
+    {
+      "from": "7:4373",
+      "to": "UC8.4_KhachHang"
+    },
+    {
+      "from": "7:4385",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4390",
+      "to": "UC8.2_TangDan"
+    },
+    {
+      "from": "7:4470",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4472",
+      "to": "UC8.2_SanPham"
+    },
+    {
+      "from": "7:4474",
+      "to": "UC8.3_TonKho"
+    },
+    {
+      "from": "7:4476",
+      "to": "UC8.4_KhachHang"
+    },
+    {
+      "from": "7:4488",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4493",
+      "to": "UC8.2_SanPham"
+    },
+    {
+      "from": "7:4573",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4575",
+      "to": "UC8.2_SanPham"
+    },
+    {
+      "from": "7:4577",
+      "to": "UC8.3_TonKho"
+    },
+    {
+      "from": "7:4579",
+      "to": "UC8.4_KhachHang"
+    },
+    {
+      "from": "7:4688",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4690",
+      "to": "UC8.2_SanPham"
+    },
+    {
+      "from": "7:4692",
+      "to": "UC8.3_TonKho"
+    },
+    {
+      "from": "7:4694",
+      "to": "UC8.4_KhachHang"
+    },
+    {
+      "from": "7:4706",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4723",
+      "to": "UC3_ChiTiet"
+    },
+    {
+      "from": "7:4775",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4777",
+      "to": "UC8.2_SanPham"
+    },
+    {
+      "from": "7:4779",
+      "to": "UC8.3_TonKho"
+    },
+    {
+      "from": "7:4781",
+      "to": "UC8.4_KhachHang"
+    },
+    {
+      "from": "7:4785",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4789",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4793",
+      "to": "UC8_LoiKhoangNgay"
+    },
+    {
+      "from": "7:4832",
+      "to": "UC8.1_DoanhThu"
+    },
+    {
+      "from": "7:4834",
+      "to": "UC8.2_SanPham"
+    },
+    {
+      "from": "7:4836",
+      "to": "UC8.3_TonKho"
+    },
+    {
+      "from": "7:4838",
+      "to": "UC8.4_KhachHang"
+    },
+    {
+      "from": "7:4850",
+      "to": "UC8_KhongCoDuLieu"
+    }
+  ],
+  "evidence": [
+    {
+      "name": "UC7.1_TraCuu",
+      "id": "7:3481",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.1_CanhBao",
+      "id": "7:3624",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.1_HetHang",
+      "id": "7:3715",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.1_KhongKetQua",
+      "id": "7:3793",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_DieuChinh",
+      "id": "7:3844",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_XacNhan",
+      "id": "7:3907",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_ThanhCong",
+      "id": "7:3950",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_SauDieuChinh",
+      "id": "7:4019",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_LoiDuLieu",
+      "id": "7:4108",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC7.2_KhongThayDoi",
+      "id": "7:4173",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.1_DoanhThu",
+      "id": "7:4238",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.2_SanPham",
+      "id": "7:4332",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.2_TangDan",
+      "id": "7:4435",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.3_TonKho",
+      "id": "7:4538",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8.4_KhachHang",
+      "id": "7:4653",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8_LoiKhoangNgay",
+      "id": "7:4740",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC8_KhongCoDuLieu",
+      "id": "7:4797",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}

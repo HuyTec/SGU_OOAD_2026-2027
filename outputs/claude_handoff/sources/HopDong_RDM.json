@@ -1,0 +1,407 @@
+{
+  "TaiKhoan": {
+    "columns": [
+      {
+        "name": "maTaiKhoan",
+        "sql_type": "BIGINT",
+        "key_marks": "PK"
+      },
+      {
+        "name": "maNhanVien",
+        "sql_type": "BIGINT",
+        "key_marks": "FK, UQ"
+      },
+      {
+        "name": "tenDangNhap",
+        "sql_type": "VARCHAR(100)",
+        "key_marks": "UQ"
+      },
+      {
+        "name": "matKhau",
+        "sql_type": "VARCHAR(255)",
+        "key_marks": ""
+      },
+      {
+        "name": "vaiTro",
+        "sql_type": "VARCHAR(20)",
+        "key_marks": ""
+      },
+      {
+        "name": "trangThai",
+        "sql_type": "VARCHAR(20)",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "NhanVien": {
+    "columns": [
+      {
+        "name": "maNhanVien",
+        "sql_type": "BIGINT",
+        "key_marks": "PK"
+      },
+      {
+        "name": "hoTen",
+        "sql_type": "VARCHAR(150)",
+        "key_marks": ""
+      },
+      {
+        "name": "soDienThoai",
+        "sql_type": "VARCHAR(20)",
+        "key_marks": ""
+      },
+      {
+        "name": "email",
+        "sql_type": "VARCHAR(254)",
+        "key_marks": ""
+      },
+      {
+        "name": "chucVu",
+        "sql_type": "VARCHAR(100)",
+        "key_marks": ""
+      },
+      {
+        "name": "ngayVaoLam",
+        "sql_type": "DATE",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "PhieuNhap": {
+    "columns": [
+      {
+        "name": "maPhieuNhap",
+        "sql_type": "BIGINT",
+        "key_marks": "PK"
+      },
+      {
+        "name": "maNguoiLap",
+        "sql_type": "BIGINT",
+        "key_marks": "FK"
+      },
+      {
+        "name": "ngayLap",
+        "sql_type": "DATETIME",
+        "key_marks": ""
+      },
+      {
+        "name": "trangThai",
+        "sql_type": "VARCHAR(20)",
+        "key_marks": ""
+      },
+      {
+        "name": "tongGiaTri",
+        "sql_type": "DECIMAL(18,2)",
+        "key_marks": ""
+      },
+      {
+        "name": "maNguoiXacNhan",
+        "sql_type": "BIGINT NULL",
+        "key_marks": "FK"
+      },
+      {
+        "name": "thoiDiemXacNhan",
+        "sql_type": "DATETIME NULL",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "ChiTietPhieuNhap": {
+    "columns": [
+      {
+        "name": "maPhieuNhap",
+        "sql_type": "BIGINT",
+        "key_marks": "PK, FK"
+      },
+      {
+        "name": "soDong",
+        "sql_type": "INT",
+        "key_marks": "PK"
+      },
+      {
+        "name": "maSanPham",
+        "sql_type": "VARCHAR(30)",
+        "key_marks": "FK"
+      },
+      {
+        "name": "kichCo",
+        "sql_type": "VARCHAR(50)",
+        "key_marks": "FK"
+      },
+      {
+        "name": "soLuong",
+        "sql_type": "INT",
+        "key_marks": ""
+      },
+      {
+        "name": "donGiaNhap",
+        "sql_type": "DECIMAL(18,2)",
+        "key_marks": ""
+      },
+      {
+        "name": "thanhTien",
+        "sql_type": "DECIMAL(18,2)",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "KhachHang": {
+    "columns": [
+      {
+        "name": "maKhachHang",
+        "sql_type": "BIGINT",
+        "key_marks": "PK"
+      },
+      {
+        "name": "hoTen",
+        "sql_type": "VARCHAR(150)",
+        "key_marks": ""
+      },
+      {
+        "name": "soDienThoai",
+        "sql_type": "VARCHAR(20)",
+        "key_marks": ""
+      },
+      {
+        "name": "diaChi",
+        "sql_type": "VARCHAR(255)",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "DonHang": {
+    "columns": [
+      {
+        "name": "maDonHang",
+        "sql_type": "BIGINT",
+        "key_marks": "PK"
+      },
+      {
+        "name": "maKhachHang",
+        "sql_type": "BIGINT",
+        "key_marks": "FK"
+      },
+      {
+        "name": "maNguoiLap",
+        "sql_type": "BIGINT",
+        "key_marks": "FK"
+      },
+      {
+        "name": "thoiDiemLap",
+        "sql_type": "DATETIME",
+        "key_marks": ""
+      },
+      {
+        "name": "trangThai",
+        "sql_type": "VARCHAR(20)",
+        "key_marks": ""
+      },
+      {
+        "name": "tongTien",
+        "sql_type": "DECIMAL(18,2)",
+        "key_marks": ""
+      },
+      {
+        "name": "phuongThucThanhToan",
+        "sql_type": "VARCHAR(20) NULL",
+        "key_marks": ""
+      },
+      {
+        "name": "soTienNhan",
+        "sql_type": "DECIMAL(18,2) NULL",
+        "key_marks": ""
+      },
+      {
+        "name": "maNguoiThanhToan",
+        "sql_type": "BIGINT NULL",
+        "key_marks": "FK"
+      },
+      {
+        "name": "thoiDiemThanhToan",
+        "sql_type": "DATETIME NULL",
+        "key_marks": ""
+      },
+      {
+        "name": "maNguoiHuy",
+        "sql_type": "BIGINT NULL",
+        "key_marks": "FK"
+      },
+      {
+        "name": "thoiDiemHuy",
+        "sql_type": "DATETIME NULL",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "ChiTietDonHang": {
+    "columns": [
+      {
+        "name": "maDonHang",
+        "sql_type": "BIGINT",
+        "key_marks": "PK, FK"
+      },
+      {
+        "name": "maSanPham",
+        "sql_type": "VARCHAR(30)",
+        "key_marks": "PK, FK"
+      },
+      {
+        "name": "kichCo",
+        "sql_type": "VARCHAR(50)",
+        "key_marks": "PK, FK"
+      },
+      {
+        "name": "soLuong",
+        "sql_type": "INT",
+        "key_marks": ""
+      },
+      {
+        "name": "donGiaBan",
+        "sql_type": "DECIMAL(18,2)",
+        "key_marks": ""
+      },
+      {
+        "name": "thanhTien",
+        "sql_type": "DECIMAL(18,2)",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "SanPham": {
+    "columns": [
+      {
+        "name": "maSanPham",
+        "sql_type": "VARCHAR(30)",
+        "key_marks": "PK"
+      },
+      {
+        "name": "tenSanPham",
+        "sql_type": "VARCHAR(150)",
+        "key_marks": ""
+      },
+      {
+        "name": "loaiSanPham",
+        "sql_type": "VARCHAR(100)",
+        "key_marks": ""
+      },
+      {
+        "name": "donViTinh",
+        "sql_type": "VARCHAR(30)",
+        "key_marks": ""
+      },
+      {
+        "name": "giaBan",
+        "sql_type": "DECIMAL(18,2)",
+        "key_marks": ""
+      },
+      {
+        "name": "moTa",
+        "sql_type": "TEXT",
+        "key_marks": ""
+      },
+      {
+        "name": "hinhAnh",
+        "sql_type": "VARCHAR(500)",
+        "key_marks": ""
+      },
+      {
+        "name": "hienThi",
+        "sql_type": "BOOLEAN",
+        "key_marks": ""
+      },
+      {
+        "name": "nguongCanhBao",
+        "sql_type": "INT DEFAULT 5",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "SanPhamKichCo": {
+    "columns": [
+      {
+        "name": "maSanPham",
+        "sql_type": "VARCHAR(30)",
+        "key_marks": "PK, FK"
+      },
+      {
+        "name": "kichCo",
+        "sql_type": "VARCHAR(50)",
+        "key_marks": "PK"
+      },
+      {
+        "name": "soLuongTon",
+        "sql_type": "INT",
+        "key_marks": ""
+      }
+    ],
+    "source_page": 40
+  },
+  "LichSuTonKho": {
+    "columns": [
+      {
+        "name": "maBienDong",
+        "sql_type": "BIGINT",
+        "key_marks": "PK"
+      },
+      {
+        "name": "maSanPham",
+        "sql_type": "VARCHAR(30)",
+        "key_marks": "FK"
+      },
+      {
+        "name": "kichCo",
+        "sql_type": "VARCHAR(50)",
+        "key_marks": "FK"
+      },
+      {
+        "name": "loaiBienDong",
+        "sql_type": "VARCHAR(20)",
+        "key_marks": ""
+      },
+      {
+        "name": "soLuongTruoc",
+        "sql_type": "INT",
+        "key_marks": ""
+      },
+      {
+        "name": "soLuongSau",
+        "sql_type": "INT",
+        "key_marks": ""
+      },
+      {
+        "name": "lyDo",
+        "sql_type": "VARCHAR(500) NULL",
+        "key_marks": ""
+      },
+      {
+        "name": "maNguoiThucHien",
+        "sql_type": "BIGINT",
+        "key_marks": "FK"
+      },
+      {
+        "name": "thoiDiem",
+        "sql_type": "DATETIME",
+        "key_marks": ""
+      },
+      {
+        "name": "maPhieuNhap",
+        "sql_type": "BIGINT NULL",
+        "key_marks": "FK"
+      },
+      {
+        "name": "maDonHang",
+        "sql_type": "BIGINT NULL",
+        "key_marks": "FK"
+      }
+    ],
+    "source_page": 40
+  }
+}

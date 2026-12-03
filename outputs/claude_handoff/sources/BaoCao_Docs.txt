@@ -1,0 +1,2271 @@
+[1; index=1; tab=t.0] TRƯỜNG ĐẠI HỌC SÀI GÒN
+[2; index=24; tab=t.0] KHOA CÔNG NGHỆ THÔNG TIN
+[3; index=49; tab=t.0] --------   --------
+[4; index=72; tab=t.0] BÁO CÁO PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG HƯỚNG ĐỐI TƯỢNG
+[5; index=127; tab=t.0] Đề tài: Quản lý cửa hàng cây cảnh
+[6; index=161; tab=t.0] - Nhóm 04 - 
+[7; index=177; tab=t.0] Bùi Nhật Hào
+[8; index=191; tab=t.0] MSSV: 3124411077
+[9; index=210; tab=t.0] Phùng Anh Vũ
+[10; index=224; tab=t.0] MSSV: 3124411351
+[11; index=243; tab=t.0] Trần Nhựt Huy
+[12; index=258; tab=t.0] MSSV: 3124411112
+[13; index=277; tab=t.0] Nguyễn Hoàng Phúc
+[14; index=296; tab=t.0] MSSV: 3124411236
+[15; index=316; tab=t.0] MỤC LỤC
+[16; index=325; tab=t.0] BẢNG PHÂN CÔNG CÔNG VIỆC	5
+[17; index=352; tab=t.0] CHƯƠNG 1. GIỚI THIỆU ĐỀ TÀI	6
+[18; index=382; tab=t.0] 1.1. Lý do chọn đề tài	6
+[19; index=407; tab=t.0] 1.1.1. Thực trạng quản lý cửa hàng cây cảnh	6
+[20; index=453; tab=t.0] 1.1.2. Sự cần thiết của hệ thống quản lý cửa hàng cây cảnh	6
+[21; index=514; tab=t.0] 1.2. Tên đề tài	6
+[22; index=532; tab=t.0] 1.3. Mục tiêu của hệ thống	6
+[23; index=561; tab=t.0] CHƯƠNG 2: CÁC CHỨC NĂNG HỆ THỐNG	8
+[24; index=596; tab=t.0] 2.1. Tổng quan về hệ thống	8
+[25; index=625; tab=t.0] 2.2. Mô tả các chức năng và quy trình hoạt động	8
+[26; index=675; tab=t.0] 2.2.1. Các chức năng hệ thống dùng chung	8
+[27; index=718; tab=t.0] 2.2.2. Quản lý sản phẩm	8
+[28; index=744; tab=t.0] 2.2.3. Quản lý khách hàng	9
+[29; index=772; tab=t.0] 2.2.6. Quản lý bán hàng và đơn hàng	10
+[30; index=811; tab=t.0] 2.2.7. Quản lý tồn kho.	11
+[31; index=838; tab=t.0] 2.2.8. Thống kê và báo cáo	12
+[32; index=868; tab=t.0] 2.3. Xác định yêu cầu hệ thống	12
+[33; index=902; tab=t.0] 2.3.1. Vấn đề cần giải quyết	12
+[34; index=934; tab=t.0] 2.3.2. Yêu cầu chức năng	12
+[35; index=962; tab=t.0] 2.3.3. Yêu cầu phi chức năng	13
+[36; index=994; tab=t.0] 2.4. Bảng mô tả vai trò và nghiệp vụ	15
+[37; index=1034; tab=t.0] 2.5. Mục tiêu và giới hạn phạm vi	15
+[38; index=1071; tab=t.0] CHƯƠNG 3: PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG	16
+[39; index=1115; tab=t.0] 3.1. Yêu cầu nghiệp vụ hệ thống	16
+[40; index=1150; tab=t.0] 3.2. Đặc tả các Use Case hệ thống	16
+[41; index=1187; tab=t.0] 3.2.0. Các chức năng hệ thống chung - UC0	18
+[42; index=1232; tab=t.0] UC0.1 – Đăng nhập	18
+[43; index=1253; tab=t.0] UC0.2. Xác thực mã PIN	19
+[44; index=1279; tab=t.0] 3.2.1. Quản lý sản phẩm - UC1	20
+[45; index=1312; tab=t.0] UC1.1.1. Thêm sản phẩm	21
+[46; index=1338; tab=t.0] UC1.1.2 Xóa sản phẩm	22
+[47; index=1362; tab=t.0] UC1.1.3 - Sửa sản phẩm	24
+[48; index=1388; tab=t.0] UC1.2 - Xem danh sách sản phẩm	25
+[49; index=1422; tab=t.0] UC1.3 - Tìm kiếm sản phẩm	25
+[50; index=1451; tab=t.0] 3.2.2 Quản lý khách hàng - UC2	27
+[51; index=1485; tab=t.0] UC2.1.1 Thêm tài khoản khách hàng	27
+[52; index=1522; tab=t.0] UC2.1.2 - Cập nhật thông tin khách hàng	28
+[53; index=1565; tab=t.0] UC2.2-Tìm kiếm khách hàng	30
+[54; index=1594; tab=t.0] UC2.3 - Xem lịch sử mua	31
+[55; index=1621; tab=t.0] UC2.4- Xem thông tin khách hàng	32
+[56; index=1656; tab=t.0] 3.2.3 Quản lý nhân viên - UC3	32
+[57; index=1689; tab=t.0] UC3.1.1 – Thêm nhân viên mới	33
+[58; index=1721; tab=t.0] UC3.1.2 - Xóa nhân viên 	34
+[59; index=1749; tab=t.0] UC3.1.3 - Sửa thông tin nhân viên	35
+[60; index=1786; tab=t.0] UC3.1.4 - Xem danh sách nhân viên	36
+[61; index=1823; tab=t.0] UC3.1.5 – Phân quyền tài khoản	37
+[62; index=1857; tab=t.0] UC3.2 – Xem thông tin cá nhân	38
+[63; index=1890; tab=t.0] [XÓA MỤC NÀY – đã bỏ chức năng PIN] UC3.3 - Tạo / đổi mã PIN	38
+[64; index=1954; tab=t.0] 3.2.4 Quản lý nhập hàng - UC4	40
+[65; index=1987; tab=t.0] UC4.1.1 Lập phiếu	40
+[66; index=2008; tab=t.0] UC4.1.2 Thêm sản phẩm vào phiếu nhập	41
+[67; index=2048; tab=t.0] UC4.1.3 Xác nhận nhập hàng	42
+[68; index=2078; tab=t.0] UC4.2 Xem phiếu nhập	44
+[69; index=2102; tab=t.0] UC4.3 Tìm kiếm phiếu nhập	44
+[70; index=2131; tab=t.0] 3.2.5 Quản lý bán hàng và đơn hàng - UC5	46
+[71; index=2175; tab=t.0] UC5.1 – Tạo đơn hàng	47
+[72; index=2199; tab=t.0] UC5.2 – Xác nhận thanh toán	48
+[73; index=2230; tab=t.0] UC5.3 – Xem và tìm kiếm đơn hàng	50
+[74; index=2266; tab=t.0] UC5.4 – Hủy đơn hàng	51
+[75; index=2290; tab=t.0] UC5.5 – In hóa đơn	52
+[76; index=2312; tab=t.0] 3.2.6  Quản lý tồn kho - UC4	53
+[77; index=2344; tab=t.0] UC4.4 – Xem tồn kho	54
+[78; index=2367; tab=t.0] UC4.5 – Tìm kiếm sản phẩm trong kho	54
+[79; index=2406; tab=t.0] UC4.6 – Kiểm tra tồn kho trước khi bán	55
+[80; index=2448; tab=t.0] UC4.7 – Điều chỉnh tồn kho	56
+[81; index=2478; tab=t.0] UC4.8 – Theo dõi sản phẩm sắp hết	58
+[82; index=2515; tab=t.0] UC4.9 – Cập nhật tồn kho tự động	58
+[83; index=2551; tab=t.0] 3.2.7. Thống kê và báo cáo - UC6	59
+[84; index=2587; tab=t.0] UC6.1.1 – Thống kê tồn kho	60
+[85; index=2617; tab=t.0] UC6.1.2 – Thống kê sản phẩm bán chạy	61
+[86; index=2657; tab=t.0] UC6.1.3 Thống kê sản phẩm bán ra	62
+[87; index=2693; tab=t.0] UC6.1.4 Thống kê doanh thu	63
+[88; index=2723; tab=t.0] UC6.1.5 Thống kê khách hàng mua nhiều nhất	64
+[89; index=2769; tab=t.0] 3.3. Sequence Diagram cho các chức năng	66
+[90; index=2812; tab=t.0] 3.3.0. Các chức năng hệ thống chung	66
+[91; index=2851; tab=t.0] UC0.1. Đăng nhập	66
+[92; index=2871; tab=t.0] UC0.2. Xác thực mã PIN	67
+[93; index=2897; tab=t.0] 3.3.1. Quản lý sản phẩm	68
+[94; index=2924; tab=t.0] UC1.1.1. Thêm sản phẩm	68
+[95; index=2950; tab=t.0] UC1.1.2. Xóa sản phẩm	69
+[96; index=2975; tab=t.0] UC1.1.3. Sửa sản phẩm	70
+[97; index=3000; tab=t.0] UC1.2. Xem danh sách sản phẩm	71
+[98; index=3033; tab=t.0] UC1.3. Tìm kiếm sản phẩm	72
+[99; index=3061; tab=t.0] 3.3.2. Quản lý khách hàng	73
+[100; index=3090; tab=t.0] UC2.1.1. Thêm tài khoản khách hàng	73
+[101; index=3128; tab=t.0] UC2.1.2. Cập nhật thông tin khách hàng	74
+[102; index=3170; tab=t.0] UC2.2. Tìm kiếm khách hàng	75
+[103; index=3200; tab=t.0] UC2.3. Xem lịch sử mua	76
+[104; index=3226; tab=t.0] UC2.4. Xem thông tin khách hàng	77
+[105; index=3261; tab=t.0] 3.3.3. Quản lý nhân viên	78
+[106; index=3289; tab=t.0] UC3.1.1. Thêm nhân viên mới	78
+[107; index=3320; tab=t.0] UC3.1.2. Xóa nhân viên	79
+[108; index=3346; tab=t.0] UC3.1.3. Sửa thông tin nhân viên	80
+[109; index=3382; tab=t.0] UC3.1.4. Xem danh sách nhân viên	81
+[110; index=3418; tab=t.0] UC3.1.5. Phân quyền tài khoản	82
+[111; index=3451; tab=t.0] UC3.2. Xem thông tin cá nhân	83
+[112; index=3483; tab=t.0] [XÓA MỤC NÀY – đã bỏ chức năng PIN] UC3.3. Tạo / đổi mã PIN	84
+[113; index=3546; tab=t.0] 3.3.4. Quản lý kho	85
+[114; index=3568; tab=t.0] UC4.1.1. Lập phiếu nhập	85
+[115; index=3595; tab=t.0] UC4.1.2. Thêm sản phẩm vào phiếu nhập	86
+[116; index=3636; tab=t.0] UC4.1.3. Xác nhận nhập hàng	87
+[117; index=3667; tab=t.0] UC4.2. Xem phiếu nhập	88
+[118; index=3692; tab=t.0] UC4.3. Tìm kiếm phiếu nhập	89
+[119; index=3722; tab=t.0] 3.3.5. Quản lý bán hàng và đơn hàng	90
+[120; index=3761; tab=t.0] UC5.1. Tạo đơn hàng	90
+[121; index=3784; tab=t.0] UC5.2. Xác nhận thanh toán	91
+[122; index=3814; tab=t.0] UC5.3. Xem và tìm kiếm đơn hàng	92
+[123; index=3849; tab=t.0] UC5.4. Hủy đơn hàng	93
+[124; index=3872; tab=t.0] UC5.5. In hóa đơn	94
+[125; index=3893; tab=t.0] Quản lý tồn kho (UC4.4 – UC4.9) – CHUYỂN LÊN CUỐI MỤC 3.3.4	95
+[126; index=3956; tab=t.0] UC4.4. Xem tồn kho	95
+[127; index=3978; tab=t.0] UC4.5. Tìm kiếm sản phẩm trong kho	96
+[128; index=4016; tab=t.0] UC4.6. Kiểm tra tồn kho trước khi bán	97
+[129; index=4057; tab=t.0] UC4.7. Điều chỉnh tồn kho	98
+[130; index=4086; tab=t.0] UC4.8. Theo dõi sản phẩm sắp hết	99
+[131; index=4122; tab=t.0] UC4.9. Cập nhật tồn kho tự động	100
+[132; index=4158; tab=t.0] 3.3.6. Thống kê và báo cáo	101
+[133; index=4189; tab=t.0] UC6.1.1. Thống kê tồn kho	101
+[134; index=4219; tab=t.0] UC6.1.2. Thống kê sản phẩm bán chạy	102
+[135; index=4259; tab=t.0] UC6.1.3. Thống kê sản phẩm bán ra	103
+[136; index=4297; tab=t.0] UC6.1.4. Thống kê doanh thu	104
+[137; index=4329; tab=t.0] UC6.1.5. Thống kê khách hàng mua nhiều nhất	105
+[138; index=4377; tab=t.0] 3.4. Sơ đồ lớp dữ liệu	105
+[139; index=4404; tab=t.0] 3.4.1. Danh sách lớp và Use Case	106
+[140; index=4441; tab=t.0] 3.4.2. Quan hệ giữa các lớp	107
+[141; index=4473; tab=t.0] 3.5. Mô hình dữ liệu quan hệ	108
+[142; index=4506; tab=t.0] 3.5.1. Ánh xạ từ sơ đồ lớp sang RDM	108
+[143; index=4546; tab=t.0] 3.5.2. Từ điển dữ liệu	108
+[144; index=4573; tab=t.0] 3.5.3. Ràng buộc nghiệp vụ và truy vấn	112
+[145; index=4616; tab=t.0] CHƯƠNG 4. GIẢ ĐỊNH VÀ GIỚI HẠN PHẠM VI HỆ THỐNG	113
+[146; index=4668; tab=t.0] 4.1. Các quy tắc nghiệp vụ đã thống nhất	113
+[147; index=4713; tab=t.0] 4.2. Giới hạn phạm vi	114
+[148; index=4745; tab=t.0] BẢNG PHÂN CÔNG CÔNG VIỆC
+[149; index=4773; tab=t.0] Thành viên
+[150; index=4785; tab=t.0] Phần phụ trách
+[151; index=4801; tab=t.0] Use Case phụ trách
+[152; index=4822; tab=t.0] Nguyễn Hoàng Phúc
+[153; index=4841; tab=t.0] Quản lý sản phẩm, Quản lý khách hàng
+[154; index=4879; tab=t.0] UC1, UC2
+[155; index=4890; tab=t.0] Trần Nhựt Huy
+[156; index=4905; tab=t.0] Quản lý nhân viên, Phần chức năng chung cho hệ thống
+[157; index=4959; tab=t.0] UC0, UC3
+[158; index=4970; tab=t.0] Bùi Nhật Hào
+[159; index=4984; tab=t.0] Quản lý bán hàng và đơn hàng, Quản lý kho (phần tồn kho)
+[160; index=5042; tab=t.0] UC5, UC4.4 – UC4.9
+[161; index=5063; tab=t.0] Phùng Anh Vũ
+[162; index=5077; tab=t.0] Quản lý kho (phần nhập hàng), Thống kê và báo cáo
+[163; index=5128; tab=t.0] UC4.1 – UC4.3, UC6
+[164; index=5148; tab=t.0] LỜI MỞ ĐẦU
+[165; index=5160; tab=t.0] Công nghệ thông tin ngày càng được ứng dụng rộng rãi trong các hoạt động kinh doanh và quản lý. Việc sử dụng phần mềm giúp lưu trữ thông tin tập trung, giảm bớt các thao tác thủ công và hỗ trợ tra cứu dữ liệu nhanh chóng. Đối với cửa hàng cây cảnh, quản lý hiệu quả thông tin sản phẩm, khách hàng, nhân viên, nhập hàng, bán hàng và tồn kho là cơ sở để duy trì hoạt động kinh doanh thuận lợi.
+[166; index=5552; tab=t.0] Cửa hàng cây cảnh thường kinh doanh nhiều loại cây cùng các sản phẩm liên quan như chậu cây, đất trồng, phân bón và dụng cụ chăm sóc cây. Khi số lượng sản phẩm và giao dịch tăng lên, việc quản lý bằng sổ sách hoặc bảng tính có thể gây khó khăn trong cập nhật dữ liệu, kiểm soát tồn kho và tổng hợp doanh thu. Vì vậy, xây dựng một hệ thống quản lý phù hợp là cần thiết để hạn chế sai sót và hỗ trợ người quản lý theo dõi tình hình hoạt động của cửa hàng.
+[167; index=6006; tab=t.0] Xuất phát từ nhu cầu đó, nhóm chúng em lựa chọn đề tài “Xây dựng hệ thống quản lý cửa hàng cây cảnh” trong học phần Phân tích thiết kế hướng đối tượng. Đề tài tập trung tìm hiểu nghiệp vụ, xác định yêu cầu, phân tích và thiết kế hệ thống nhằm hỗ trợ các công việc quản lý cơ bản của cửa hàng. Thông qua việc thực hiện đề tài, nhóm có cơ hội vận dụng kiến thức đã học vào một bài toán thực tế, đồng thời rèn luyện kỹ năng phân tích, thiết kế và làm việc nhóm.
+[168; index=6468; tab=t.0] CHƯƠNG 1. TỔNG QUAN ĐỀ TÀI
+[169; index=6495; tab=t.0] 1.1. Lý do chọn đề tài
+[170; index=6518; tab=t.0] Hiện nay, nhu cầu sử dụng cây cảnh trong không gian sống, văn phòng và các khu vực kinh doanh ngày càng phổ biến. Các cửa hàng cây cảnh không chỉ kinh doanh các loại cây mà còn cung cấp những sản phẩm liên quan như chậu cây, đất trồng, phân bón và dụng cụ chăm sóc cây. Sự đa dạng của sản phẩm cùng với các hoạt động nhập hàng, bán hàng và quản lý khách hàng đặt ra nhu cầu quản lý thông tin chính xác, thuận tiện và hiệu quả.
+[171; index=6945; tab=t.0] Trong quá trình hoạt động, việc quản lý bằng sổ sách hoặc các công cụ đơn giản như bảng tính có thể gây khó khăn trong cập nhật, tra cứu và tổng hợp thông tin. Nhân viên phải thực hiện nhiều thao tác thủ công, dễ phát sinh sai sót khi ghi nhận đơn hàng và theo dõi số lượng tồn kho. Vì vậy, việc ứng dụng công nghệ thông tin vào quản lý cửa hàng cây cảnh là cần thiết, giúp lưu trữ dữ liệu tập trung, hỗ trợ xử lý công việc nhanh chóng và cung cấp thông tin phục vụ hoạt động quản lý.
+[172; index=7430; tab=t.0] Nhận thấy tầm quan trọng của việc này, nhóm chúng em đã chọn đề tài “Xây dựng hệ thống quản lý cửa hàng cây cảnh” với mục tiêu xây dựng một hệ thống hỗ trợ quản lý sản phẩm, khách hàng, nhân viên, nhập hàng, bán hàng và tồn kho, góp phần nâng cao hiệu quả hoạt động của cửa hàng.
+[173; index=7710; tab=t.0] 1.2. Phương pháp nghiên cứu 
+[174; index=7739; tab=t.0] Khảo sát và thu thập thông tin từ các tài liệu liên quan đến nghiệp vụ quản lý cửa hàng cây cảnh.
+[175; index=7837; tab=t.0] Tìm hiểu một số phần mềm quản lý bán hàng và quản lý cửa hàng sẵn có.
+[176; index=7907; tab=t.0] Sử dụng phương pháp phân tích thiết kế hướng đối tượng để thực hiện đề tài.
+[177; index=7983; tab=t.0] 1.3.  Áp dụng thực tiễn
+[178; index=8007; tab=t.0] Sau khi hoàn thành, hệ thống được kỳ vọng hỗ trợ các hoạt động quản lý và kinh doanh của cửa hàng. Cụ thể, hệ thống dự kiến hỗ trợ các công việc sau:
+[179; index=8157; tab=t.0] Lưu trữ và cập nhật thông tin cây cảnh và các sản phẩm kinh doanh tại cửa hàng.
+[180; index=8237; tab=t.0] Quản lý thông tin khách hàng và tra cứu lịch sử mua hàng.
+[181; index=8295; tab=t.0] Quản lý thông tin nhân viên, tài khoản đăng nhập và phân quyền sử dụng hệ thống.
+[182; index=8376; tab=t.0] Hỗ trợ lập, quản lý và tra cứu phiếu nhập hàng.
+[183; index=8424; tab=t.0] Hỗ trợ bán hàng, lập đơn hàng, tính tổng tiền và xác nhận thanh toán.
+[184; index=8494; tab=t.0] Theo dõi, cập nhật số lượng tồn kho và phát hiện các sản phẩm sắp hết hàng.
+[185; index=8570; tab=t.0] Cung cấp báo cáo thống kê về doanh thu, sản phẩm bán ra và tình hình tồn kho.
+[186; index=8648; tab=t.0] Hỗ trợ tìm kiếm, tra cứu thông tin sản phẩm và đơn hàng nhanh chóng. 
+[187; index=8720; tab=t.0] CHƯƠNG 2: CƠ SỞ LÝ LUẬN
+[188; index=8744; tab=t.0] 2.1. Cơ sở lý luận của đề tài
+[189; index=8774; tab=t.0] 2.1.1. Tổng quan về hệ thống quản lý cửa hàng cây cảnh
+[190; index=8829; tab=t.0] Phần mềm quản lý cửa hàng cây cảnh hỗ trợ quản lý sản phẩm, khách hàng, nhân viên và các giao dịch nhập, bán hàng. Hệ thống có hai vai trò sử dụng là Quản lý và Nhân viên.
+[191; index=9001; tab=t.0] Sau khi đăng nhập bằng tài khoản được cấp, người dùng được truy cập các chức năng theo vai trò. Hệ thống gồm tám nhóm chức năng: Đăng nhập, Quản lý sản phẩm, Quản lý khách hàng, Quản lý nhân viên, Quản lý nhập hàng, Quản lý bán hàng và đơn hàng, Quản lý tồn kho, Thống kê và báo cáo.
+[192; index=9285; tab=t.0] 2.1.1.1 Đăng nhập	
+[193; index=9304; tab=t.0] Chức năng này dành cho Quản lý và Nhân viên truy cập phần mềm bằng tài khoản và mật khẩu được cấp. Mỗi tài khoản có quyền sử dụng các chức năng phù hợp với vai trò của người dùng. 
+[194; index=9485; tab=t.0] 2.1.1.2 Quản lý sản phẩm
+[195; index=9510; tab=t.0] Chức năng này hiển thị đầy đủ thông tin sản phẩm, bao gồm: mã sản phẩm, tên sản phẩm, loại sản phẩm, đơn vị tính, giá bán, mô tả và hình ảnh. Quản lý có quyền thực hiện các thao tác như: thêm mới, chỉnh sửa và thay đổi trạng thái hiển thị của sản phẩm. Nhân viên và Quản lý có thể xem danh sách, tìm kiếm sản phẩm theo mã, tên hoặc loại và tra cứu số lượng tồn kho để phục vụ bán hàng.
+[196; index=9896; tab=t.0] Quản lý có thể ẩn hoặc hiển thị lại sản phẩm. Sản phẩm bị ẩn không được chọn khi lập đơn bán mới nhưng vẫn được theo dõi tồn kho và lưu thông tin trong các giao dịch trước đó. Sản phẩm có thể được quản lý theo kích cỡ; số lượng tồn kho được theo dõi theo từng sản phẩm và kích cỡ. Số lượng tồn được cập nhật thông qua nhập hàng, bán hàng và điều chỉnh tồn kho. 
+[197; index=10258; tab=t.0] 2.1.1.3. Quản lý khách hàng
+[198; index=10286; tab=t.0] Chức năng này hiển thị đầy đủ thông tin khách hàng, bao gồm: mã khách hàng, họ tên, số điện thoại và địa chỉ. Quản lý có quyền cập nhật thông tin khách hàng. Nhân viên và Quản lý có quyền thêm mới hồ sơ khách hàng , tra cứu thông tin khách hàng và xem lịch sử mua hàng của khách hàng.
+[199; index=10571; tab=t.0] Hệ thống hỗ trợ kiểm tra thông tin trùng lặp nhằm hạn chế tạo nhiều hồ sơ cho cùng một khách hàng. Lịch sử mua hàng chỉ bao gồm các đơn hàng đã thanh toán.
+[200; index=10727; tab=t.0] 2.1.1.4. Quản lý nhân viên
+[201; index=10754; tab=t.0] Quản lý có thể thêm, sửa, tra cứu thông tin nhân viên và thay đổi trạng thái tài khoản. Thông tin nhân viên gồm mã nhân viên, họ tên, số điện thoại, email, chức vụ, ngày vào làm và trạng thái hoạt động.
+[202; index=10957; tab=t.0] Hệ thống có một tài khoản Quản lý được thiết lập ban đầu. Khi thêm nhân viên, Quản lý cấp tài khoản có vai trò Nhân viên. Tài khoản có thể được vô hiệu hóa hoặc kích hoạt lại; tài khoản bị vô hiệu hóa không được đăng nhập. Thông tin nhân viên vẫn được giữ để tra cứu các giao dịch trước đó.
+[203; index=11248; tab=t.0] 2.1.1.5. Quản lý nhập hàng
+[204; index=11275; tab=t.0] Chức năng này hỗ trợ quản lý các phiếu nhập hàng của cửa hàng, bao gồm các thao tác: lập phiếu nhập, xác nhận phiếu nhập, hủy phiếu nhập và tra cứu phiếu nhập. Khi lập phiếu, Quản lý chọn sản phẩm, kích cỡ, nhập số lượng và đơn giá nhập cho từng dòng. Phiếu được lưu ở trạng thái Chờ xác nhận.
+[205; index=11569; tab=t.0] Khi xác nhận phiếu nhập, hệ thống cập nhật số lượng tồn kho theo từng sản phẩm và kích cỡ, ghi nhận lịch sử nhập kho và chuyển phiếu sang trạng thái Đã xác nhận. Quản lý có thể xác nhận hoặc hủy phiếu đang ở trạng thái Chờ xác nhận. Phiếu bị hủy được chuyển sang trạng thái Đã hủy và lưu lại để tra cứu. Quản lý và nhân viên có thể xem danh sách, tìm kiếm phiếu theo mã, lọc theo trạng thái và xem chi tiết phiếu nhập.
+[206; index=11988; tab=t.0] 2.1.1.6. Quản lý bán hàng và đơn hàng
+[207; index=12026; tab=t.0] Chức năng này cho phép Nhân viên lập đơn hàng và thanh toán cho khách hàng. Thông tin đơn hàng bao gồm mã đơn hàng, khách hàng, nhân viên lập đơn, sản phẩm, kích cỡ, số lượng, đơn giá, tổng tiền và trạng thái đơn hàng. Khi lập đơn, Nhân viên chọn khách hàng đã có hồ sơ hoặc thêm hồ sơ khách hàng mới, lựa chọn sản phẩm đang hiển thị, kích cỡ và số lượng. Hệ thống tính tổng tiền và lưu đơn ở trạng thái Chờ thanh toán, chưa làm giảm số lượng tồn kho.
+[208; index=12478; tab=t.0] Khi thanh toán, Nhân viên xác nhận đã nhận tiền bằng tiền mặt hoặc chuyển khoản. Hệ thống kiểm tra tồn kho theo từng sản phẩm và kích cỡ. Nếu đủ hàng và thông tin thanh toán hợp lệ, hệ thống chuyển đơn sang trạng thái Đã thanh toán, trừ số lượng tồn kho và ghi nhận lịch sử xuất kho. Nếu không đủ hàng, hệ thống thông báo và giữ nguyên trạng thái Chờ thanh toán.
+[209; index=12841; tab=t.0] Nhân viên và Quản lý có thể xem danh sách, tra cứu , lọc theo trạng thái và xem chi tiết đơn hàng. Đơn đang Chờ thanh toán có thể được hủy và chuyển sang trạng thái Đã hủy. Các đơn đã hủy vẫn được lưu để tra cứu và không được tính vào doanh thu. 
+[210; index=13088; tab=t.0] 2.1.1.7. Quản lý tồn kho
+[211; index=13113; tab=t.0] Quản lý có thể tra cứu số lượng tồn của từng sản phẩm, tìm kiếm theo mã hoặc tên và lọc sản phẩm sắp hết hoặc hết hàng. Sản phẩm bị ẩn vẫn được theo dõi trong kho.
+[212; index=13277; tab=t.0] Khi kiểm kê phát hiện chênh lệch hoặc phát sinh hao hụt, Quản lý điều chỉnh số lượng thực tế và ghi rõ lý do. Hệ thống lưu số lượng trước và sau điều chỉnh, người thực hiện và thời gian để phục vụ đối chiếu. Tồn kho được cập nhật khi xác nhận nhập hàng, thanh toán đơn hàng hoặc điều chỉnh tồn.
+[213; index=13572; tab=t.0] 2.1.1.8. Thống kê và báo cáo
+[214; index=13601; tab=t.0] Quản lý xem thống kê doanh thu, số lượng sản phẩm bán ra, tình hình tồn kho và khách hàng mua nhiều. Các báo cáo bán hàng được lọc theo khoảng thời gian; danh sách sản phẩm có thể sắp xếp theo số lượng bán để xác định sản phẩm bán ra. Khách hàng mua nhiều được xếp hạng theo tổng giá trị mua.
+[215; index=13894; tab=t.0] Số liệu bán hàng chỉ được tổng hợp từ các đơn đã thanh toán, theo thời điểm thanh toán và đơn giá lưu trong đơn hàng. Báo cáo tồn kho phản ánh số lượng hiện tại.
+[216; index=14056; tab=t.0] 2.1.2. Xác định yêu cầu hệ thống
+[217; index=14089; tab=t.0] 2.1.2.1. Vấn đề
+[218; index=14105; tab=t.0] Việc quản lý thông tin sản phẩm, khách hàng, nhân viên và các giao dịch bằng sổ sách hoặc bảng tính rời rạc có thể gây khó khăn khi tra cứu, cập nhật và tổng hợp số liệu. Khi phát sinh nhiều giao dịch nhập và bán hàng, việc ghi nhận thiếu hoặc trùng thông tin có thể dẫn đến chênh lệch tồn kho và mất thời gian đối chiếu.
+[219; index=14427; tab=t.0] Cửa hàng cần một hệ thống lưu trữ tập trung thông tin sản phẩm, khách hàng, nhân viên, phiếu nhập và đơn hàng. Hệ thống hỗ trợ quản lý nhập hàng, bán hàng, tồn kho và thống kê báo cáo; phân chia quyền sử dụng giữa Quản lý và Nhân viên. Số lượng tồn được cập nhật theo các giao dịch nhập, bán và điều chỉnh kho để phục vụ tra cứu, đối chiếu.
+[220; index=14768; tab=t.0] 2.1.2.2. Yêu cầu chức năng
+[221; index=14795; tab=t.0] Hệ thống cung cấp các chức năng sau cho Quản lý và Nhân viên:
+[222; index=14860; tab=t.0] Nhóm chức năng
+[223; index=14876; tab=t.0] Người thực hiện và yêu cầu
+[224; index=14905; tab=t.0] Đăng nhập
+[225; index=14916; tab=t.0] Quản lý và Nhân viên đăng nhập bằng tài khoản, mật khẩu được cấp và sử dụng các chức năng phù hợp với vai trò. Tài khoản bị vô hiệu hóa không được phép đăng nhập. 
+[226; index=15082; tab=t.0] Quản lý Sản phẩm
+[227; index=15100; tab=t.0] Quản lý thêm mới, chỉnh sửa, ẩn hoặc hiển thị lại sản phẩm. 
+[228; index=15161; tab=t.0] Quản lý và Nhân viên xem danh sách, tìm kiếm theo mã, tên hoặc loại sản phẩm và tra cứu số lượng tồn kho. Sản phẩm bị ẩn không được chọn khi lập đơn bán mới. 
+[229; index=15322; tab=t.0] Quản lý khách hàng
+[230; index=15342; tab=t.0] Quản lý và Nhân viên thêm hồ sơ, tìm kiếm, xem thông tin và tra cứu lịch sử mua hàng của khách hàng. 
+[231; index=15444; tab=t.0] Quản lý được cập nhật thông tin khách hàng. Hệ thống hỗ trợ kiểm tra thông tin trùng lặp; lịch sử mua hàng chỉ bao gồm các đơn đã thanh toán. 
+[232; index=15589; tab=t.0] Quản lý nhân viên
+[233; index=15608; tab=t.0] Quản lý thêm, chỉnh sửa, tra cứu thông tin nhân viên; tạo, vô hiệu hóa và kích hoạt lại tài khoản nhân viên. Tài khoản được tạo mặc định có vai trò Nhân viên. Hệ thống chỉ có một tài khoản Quản lý được thiết lập ban đầu. 
+[234; index=15832; tab=t.0] Quản lý nhập hàng
+[235; index=15851; tab=t.0] Quản lý lập phiếu nhập với thông tin sản phẩm, kích cỡ, số lượng và đơn giá nhập; xác nhận hoặc hủy phiếu đang Chờ xác nhận. Khi xác nhận, hệ thống tăng tồn kho và ghi lịch sử nhập kho.
+[236; index=16037; tab=t.0] Quản lý và Nhân viên xem danh sách, tìm kiếm theo mã, lọc theo trạng thái và xem chi tiết phiếu nhập. 
+[237; index=16142; tab=t.0] Quản lý bán hàng, đơn hàng
+[238; index=16170; tab=t.0] Nhân viên lập đơn cho khách hàng có hồ sơ, chọn sản phẩm đang hiển thị, kích cỡ và số lượng; thực hiện thanh toán bằng tiền mặt hoặc chuyển khoản. Hệ thống tính tổng tiền, kiểm tra tồn kho và giảm tồn khi thanh toán thành công. 
+[239; index=16399; tab=t.0] Quản lý và Nhân viên tra cứu, lọc đơn theo trạng thái, xem chi tiết, hủy đơn Chờ thanh toán.  
+[240; index=16496; tab=t.0] Tồn kho
+[241; index=16505; tab=t.0] Quản lý tra cứu tồn kho, tìm kiếm sản phẩm theo mã hoặc tên, lọc sản phẩm sắp hết hoặc hết hàng và điều chỉnh tồn kho khi kiểm kê hoặc phát sinh hao hụt. Mỗi lần điều chỉnh phải ghi lý do, số lượng trước và sau điều chỉnh, người thực hiện và thời gian. Sản phẩm bị ẩn vẫn được theo dõi tồn kho.
+[242; index=16802; tab=t.0] Thống kê, báo cáo
+[243; index=16821; tab=t.0] Quản lý xem thống kê doanh thu, số lượng sản phẩm bán ra, khách hàng mua nhiều và tình hình tồn kho. Báo cáo bán hàng được lọc theo khoảng thời gian và chỉ tổng hợp các đơn Đã thanh toán. Khách hàng mua nhiều được xếp hạng theo tổng giá trị mua; báo cáo tồn kho phản ánh số lượng hiện tại. 
+[244; index=17113; tab=t.0] 2.1.2.3. Yêu cầu phi chức năng
+[245; index=17147; tab=t.0] STT
+[246; index=17152; tab=t.0] Nhóm yêu cầu
+[247; index=17166; tab=t.0] Nội dung yêu cầu
+[248; index=17185; tab=t.0] 1
+[249; index=17188; tab=t.0] Khả năng sử dụng
+[250; index=17206; tab=t.0] Giao diện sử dụng tiếng Việt, bố cục rõ ràng và thống nhất, thuận tiện cho Quản lý và Nhân viên thao tác. Các trường bắt buộc, lỗi nhập liệu và kết quả xử lý được thông báo dễ hiểu. 
+[251; index=17391; tab=t.0] 2
+[252; index=17394; tab=t.0] Bảo mật và phân quyền
+[253; index=17417; tab=t.0] Người dùng phải đăng nhập trước khi truy cập hệ thống. Quyền thực hiện chức năng được kiểm tra theo vai trò Quản lý hoặc Nhân viên. Tài khoản bị vô hiệu hóa không được phép đăng nhập.  Mật khẩu được lưu dưới dạng băm và không hiển thị công khai. 
+[254; index=17666; tab=t.0] 3
+[255; index=17669; tab=t.0] Tính chính xác và độ tin cậy
+[256; index=17699; tab=t.0] Thông tin phiếu nhập, đơn hàng và số lượng tồn kho phải được cập nhật nhất quán; không cho phép bán vượt số lượng tồn. Khi xác nhận phiếu nhập hoặc thanh toán đơn hàng, thông tin giao dịch, số lượng tồn kho và lịch sử biến động phải được cập nhật đồng bộ. Nếu xử lý thất bại, hệ thống không ghi nhận các thay đổi dở dang . Dữ liệu giao dịch đã lưu được giữ để tra cứu và đối chiếu. 
+[257; index=18084; tab=t.0] 4
+[258; index=18087; tab=t.0] Hiệu năng xử lý và khả năng bảo trì
+[259; index=18124; tab=t.0] Hệ thống đáp ứng việc tra cứu, nhập hàng và bán hàng khi nhiều tài khoản cùng sử dụng trong phạm vi cửa hàng. Các nhóm chức năng được tổ chức rõ ràng, thuận tiện cho việc sửa lỗi và bổ sung chức năng. 
+[260; index=18327; tab=t.0] 2.1.3. Bảng mô tả vai trò và nghiệp vụ
+[261; index=18369; tab=t.0] STT
+[262; index=18374; tab=t.0] Đối tượng
+[263; index=18385; tab=t.0] Vai trò trong nghiệp vụ
+[264; index=18411; tab=t.0] 1
+[265; index=18414; tab=t.0] Quản lý
+[266; index=18423; tab=t.0] Thêm, chỉnh sửa và thay đổi trạng thái hiển thị sản phẩm; thêm, cập nhật và tra cứu hồ sơ khách hàng, xem lịch sử mua hàng. Quản lý thông tin nhân viên; tạo, vô hiệu hóa và kích hoạt lại tài khoản Nhân viên. Lập, xác nhận, hủy phiếu nhập Chờ xác nhận và tra cứu phiếu nhập. Theo dõi, điều chỉnh tồn kho và xem thống kê báo cáo. Tra cứu đơn hàng, hủy đơn Chờ thanh toán. Quản lý đảm nhận các phần thống kê, doanh thu, sản phẩm bán ra, tồn kho và khách hàng mua nhiều nhất.
+[267; index=18897; tab=t.0] 2
+[268; index=18900; tab=t.0] Nhân viên
+[269; index=18911; tab=t.0] Xem danh sách, tìm kiếm sản phẩm và tra cứu số lượng tồn kho để phục vụ bán hàng. Thêm hồ sơ khách hàng, tra cứu thông tin và lịch sử mua hàng. Xem danh sách, tìm kiếm, lọc theo trạng thái và xem chi tiết phiếu nhập. Lập đơn hàng, xác nhận thanh toán; tra cứu đơn hàng, hủy đơn Chờ thanh toán. 
+[270; index=19207; tab=t.0] 2.1.4. Mục tiêu của hệ thống quản lý cửa hàng cây cảnh
+[271; index=19262; tab=t.0] Hệ thống quản lý cửa hàng cây cảnh được xây dựng nhằm hỗ trợ quản lý tập trung thông tin sản phẩm, khách hàng, nhân viên và các giao dịch nhập, bán hàng. Việc ứng dụng phần mềm giúp giảm các thao tác thủ công, hạn chế sai sót trong cập nhật dữ liệu và thuận tiện cho việc tìm kiếm, tra cứu thông tin.
+[272; index=19563; tab=t.0] Hệ thống hỗ trợ theo dõi số lượng tồn kho, ghi nhận lịch sử nhập xuất và điều chỉnh tồn kho để phục vụ đối chiếu. Đồng thời, các báo cáo về doanh thu, sản phẩm bán ra, khách hàng mua nhiều và tình hình tồn kho giúp Quản lý theo dõi hoạt động kinh doanh và lập kế hoạch phù hợp cho cửa hàng.
+[273; index=19854; tab=t.0] 2.1.5. Giới hạn phạm vi của hệ thống 	Hệ thống phục vụ việc quản lý tại một cửa hàng kinh doanh cây cảnh và các sản phẩm liên quan. Phạm vi chức năng bao gồm đăng nhập, quản lý sản phẩm, khách hàng, nhân viên, nhập hàng, bán hàng và đơn hàng, tồn kho, thống kê và báo cáo.
+[274; index=20128; tab=t.0] Hệ thống có một tài khoản Quản lý được thiết lập ban đầu. Các tài khoản do Quản lý tạo mặc định có vai trò Nhân viên. Quyền sử dụng chức năng được xác định theo hai vai trò này; hệ thống không cung cấp chức năng cấp thêm vai trò Quản lý hoặc xem thông tin cá nhân của tài khoản đang đăng nhập.
+[275; index=20422; tab=t.0] Mỗi đơn hàng phải gắn với một hồ sơ khách hàng. Đơn hàng được lưu ở trạng thái Chờ thanh toán và chỉ làm giảm tồn kho khi thanh toán thành công. Hệ thống cho phép hủy đơn Chờ thanh toán; phạm vi đề tài chưa bao gồm trả hàng, hoàn tiền, hoàn kho sau thanh toán, tự động giữ chỗ sản phẩm khi lập đơn hoặc tự động lập phiếu nhập hàng.
+[276; index=20761; tab=t.0] CHƯƠNG 3: PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG
+[277; index=20802; tab=t.0] 3.1. Yêu cầu nghiệp vụ hệ thống 
+[278; index=20835; tab=t.0] Sơ đồ phân rã chức năng BFD dưới đây thể hiện các nhóm chức năng và chức năng con của hệ thống, làm cơ sở xây dựng sơ đồ Use Case.
+[279; index=20966; tab=t.0]   
+[280; index=20970; tab=t.0] Hình 3.1. Sơ đồ phân rã chức năng (BFD) của hệ thống quản lý cửa hàng cây cảnh
+[281; index=21049; tab=t.0] 3.2. Đặc tả các Use Case hệ thống
+[282; index=21083; tab=t.0] Sơ đồ Use Case tổng quát hệ thống:
+[283; index=21118; tab=t.0]  
+[284; index=21121; tab=t.0] Hình 3.2.0. Use Case tổng quát của hệ thống quản lý cửa hàng cây cảnh
+[285; index=21193; tab=t.0] 3.2.1. Các chức năng hệ thống chung - UC1
+[286; index=21238; tab=t.0] Hình 3.2.1. Sơ đồ use case cho chức năng hệ thống dùng chung
+[287; index=21299; tab=t.0] UC1 - Đăng nhập
+[288; index=21318; tab=t.0] Thuộc tính 
+[289; index=21331; tab=t.0] Nội dung
+[290; index=21344; tab=t.0] Use Case ID
+[291; index=21357; tab=t.0] UC1
+[292; index=21365; tab=t.0] Name Use Case
+[293; index=21380; tab=t.0] Đăng nhập
+[294; index=21394; tab=t.0] Summary
+[295; index=21403; tab=t.0] Cho phép Quản lý và Nhân viên đăng nhập bằng tài khoản được cấp để sử dụng các chức năng theo vai trò. 
+[296; index=21511; tab=t.0] Actor(s)
+[297; index=21521; tab=t.0] Nhân viên, Quản lý
+[298; index=21544; tab=t.0] Precondition 
+[299; index=21559; tab=t.0] Người dùng đã có tài khoản và chưa đăng nhập
+[300; index=21608; tab=t.0] Postcondition 
+[301; index=21624; tab=t.0] Người dùng đăng nhập thành công và được chuyển đến giao diện theo vai trò
+[302; index=21702; tab=t.0] Basic Course of Events:
+[303; index=21727; tab=t.0] Actor Action
+[304; index=21741; tab=t.0] System Response
+[305; index=21761; tab=t.0] 1. Người dùng mở hệ thống hoặc chọn chức năng Đăng nhập
+[306; index=21818; tab=t.0] 2. Hệ thống hiển thị giao diện đăng nhập
+[307; index=21863; tab=t.0] 3. Người dùng nhập tên đăng nhập và mật khẩu, bấm Đăng nhập
+[308; index=21924; tab=t.0] 4. Hệ thống kiểm tra dữ liệu nhập và đối chiếu thông tin tài khoản
+[309; index=21997; tab=t.0] 5. Hệ thống xác nhận thông tin hợp lệ và kiểm tra trạng thái tài khoản
+[310; index=22074; tab=t.0] 6. Hệ thống ghi nhận phiên đăng nhập và hiển thị giao diện chính theo vai trò (Nhân viên / Quản lý)
+[311; index=22176; tab=t.0] Alternative Paths
+[312; index=22195; tab=t.0] 5.1. Sai tên đăng nhập hoặc mật khẩu
+[313; index=22232; tab=t.0] 5.1.1. Hệ thống thông báo “Tên đăng nhập hoặc mật khẩu không chính xác.” Kết thúc lượt thực hiện chức năng.
+[314; index=22340; tab=t.0] 5.2. Tài khoản đã ngưng hoạt động
+[315; index=22374; tab=t.0] 5.2.1. Hệ thống thông báo “Tài khoản đã ngưng hoạt động.” Kết thúc lượt thực hiện chức năng.
+[316; index=22470; tab=t.0] 3.2.2. Quản lý sản phẩm - UC2
+[317; index=22501; tab=t.0]  
+[318; index=22504; tab=t.0] Hình 3.2.2. Sơ đồ use case cho quản lý sản phẩm
+[319; index=22552; tab=t.0] UC2.1 - Thêm sản phẩm 
+[320; index=22578; tab=t.0] Thuộc tính 
+[321; index=22591; tab=t.0] Nội dung
+[322; index=22604; tab=t.0] Use Case ID
+[323; index=22617; tab=t.0] UC2.1
+[324; index=22627; tab=t.0] Name Use Case
+[325; index=22642; tab=t.0] Thêm sản phẩm 
+[326; index=22661; tab=t.0] Summary
+[327; index=22670; tab=t.0] Cho phép Quản lý thêm sản phẩm mới vào hệ thống 
+[328; index=22723; tab=t.0] Actor(s)
+[329; index=22733; tab=t.0] Quản lý 
+[330; index=22746; tab=t.0] Precondition 
+[331; index=22761; tab=t.0] 1. Quản lý đã đăng nhập thành công. 
+[332; index=22798; tab=t.0] 2. truy cập chức năng Quản lý sản phẩm. 
+[333; index=22843; tab=t.0] Postcondition 
+[334; index=22859; tab=t.0] Sản phẩm mới được lưu và xuất hiện trong danh sách. Số lượng tồn kho không tăng khi thêm sản phẩm. 
+[335; index=22963; tab=t.0] Basic Course of Events:
+[336; index=22988; tab=t.0] Actor Action
+[337; index=23002; tab=t.0] System Response 
+[338; index=23023; tab=t.0] 1. Quản lý chọn Thêm sản phẩm. 
+[339; index=23056; tab=t.0] 2. Hệ thống hiển thị giao diện nhập thông tin sản phẩm. 
+[340; index=23118; tab=t.0] 3. Quản lý nhập thông tin sản phẩm . 
+[341; index=23162; tab=t.0] 4. Quản lý chọn Lưu. 
+[342; index=23185; tab=t.0] 5. Hệ thống kiểm tra thông tin. 
+[343; index=23225; tab=t.0] 6. Hệ thống lưu sản phẩm
+[344; index=23256; tab=t.0] 7. Hệ thống thông báo thành công và cập nhật danh sách. 
+[345; index=23315; tab=t.0] Alternative Paths
+[346; index=23334; tab=t.0] 4.1. Huỷ thao tác 
+[347; index=23353; tab=t.0] 4.1.1. Quản lý chọn Hủy thay vì Lưu. 
+[348; index=23391; tab=t.0] 4.1.2. Hệ thống không lưu sản phẩm và trở về danh sách. 
+[349; index=23448; tab=t.0] Kết thúc lượt thực hiện chức năng. 
+[350; index=23484; tab=t.0] 5.1. Thông tin không hợp lệ
+[351; index=23512; tab=t.0] 5.1.1. Hệ thống thông báo các trường thông tin không hợp lệ.
+[352; index=23573; tab=t.0] 5.1.2. Hệ thống không lưu sản phẩm. 
+[353; index=23610; tab=t.0] Kết thúc lượt thực hiện chức năng.  
+[354; index=23647; tab=t.0] 5.2. Mã sản phẩm đã tồn tại 
+[355; index=23676; tab=t.0] 5.2.1. Hệ thống thông báo “Mã sản phẩm đã tồn tại”.
+[356; index=23728; tab=t.0] 5.2.2. Hệ thống không lưu sản phẩm. 
+[357; index=23765; tab=t.0] Kết thúc lượt thực hiện chức năng. 
+[358; index=23805; tab=t.0] UC2.2 - Thay đổi trạng thái hiển thị sản phẩm 
+[359; index=23855; tab=t.0] Thuộc tính 
+[360; index=23868; tab=t.0] Nội dung
+[361; index=23881; tab=t.0] Use Case ID
+[362; index=23894; tab=t.0] UC2.2
+[363; index=23904; tab=t.0] Name Use Case
+[364; index=23919; tab=t.0] Thay đổi trạng thái hiển thị sản phẩm 
+[365; index=23962; tab=t.0] Summary
+[366; index=23971; tab=t.0] Cho phép Quản lý ẩn hoặc hiển thị lại sản phẩm. 
+[367; index=24024; tab=t.0] Actor(s)
+[368; index=24034; tab=t.0] Quản lý 
+[369; index=24047; tab=t.0] Precondition 
+[370; index=24062; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý sản phẩm. 
+[371; index=24124; tab=t.0] Sản phẩm cần thay đổi trạng thái tồn tại trong hệ thống   
+[372; index=24187; tab=t.0] Postcondition 
+[373; index=24203; tab=t.0] Trạng thái hiển thị của sản phẩm được cập nhật. 
+[374; index=24252; tab=t.0] Thông tin sản phẩm, số lượng tồn kho và các giao dịch trước đó được giữ nguyên. 
+[375; index=24333; tab=t.0] Sản phẩm bị ẩn không được chọn khi lập đơn bán mới.
+[376; index=24389; tab=t.0] Basic Course of Events:
+[377; index=24414; tab=t.0] Actor Action
+[378; index=24428; tab=t.0] System Response 
+[379; index=24449; tab=t.0] 1. Quản lý chọn sản phẩm cần thay đổi trạng thái hiển thị. 
+[380; index=24510; tab=t.0] 2. Hệ thống hiển thị thông tin và trạng thái hiện tại của sản phẩm.  
+[381; index=24584; tab=t.0] 3. Quản lý chọn Ẩn sản phẩm hoặc Hiển thị lại sản phẩm, tùy trạng thái hiện tại. 
+[382; index=24667; tab=t.0] 4. Hệ thống yêu cầu xác nhận thay đổi trạng thái hiển thị. 
+[383; index=24731; tab=t.0] 5. Quản lý chọn Xác nhận. 
+[384; index=24759; tab=t.0] 6. Hệ thống cập nhật trạng thái hiển thị của sản phẩm. 
+[385; index=24821; tab=t.0] 7. Hệ thống thông báo thành công và cập nhật danh sách sản phẩm. 
+[386; index=24889; tab=t.0] Alternative Paths
+[387; index=24908; tab=t.0] 5.1. Hủy thao tác 
+[388; index=24927; tab=t.0] 5.1.1. Quản lý chọn Hủy tại thông báo xác nhận.
+[389; index=24975; tab=t.0] 5.1.2. Hệ thống giữ nguyên trạng thái hiển thị của sản phẩm và trở về danh sách. Kết thúc lượt thực hiện chức năng. 
+[390; index=25101; tab=t.0] UC2.3 - Sửa sản phẩm
+[391; index=25125; tab=t.0] Thuộc tính 
+[392; index=25138; tab=t.0] Nội dung
+[393; index=25151; tab=t.0] Use Case ID
+[394; index=25164; tab=t.0] UC2.3
+[395; index=25174; tab=t.0] Name Use Case
+[396; index=25189; tab=t.0] Sửa sản phẩm 
+[397; index=25207; tab=t.0] Summary
+[398; index=25216; tab=t.0] Cho phép Quản lý chỉnh sửa thông tin sản phẩm.
+[399; index=25267; tab=t.0] Actor(s)
+[400; index=25277; tab=t.0] Quản lý 
+[401; index=25290; tab=t.0] Precondition 
+[402; index=25305; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý sản phẩm. 
+[403; index=25367; tab=t.0] Sản phẩm cần chỉnh sửa tồn tại trong hệ thống 
+[404; index=25418; tab=t.0] Postcondition 
+[405; index=25434; tab=t.0] Thông tin sản phẩm được cập nhật khi lưu thành công.
+[406; index=25487; tab=t.0] Số lượng tồn kho và thông tin trong các giao dịch trước đó được giữ nguyên.
+[407; index=25567; tab=t.0] Basic Course of Events:
+[408; index=25592; tab=t.0] Actor Action
+[409; index=25606; tab=t.0] System Response 
+[410; index=25627; tab=t.0] 1. Quản lý chọn sản phẩm cần chỉnh sửa. 
+[411; index=25669; tab=t.0] 2. Hệ thống hiển thị thông tin sản phẩm. 
+[412; index=25715; tab=t.0] 3. Quản lý chọn Sửa sản phẩm. 
+[413; index=25747; tab=t.0] 4. Hệ thống hiển thị giao diện chỉnh sửa thông tin sản phẩm. 
+[414; index=25813; tab=t.0] 5. Quản lý chỉnh sửa thông tin sản phẩm. 
+[415; index=25861; tab=t.0] 6. Quản lý chọn Lưu. 
+[416; index=25884; tab=t.0] 7. Hệ thống kiểm tra thông tin sản phẩm. 
+[417; index=25933; tab=t.0] 8. Hệ thống lưu thông tin sản phẩm đã chỉnh sửa. 
+[418; index=25989; tab=t.0] 9. Hệ thống thông báo thành công và cập nhật danh sách sản phẩm. 
+[419; index=26057; tab=t.0] Alternative Paths
+[420; index=26076; tab=t.0] 6.1. Hủy thao tác
+[421; index=26094; tab=t.0] 6.1.1. Quản lý chọn Hủy thay vì Lưu.
+[422; index=26131; tab=t.0] 6.1.2. Hệ thống không lưu các thay đổi và trở về danh sách sản phẩm. 
+[423; index=26201; tab=t.0] Kết thúc lượt thực hiện chức năng. 
+[424; index=26237; tab=t.0] 7.1. Thông tin không hợp lệ 
+[425; index=26266; tab=t.0] 7.1.1. Hệ thống thông báo các trường thông tin không hợp lệ.
+[426; index=26327; tab=t.0] 7.1.2. Hệ thống không lưu các thay đổi. 
+[427; index=26368; tab=t.0] Kết thúc lượt thực hiện chức năng. 
+[428; index=26412; tab=t.0] UC2.4 - Tra cứu thông tin sản phẩm
+[429; index=26450; tab=t.0] Thuộc tính 
+[430; index=26463; tab=t.0] Nội dung
+[431; index=26476; tab=t.0] Use Case ID
+[432; index=26489; tab=t.0] UC2.4
+[433; index=26499; tab=t.0] Name Use Case
+[434; index=26514; tab=t.0] Tra cứu thông tin sản phẩm
+[435; index=26545; tab=t.0] Summary
+[436; index=26554; tab=t.0] Cho phép Quản lý và Nhân viên xem danh sách, tìm kiếm và tra cứu thông tin sản phẩm, bao gồm số lượng tồn kho.
+[437; index=26669; tab=t.0] Actor(s)
+[438; index=26679; tab=t.0] Quản lý, Nhân viên 
+[439; index=26703; tab=t.0] Precondition 
+[440; index=26718; tab=t.0] Quản lý hoặc Nhân viên đã đăng nhập thành công. 
+[441; index=26771; tab=t.0] Postcondition 
+[442; index=26787; tab=t.0] Danh sách sản phẩm hoặc thông tin sản phẩm được hiển thị theo yêu cầu tra cứu. 
+[443; index=26867; tab=t.0] Dữ liệu sản phẩm và số lượng tồn kho không thay đổi. 
+[444; index=26925; tab=t.0] Basic Course of Events:
+[445; index=26950; tab=t.0] Actor Action
+[446; index=26964; tab=t.0] System Response 
+[447; index=26985; tab=t.0] 1. Quản lý hoặc Nhân viên chọn chức năng Quản lý sản phẩm. 
+[448; index=27046; tab=t.0] 2. Hệ thống hiển thị danh sách sản phẩm. 
+[449; index=27092; tab=t.0] 3. Quản lý hoặc Nhân viên nhập mã, tên hoặc chọn loại sản phẩm cần tìm. 
+[450; index=27166; tab=t.0] 4. Hệ thống hiển thị danh sách sản phẩm phù hợp với điều kiện tìm kiếm.
+[451; index=27242; tab=t.0] 5. Quản lý hoặc Nhân viên chọn sản phẩm cần xem. 
+[452; index=27293; tab=t.0] 6. Hệ thống hiển thị thông tin chi tiết sản phẩm và số lượng tồn kho theo từng kích cỡ. 
+[453; index=27384; tab=t.0] Alternative Paths
+[454; index=27403; tab=t.0] 3.1. Xem trực tiếp từ danh sách 
+[455; index=27436; tab=t.0] 3.1.1. Quản lý hoặc Nhân viên chọn sản phẩm trong danh sách mà không tìm kiếm.
+[456; index=27515; tab=t.0] 3.1.2. Tiếp tục tại bước 6. 
+[457; index=27544; tab=t.0] 4.1. Không tìm thấy sản phẩm 
+[458; index=27574; tab=t.0] 4.1.1. Hệ thống thông báo “Không tìm thấy sản phẩm phù hợp” và hiển thị danh sách kết quả trống.
+[459; index=27671; tab=t.0] 4.1.2. Kết thúc lượt thực hiện chức năng. 
+[460; index=27718; tab=t.0] 3.2.3. Quản lý khách hàng - UC3
+[461; index=27751; tab=t.0]   
+[462; index=27755; tab=t.0] Hình 3.2.3. Sơ đồ use case cho quản lý khách hàng
+[463; index=27805; tab=t.0] UC3.1 - Thêm hồ sơ khách hàng
+[464; index=27839; tab=t.0] Thuộc tính 
+[465; index=27852; tab=t.0] Nội dung
+[466; index=27865; tab=t.0] Use Case ID
+[467; index=27878; tab=t.0] UC3.1
+[468; index=27888; tab=t.0] Name Use Case
+[469; index=27903; tab=t.0] Thêm hồ sơ khách hàng
+[470; index=27929; tab=t.0] Summary
+[471; index=27938; tab=t.0] Cho phép Quản lý và Nhân viên thêm hồ sơ khách hàng mới. 
+[472; index=28000; tab=t.0] Actor(s)
+[473; index=28010; tab=t.0]  Quản lý, Nhân viên
+[474; index=28034; tab=t.0] Precondition 
+[475; index=28049; tab=t.0] Quản lý hoặc Nhân viên đã đăng nhập và truy cập chức năng Quản lý khách hàng. 
+[476; index=28132; tab=t.0] Postcondition 
+[477; index=28148; tab=t.0] Hồ sơ khách hàng mới được lưu và xuất hiện trong danh sách khi thêm thành công.
+[478; index=28232; tab=t.0] Basic Course of Events:
+[479; index=28257; tab=t.0] Actor Action
+[480; index=28271; tab=t.0] System Response 
+[481; index=28292; tab=t.0] 1. Quản lý hoặc Nhân viên chọn Thêm khách hàng.  
+[482; index=28343; tab=t.0] 2. Hệ thống hiển thị giao diện nhập thông tin khách hàng.
+[483; index=28405; tab=t.0] 3. Quản lý hoặc Nhân viên nhập thông tin khách hàng. 
+[484; index=28466; tab=t.0] 4. Quản lý hoặc Nhân viên chọn Lưu.
+[485; index=28503; tab=t.0] 5. Hệ thống kiểm tra tính hợp lệ và trùng lặp của thông tin khách hàng.
+[486; index=28581; tab=t.0] 6. Hệ thống lưu hồ sơ khách hàng mới. 
+[487; index=28626; tab=t.0] 7. Hệ thống thông báo thành công và cập nhật danh sách khách hàng.
+[488; index=28695; tab=t.0] Alternative Paths
+[489; index=28714; tab=t.0] 4.1. Hủy thao tác
+[490; index=28732; tab=t.0] 4.1.1. Quản lý hoặc Nhân viên chọn Hủy thay vì Lưu.
+[491; index=28784; tab=t.0] 4.1.2. Hệ thống không lưu hồ sơ khách hàng và trở về danh sách. Kết thúc lượt thực hiện chức năng. 
+[492; index=28884; tab=t.0] 5.1. Thông tin không hợp lệ
+[493; index=28912; tab=t.0] 5.1.1. Hệ thống thông báo các trường thông tin không hợp lệ.
+[494; index=28973; tab=t.0] 5.1.2. Hệ thống không lưu hồ sơ khách hàng.
+[495; index=29017; tab=t.0] Kết thúc lượt thực hiện chức năng. 
+[496; index=29053; tab=t.0] 5.2. Hồ sơ khách hàng đã tồn tại 
+[497; index=29087; tab=t.0] 5.2.1. Hệ thống thông báo “Khách hàng đã tồn tại trong hệ thống”.
+[498; index=29153; tab=t.0] 5.2.2. Hệ thống không tạo hồ sơ khách hàng mới. Kết thúc lượt thực hiện chức năng.
+[499; index=29240; tab=t.0] UC3.2 - Cập nhật thông tin khách hàng
+[500; index=29281; tab=t.0] Thuộc tính 
+[501; index=29294; tab=t.0] Nội dung
+[502; index=29307; tab=t.0] Use Case ID
+[503; index=29320; tab=t.0] UC3.2
+[504; index=29330; tab=t.0] Name Use Case
+[505; index=29345; tab=t.0] Cập nhật thông tin khách hàng
+[506; index=29379; tab=t.0] Summary
+[507; index=29388; tab=t.0] Cho phép Quản lý cập nhật thông tin hồ sơ khách hàng. 
+[508; index=29447; tab=t.0] Actor(s)
+[509; index=29457; tab=t.0]  Quản lý 
+[510; index=29471; tab=t.0] Precondition 
+[511; index=29486; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý khách hàng. 
+[512; index=29550; tab=t.0] Hồ sơ khách hàng cần cập nhật tồn tại trong hệ thống. 
+[513; index=29609; tab=t.0] Postcondition 
+[514; index=29625; tab=t.0] Thông tin khách hàng được cập nhật và hiển thị trong danh sách khi lưu thành công.
+[515; index=29712; tab=t.0] Basic Course of Events:
+[516; index=29737; tab=t.0] Actor Action
+[517; index=29751; tab=t.0] System Response 
+[518; index=29772; tab=t.0] 1. Quản lý chọn khách hàng cần cập nhật.
+[519; index=29814; tab=t.0] 2. Hệ thống hiển thị thông tin khách hàng.
+[520; index=29861; tab=t.0] 3. Quản lý chọn Cập nhật thông tin. 
+[521; index=29899; tab=t.0] 4. Hệ thống hiển thị giao diện chỉnh sửa thông tin khách hàng.
+[522; index=29966; tab=t.0] 5. Quản lý chỉnh sửa thông tin khách hàng. 
+[523; index=30017; tab=t.0]  6. Quản lý chọn Lưu. 
+[524; index=30041; tab=t.0] 7. Hệ thống kiểm tra tính hợp lệ và trùng lặp của thông tin khách hàng.
+[525; index=30119; tab=t.0] 8. Hệ thống lưu thông tin khách hàng đã chỉnh sửa. 
+[526; index=30177; tab=t.0] 9. Hệ thống thông báo thành công và cập nhật danh sách khách hàng.
+[527; index=30246; tab=t.0] Alternative Paths
+[528; index=30265; tab=t.0] 6.1. Hủy thao tác
+[529; index=30283; tab=t.0] 6.1.1. Quản lý chọn Hủy thay vì Lưu.
+[530; index=30320; tab=t.0] 6.1.2. Hệ thống không lưu các thay đổi và trở về danh sách khách hàng. Kết thúc lượt thực hiện chức năng.
+[531; index=30426; tab=t.0] 7.1. Thông tin không hợp lệ
+[532; index=30454; tab=t.0] 7.1.1. Hệ thống thông báo các trường thông tin không hợp lệ.
+[533; index=30515; tab=t.0] 7.1.2. Hệ thống không lưu các thay đổi. Kết thúc lượt thực hiện chức năng.
+[534; index=30590; tab=t.0] 7.2. Thông tin trùng với hồ sơ khách hàng khác
+[535; index=30637; tab=t.0] 7.2.1. Hệ thống thông báo “Thông tin trùng với hồ sơ khách hàng khác”.
+[536; index=30708; tab=t.0] 7.2.2. Hệ thống không lưu các thay đổi. Kết thúc lượt thực hiện chức năng.
+[537; index=30787; tab=t.0] UC3.3 - Tra cứu thông tin khách hàng
+[538; index=30827; tab=t.0] Thuộc tính 
+[539; index=30840; tab=t.0] Nội dung
+[540; index=30853; tab=t.0] Use Case ID
+[541; index=30866; tab=t.0] UC3.3
+[542; index=30876; tab=t.0] Name Use Case
+[543; index=30891; tab=t.0] Tra cứu thông tin khách hàng
+[544; index=30924; tab=t.0] Summary
+[545; index=30933; tab=t.0] Cho phép Quản lý và Nhân viên xem danh sách, tìm kiếm và tra cứu thông tin hồ sơ khách hàng. 
+[546; index=31031; tab=t.0] Actor(s)
+[547; index=31041; tab=t.0] Quản lý, Nhân viên
+[548; index=31064; tab=t.0] Precondition 
+[549; index=31079; tab=t.0] Quản lý hoặc Nhân viên đã đăng nhập thành công.
+[550; index=31131; tab=t.0] Postcondition 
+[551; index=31147; tab=t.0] Danh sách khách hàng hoặc thông tin khách hàng được hiển thị theo yêu cầu tra cứu.
+[552; index=31230; tab=t.0] Dữ liệu khách hàng không thay đổi.   
+[553; index=31272; tab=t.0] Basic Course of Events:
+[554; index=31297; tab=t.0] Actor Action
+[555; index=31311; tab=t.0] System Response 
+[556; index=31332; tab=t.0] 1. Quản lý hoặc Nhân viên chọn chức năng Quản lý khách hàng.
+[557; index=31394; tab=t.0] 2. Hệ thống hiển thị danh sách khách hàng.  
+[558; index=31443; tab=t.0] 3. Quản lý hoặc Nhân viên nhập thông tin tìm kiếm khách hàng.
+[559; index=31506; tab=t.0] 4. Hệ thống hiển thị danh sách khách hàng phù hợp với điều kiện tìm kiếm.
+[560; index=31584; tab=t.0] 5. Quản lý hoặc Nhân viên chọn khách hàng cần xem.
+[561; index=31636; tab=t.0] 6. Hệ thống hiển thị thông tin chi tiết hồ sơ khách hàng. 
+[562; index=31697; tab=t.0] Alternative Paths
+[563; index=31716; tab=t.0] 3.1. Xem trực tiếp từ danh sách
+[564; index=31748; tab=t.0] 3.1.1. Quản lý hoặc Nhân viên chọn khách hàng trong danh sách mà không tìm kiếm.
+[565; index=31829; tab=t.0] 3.1.2. Tiếp tục tại bước 6. 
+[566; index=31858; tab=t.0] 4.1. Không tìm thấy khách hàng 
+[567; index=31890; tab=t.0] 4.1.1. Hệ thống thông báo “Không tìm thấy khách hàng phù hợp” và hiển thị danh sách kết quả trống.
+[568; index=31989; tab=t.0] 4.1.2. Kết thúc lượt thực hiện chức năng.
+[569; index=32036; tab=t.0] UC3.4 - Xem lịch sử mua
+[570; index=32063; tab=t.0] Thuộc tính 
+[571; index=32076; tab=t.0] Nội dung
+[572; index=32089; tab=t.0] Use Case ID
+[573; index=32102; tab=t.0] UC3.4
+[574; index=32112; tab=t.0] Name Use Case
+[575; index=32127; tab=t.0] Xem lịch sử mua
+[576; index=32147; tab=t.0] Summary
+[577; index=32156; tab=t.0] Cho phép Quản lý và Nhân viên xem lịch sử mua hàng của khách hàng, chỉ bao gồm các đơn hàng đã thanh toán. 
+[578; index=32268; tab=t.0] Actor(s)
+[579; index=32278; tab=t.0] Quản lý, Nhân viên 
+[580; index=32302; tab=t.0] Precondition 
+[581; index=32317; tab=t.0] Quản lý hoặc Nhân viên đã đăng nhập và truy cập chức năng Quản lý khách hàng. 
+[582; index=32396; tab=t.0] Hồ sơ khách hàng cần xem tồn tại trong hệ thống. 
+[583; index=32450; tab=t.0] Postcondition 
+[584; index=32466; tab=t.0] Lịch sử mua hàng hoặc thông báo chưa có đơn hàng đã thanh toán được hiển thị. 
+[585; index=32545; tab=t.0] Dữ liệu khách hàng và đơn hàng không thay đổi. 
+[586; index=32597; tab=t.0] Basic Course of Events:
+[587; index=32622; tab=t.0] Actor Action
+[588; index=32636; tab=t.0] System Response 
+[589; index=32657; tab=t.0] 1. Quản lý hoặc Nhân viên chọn khách hàng cần xem lịch sử mua. 
+[590; index=32722; tab=t.0] 2. Hệ thống hiển thị thông tin khách hàng.
+[591; index=32769; tab=t.0] 3. Quản lý hoặc Nhân viên chọn Xem lịch sử mua.
+[592; index=32818; tab=t.0] 4. Hệ thống hiển thị danh sách đơn hàng đã thanh toán của khách hàng.
+[593; index=32892; tab=t.0] 5. Quản lý hoặc Nhân viên chọn đơn hàng cần xem. 
+[594; index=32943; tab=t.0] 6. Hệ thống hiển thị thông tin chi tiết đơn hàng.
+[595; index=32995; tab=t.0] Alternative Paths
+[596; index=33014; tab=t.0] 4.1. Chưa có đơn hàng đã thanh toán.
+[597; index=33051; tab=t.0] 4.1.1. Hệ thống thông báo “Khách hàng chưa có đơn hàng đã thanh toán” và hiển thị danh sách kết quả trống.
+[598; index=33158; tab=t.0] 4.1.2. Kết thúc lượt thực hiện chức năng. 
+[599; index=33204; tab=t.0] 3.2.4. Quản lý nhân viên - UC4
+[600; index=33238; tab=t.0] Hình 3.2.4. Sơ đồ use case cho quản lý nhân viên
+[601; index=33287; tab=t.0] UC4.1 - Thêm nhân viên mới 
+[602; index=33318; tab=t.0] Thuộc tính 
+[603; index=33331; tab=t.0] Nội dung
+[604; index=33344; tab=t.0] Use Case ID
+[605; index=33357; tab=t.0] UC4.1
+[606; index=33367; tab=t.0] Name Use Case
+[607; index=33382; tab=t.0] Thêm nhân viên mới
+[608; index=33405; tab=t.0] Summary
+[609; index=33414; tab=t.0] Quản lý tạo hồ sơ nhân viên và cấp tài khoản đăng nhập có vai trò Nhân viên. 
+[610; index=33496; tab=t.0] Actor(s)
+[611; index=33506; tab=t.0] Quản lý 
+[612; index=33519; tab=t.0] Precondition 
+[613; index=33534; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý nhân viên. 
+[614; index=33601; tab=t.0] Postcondition 
+[615; index=33617; tab=t.0] Hồ sơ nhân viên và tài khoản tương ứng được tạo. Tài khoản có vai trò Nhân viên, ở trạng thái hoạt động; danh sách nhân viên được cập nhật. 
+[616; index=33762; tab=t.0] Basic Course of Events:
+[617; index=33787; tab=t.0] Actor Action
+[618; index=33801; tab=t.0] System Response 
+[619; index=33822; tab=t.0] 1. Quản lý chọn chức năng Thêm nhân viên. 
+[620; index=33866; tab=t.0] 2. Hệ thống hiển thị giao diện nhập thông tin nhân viên mới. 
+[621; index=33932; tab=t.0] 3. Nhập thông tin nhân viên, tên đăng nhập, mật khẩu ban đầu và chọn Lưu. 
+[622; index=34008; tab=t.0] 4. Kiểm tra thông tin bắt buộc, định dạng và tên đăng nhập không trùng. 
+[623; index=34085; tab=t.0]  
+[624; index=34088; tab=t.0] 5. Tạo hồ sơ nhân viên và tài khoản liên kết; mặc định vai trò Nhân viên, trạng thái hoạt động. Mật khẩu được lưu dưới dạng băm. 
+[625; index=34224; tab=t.0] 6. Thông báo “Thêm nhân viên thành công” và cập nhật danh sách. 
+[626; index=34291; tab=t.0] Alternative Paths
+[627; index=34310; tab=t.0] 4.1. Thiếu thông tin hoặc sai định dạng:
+[628; index=34351; tab=t.0] 4.1.1 Thông báo trường cần sửa, giữ thông tin hồ sơ và tên đăng nhập để Quản lý chỉnh lại.
+[629; index=34442; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[630; index=34477; tab=t.0] 4.2. Tên đăng nhập đã tồn tại:
+[631; index=34508; tab=t.0] 4.2.1 Thông báo và yêu cầu chọn tên đăng nhập khác.
+[632; index=34560; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[633; index=34595; tab=t.0] 5.1. Không thể tạo hồ sơ hoặc tài khoản:
+[634; index=34636; tab=t.0] 5.1.1 Hoàn tác các thay đổi liên quan, thông báo chưa thêm thành công và cho phép thử lại.
+[635; index=34727; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[636; index=34762; tab=t.0] 3.1. Quản lý chọn Hủy:
+[637; index=34785; tab=t.0] 3.1.1 Đóng form, không tạo hồ sơ hoặc tài khoản.
+[638; index=34834; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[639; index=34873; tab=t.0] UC4.2 - Thay đổi trạng thái tài khoản nhân viên
+[640; index=34924; tab=t.0] Thuộc tính 
+[641; index=34937; tab=t.0] Nội dung
+[642; index=34950; tab=t.0] Use Case ID
+[643; index=34963; tab=t.0] UC4.2
+[644; index=34973; tab=t.0] Name Use Case
+[645; index=34988; tab=t.0] Thay đổi trạng thái tài khoản nhân viên
+[646; index=35032; tab=t.0] Summary
+[647; index=35041; tab=t.0] Cho phép Quản lý vô hiệu hóa hoặc kích hoạt lại tài khoản Nhân viên, giữ nguyên hồ sơ và các giao dịch trước đó.
+[648; index=35158; tab=t.0] Actor(s)
+[649; index=35168; tab=t.0] Quản lý 
+[650; index=35181; tab=t.0] Precondition 
+[651; index=35196; tab=t.0] 1. Quản lý đã đăng nhập và truy cập chức năng Quản lý nhân viên.
+[652; index=35261; tab=t.0] 2. Nhân viên cần thay đổi trạng thái tài khoản đã có hồ sơ và tài khoản trong hệ thống.
+[653; index=35353; tab=t.0] Postcondition 
+[654; index=35369; tab=t.0] Thành công: tài khoản được cập nhật theo trạng thái đã chọn. Tài khoản bị vô hiệu hóa không được đăng nhập; tài khoản được kích hoạt lại được phép đăng nhập bằng thông tin hợp lệ. Hồ sơ nhân viên và lịch sử giao dịch được giữ nguyên.
+[655; index=35603; tab=t.0] Khi hủy hoặc cập nhật thất bại: trạng thái tài khoản không thay đổi.
+[656; index=35676; tab=t.0] Basic Course of Events:
+[657; index=35701; tab=t.0] Actor Action
+[658; index=35715; tab=t.0] System Response 
+[659; index=35736; tab=t.0] 1. Quản lý chọn nhân viên và chọn Thay đổi trạng thái tài khoản.
+[660; index=35802; tab=t.0] 2. Hệ thống lấy thông tin nhân viên và tài khoản liên kết, kiểm tra tài khoản tồn tại và thuộc vai trò Nhân viên. Nếu hợp lệ, hệ thống hiển thị thông tin nhân viên và trạng thái tài khoản hiện tại.
+[661; index=36004; tab=t.0] 3. Quản lý chọn Vô hiệu hóa hoặc Kích hoạt lại.
+[662; index=36053; tab=t.0] 4. Hệ thống kiểm tra trạng thái mới khác trạng thái tài khoản hiện tại.
+[663; index=36131; tab=t.0] 5. Hệ thống yêu cầu Quản lý xác nhận thay đổi trạng thái.
+[664; index=36193; tab=t.0] 6. Quản lý chọn Xác nhận.
+[665; index=36220; tab=t.0] 7. Hệ thống cập nhật trạng thái tài khoản theo lựa chọn.
+[666; index=36283; tab=t.0] 8. Hệ thống thông báo “Thay đổi trạng thái tài khoản thành công”.
+[667; index=36355; tab=t.0] 9. Hệ thống cập nhật trạng thái mới trong danh sách nhân viên.
+[668; index=36420; tab=t.0] Alternative Paths
+[669; index=36439; tab=t.0] 2.1. Tài khoản không tồn tại hoặc không thuộc vai trò Nhân viên:
+[670; index=36504; tab=t.0] 2.1.1 Hệ thống thông báo không thể thực hiện và không thay đổi dữ liệu.
+[671; index=36576; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[672; index=36611; tab=t.0] 4.1. Trạng thái đã chọn trùng trạng thái hiện tại:
+[673; index=36662; tab=t.0] 4.1.1 Hệ thống thông báo “Tài khoản đã ở trạng thái này” và không cập nhật.
+[674; index=36738; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[675; index=36773; tab=t.0] 6.1. Quản lý chọn Hủy:
+[676; index=36796; tab=t.0] 6.1.1 Hệ thống giữ nguyên trạng thái và quay về danh sách nhân viên.
+[677; index=36865; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[678; index=36900; tab=t.0] 7.1. Cập nhật thất bại:
+[679; index=36924; tab=t.0] 7.1.1 Hệ thống giữ nguyên trạng thái đã lưu, thông báo “Không thể thay đổi trạng thái tài khoản. Vui lòng thử lại sau” và không báo thành công.
+[680; index=37068; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[681; index=37107; tab=t.0] UC4.3 - Sửa thông tin nhân viên
+[682; index=37142; tab=t.0] Thuộc tính 
+[683; index=37155; tab=t.0] Nội dung
+[684; index=37168; tab=t.0] Use Case ID
+[685; index=37181; tab=t.0] UC4.3
+[686; index=37191; tab=t.0] Name Use Case
+[687; index=37206; tab=t.0] Sửa thông tin nhân viên
+[688; index=37234; tab=t.0] Summary
+[689; index=37243; tab=t.0] Cho phép Quản lý cập nhật thông tin hồ sơ nhân viên đã có trong hệ thống.
+[690; index=37321; tab=t.0] Actor(s)
+[691; index=37331; tab=t.0] Quản lý 
+[692; index=37344; tab=t.0] Precondition 
+[693; index=37359; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý nhân viên.
+[694; index=37425; tab=t.0] Postcondition 
+[695; index=37441; tab=t.0] Thành công: thông tin hồ sơ được cập nhật và danh sách nhân viên hiển thị dữ liệu mới. Mã nhân viên, tên đăng nhập, vai trò và trạng thái tài khoản không thay đổi.
+[696; index=37605; tab=t.0] Khi hủy hoặc cập nhật thất bại: thông tin đã lưu trước đó được giữ nguyên.
+[697; index=37684; tab=t.0] Basic Course of Events:
+[698; index=37709; tab=t.0] Actor Action
+[699; index=37723; tab=t.0] System Response 
+[700; index=37744; tab=t.0] 1. Quản lý chọn nhân viên và chọn Sửa thông tin.
+[701; index=37794; tab=t.0] 2. Hệ thống tải và hiển thị thông tin hiện tại. Form cho phép sửa họ tên, số điện thoại, email, chức vụ và ngày vào làm; không sửa mã nhân viên hoặc thông tin tài khoản đăng nhập.
+[702; index=37978; tab=t.0] 3. Quản lý chỉnh sửa thông tin và chọn Lưu.
+[703; index=38023; tab=t.0] 4. Hệ thống kiểm tra dữ liệu bắt buộc, định dạng và thông tin có thay đổi so với dữ liệu đã lưu.
+[704; index=38126; tab=t.0] 5. Hệ thống cập nhật hồ sơ nhân viên.
+[705; index=38170; tab=t.0] 6. Hệ thống thông báo “Cập nhật thông tin nhân viên thành công”.
+[706; index=38241; tab=t.0] 7. Hệ thống cập nhật danh sách nhân viên.
+[707; index=38285; tab=t.0] Alternative Paths
+[708; index=38304; tab=t.0] 2.1. Không tìm thấy hồ sơ:
+[709; index=38331; tab=t.0] 2.1.1 Hệ thống thông báo “Không tìm thấy nhân viên” và không mở form chỉnh sửa.
+[710; index=38411; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[711; index=38446; tab=t.0] 3.1. Quản lý chọn Hủy:
+[712; index=38469; tab=t.0] 3.1.1 Hệ thống đóng form và giữ nguyên thông tin đã lưu.
+[713; index=38526; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[714; index=38561; tab=t.0] 4.1. Thiếu thông tin bắt buộc hoặc sai định dạng:
+[715; index=38611; tab=t.0] 4.1.1 Hệ thống thông báo các trường cần sửa và giữ thông tin đang nhập.
+[716; index=38683; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[717; index=38718; tab=t.0] 4.2. Không có thay đổi:
+[718; index=38742; tab=t.0] 4.2.1 Hệ thống thông báo “Không có thay đổi” và không cập nhật.
+[719; index=38806; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[720; index=38841; tab=t.0] 5.1. Cập nhật thất bại:
+[721; index=38865; tab=t.0] 5.1.1 Hệ thống giữ nguyên dữ liệu đã lưu, giữ thông tin đang nhập và thông báo “Không thể cập nhật thông tin nhân viên. Vui lòng thử lại sau”.
+[722; index=39008; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[723; index=39047; tab=t.0] UC4.4 - Tra cứu nhân viên
+[724; index=39076; tab=t.0] Thuộc tính 
+[725; index=39089; tab=t.0] Nội dung
+[726; index=39102; tab=t.0] Use Case ID
+[727; index=39115; tab=t.0] UC4.4
+[728; index=39125; tab=t.0] Name Use Case
+[729; index=39140; tab=t.0] Tra cứu nhân viên
+[730; index=39162; tab=t.0] Summary
+[731; index=39171; tab=t.0] Cho phép Quản lý xem danh sách, tìm kiếm, lọc theo trạng thái tài khoản và xem chi tiết hồ sơ nhân viên.
+[732; index=39280; tab=t.0] Actor(s)
+[733; index=39290; tab=t.0] Quản lý 
+[734; index=39303; tab=t.0] Precondition 
+[735; index=39318; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý nhân viên.
+[736; index=39384; tab=t.0] Postcondition 
+[737; index=39400; tab=t.0] Danh sách hoặc hồ sơ nhân viên phù hợp được hiển thị. Thông tin nhân viên và tài khoản không thay đổi.
+[738; index=39507; tab=t.0] Basic Course of Events:
+[739; index=39532; tab=t.0] Actor Action
+[740; index=39546; tab=t.0] System Response 
+[741; index=39567; tab=t.0] 1. Quản lý mở chức năng Quản lý nhân viên.
+[742; index=39611; tab=t.0] 2. Hệ thống lấy danh sách nhân viên có tài khoản đang hoạt động.
+[743; index=39682; tab=t.0] 3. Hệ thống hiển thị danh sách gồm mã nhân viên, họ tên, số điện thoại, chức vụ và trạng thái tài khoản, kèm ô tìm kiếm và bộ lọc.
+[744; index=39817; tab=t.0] 4. Quản lý nhập mã nhân viên hoặc họ tên, chọn trạng thái tài khoản Đang hoạt động, Bị vô hiệu hóa hoặc Tất cả, rồi chọn Tìm kiếm.
+[745; index=39949; tab=t.0] 5. Hệ thống truy vấn danh sách nhân viên theo từ khóa và trạng thái đã chọn.
+[746; index=40032; tab=t.0] 6. Hệ thống hiển thị danh sách kết quả phù hợp.
+[747; index=40084; tab=t.0] 7. Quản lý chọn một nhân viên trong danh sách.
+[748; index=40132; tab=t.0] 8. Hệ thống hiển thị chi tiết hồ sơ gồm mã nhân viên, họ tên, số điện thoại, email, chức vụ, ngày vào làm và trạng thái tài khoản.
+[749; index=40265; tab=t.0] Alternative Paths
+[750; index=40284; tab=t.0] 2.1. Không có nhân viên có tài khoản đang hoạt động:
+[751; index=40337; tab=t.0] 2.1.1 Hệ thống trả danh sách trống; Quản lý vẫn có thể tìm kiếm hoặc đổi bộ lọc.
+[752; index=40418; tab=t.0] Tiếp tục tại bước 3.
+[753; index=40439; tab=t.0] 2.2. Không tải được danh sách do lỗi hệ thống:
+[754; index=40486; tab=t.0] 2.2.1 Hệ thống thông báo “Không thể tải danh sách nhân viên. Vui lòng thử lại sau”.
+[755; index=40570; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[756; index=40605; tab=t.0] 4.1. Không nhập từ khóa:
+[757; index=40630; tab=t.0] 4.1.1 Hệ thống chỉ áp dụng bộ lọc trạng thái đã chọn.
+[758; index=40684; tab=t.0] Tiếp tục tại bước 5.
+[759; index=40705; tab=t.0] 5.1. Tra cứu thất bại do lỗi hệ thống:
+[760; index=40744; tab=t.0] 5.1.1 Hệ thống thông báo “Không thể tra cứu nhân viên. Vui lòng thử lại sau”, không hiển thị lỗi này như một kết quả không tìm thấy.
+[761; index=40877; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[762; index=40912; tab=t.0] 6.1. Không có kết quả phù hợp:
+[763; index=40943; tab=t.0] 6.1.1 Hệ thống hiển thị danh sách trống và thông báo “Không tìm thấy nhân viên phù hợp”.
+[764; index=41032; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[765; index=41067; tab=t.0] 8.1. Không tìm thấy hồ sơ được chọn:
+[766; index=41104; tab=t.0] 8.1.1 Hệ thống thông báo “Không tìm thấy nhân viên” và không hiển thị chi tiết.
+[767; index=41184; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[768; index=41222; tab=t.0] 3.2.5. Quản lý nhập hàng - UC5
+[769; index=41256; tab=t.0] Hình 3.2.5. Sơ đồ use case cho quản lý nhập hàng
+[770; index=41305; tab=t.0] UC5.1 - Lập phiếu nhập
+[771; index=41331; tab=t.0] Thuộc tính
+[772; index=41343; tab=t.0] Nội dung
+[773; index=41356; tab=t.0] Use Case ID
+[774; index=41369; tab=t.0] UC5.1
+[775; index=41379; tab=t.0] Name Use Case
+[776; index=41394; tab=t.0] Lập phiếu nhập
+[777; index=41413; tab=t.0] Summary
+[778; index=41422; tab=t.0] Cho phép Quản lý lập phiếu nhập gồm các sản phẩm, kích cỡ, số lượng và đơn giá nhập; lưu phiếu ở trạng thái Chờ xác nhận.
+[779; index=41548; tab=t.0] Actor(s)
+[780; index=41558; tab=t.0] Quản lý
+[781; index=41570; tab=t.0] Precondition
+[782; index=41584; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý nhập hàng.
+[783; index=41650; tab=t.0] Postcondition
+[784; index=41665; tab=t.0] Thành công: phiếu và các dòng hàng được lưu ở trạng thái Chờ xác nhận; số lượng tồn kho chưa thay đổi.
+[785; index=41768; tab=t.0] Khi hủy hoặc dữ liệu không hợp lệ: hệ thống không lưu phiếu mới.
+[786; index=41837; tab=t.0] Basic Course of Events:
+[787; index=41861; tab=t.0]  
+[788; index=41863; tab=t.0]  
+[789; index=41865; tab=t.0]  
+[790; index=41868; tab=t.0] Actor Action
+[791; index=41882; tab=t.0] System Response
+[792; index=41902; tab=t.0] 1. Quản lý chọn Lập phiếu nhập.
+[793; index=41935; tab=t.0] 2. Hệ thống hiển thị form lập phiếu; ngày lập và người lập được lấy theo thời điểm hiện tại và tài khoản đang đăng nhập.
+[794; index=42060; tab=t.0] 3. Quản lý chọn sản phẩm, kích cỡ, nhập số lượng và đơn giá nhập cho từng dòng, rồi chọn Lưu phiếu.
+[795; index=42161; tab=t.0] 4. Hệ thống kiểm tra phiếu có ít nhất một dòng hàng; sản phẩm, kích cỡ tồn tại, số lượng là số nguyên dương và đơn giá nhập lớn hơn 0. Hệ thống tính thành tiền từng dòng và tổng giá trị phiếu.
+[796; index=42358; tab=t.0]  
+[797; index=42361; tab=t.0] 5. Hệ thống sinh mã phiếu, lưu phiếu và các dòng hàng ở trạng thái Chờ xác nhận.
+[798; index=42442; tab=t.0] 6. Hệ thống thông báo “Lập phiếu nhập thành công” và hiển thị phiếu đã lưu.
+[799; index=42520; tab=t.0] Alternative Paths
+[800; index=42539; tab=t.0] 3.1. Quản lý chọn Hủy:
+[801; index=42562; tab=t.0] 3.1.1 Hệ thống đóng form, không lưu phiếu và quay về danh sách phiếu nhập.
+[802; index=42637; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[803; index=42672; tab=t.0] 4.1. Phiếu chưa có sản phẩm:
+[804; index=42701; tab=t.0] 4.1.1 Hệ thống thông báo “Phiếu nhập chưa có sản phẩm”, giữ thông tin đang nhập và không lưu phiếu.
+[805; index=42801; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[806; index=42836; tab=t.0] 4.2. Dữ liệu dòng hàng không hợp lệ:
+[807; index=42873; tab=t.0] 4.2.1 Hệ thống thông báo các dòng cần sửa, giữ thông tin đang nhập và không lưu phiếu.
+[808; index=42960; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[809; index=42999; tab=t.0] UC5.2 - Xác nhận nhập hàng 
+[810; index=43030; tab=t.0] Thuộc tính
+[811; index=43042; tab=t.0] Nội dung
+[812; index=43055; tab=t.0] Use Case ID
+[813; index=43068; tab=t.0] UC5.2
+[814; index=43078; tab=t.0] Name Use Case
+[815; index=43093; tab=t.0] Xác nhận nhập hàng
+[816; index=43116; tab=t.0] Summary
+[817; index=43125; tab=t.0] Cho phép Quản lý xác nhận phiếu nhập sau khi nhận và đối chiếu hàng thực tế; hệ thống tăng tồn kho và ghi nhận lịch sử nhập kho.
+[818; index=43258; tab=t.0] Actor(s)
+[819; index=43268; tab=t.0] Quản lý
+[820; index=43280; tab=t.0] Precondition
+[821; index=43294; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý nhập hàng; hàng thực tế đã được nhận và đối chiếu với phiếu.
+[822; index=43410; tab=t.0] Postcondition
+[823; index=43425; tab=t.0] Thành công: phiếu chuyển sang Đã xác nhận; tồn kho tăng theo từng sản phẩm và kích cỡ; lịch sử nhập kho, người xác nhận và thời gian được ghi nhận. Phiếu đã xác nhận không được xác nhận lại hoặc hủy.
+[824; index=43625; tab=t.0] Khi hủy thao tác hoặc phiếu không đủ điều kiện: trạng thái phiếu và tồn kho được giữ nguyên.
+[825; index=43722; tab=t.0] Basic Course of Events:
+[826; index=43746; tab=t.0]  
+[827; index=43748; tab=t.0]  
+[828; index=43750; tab=t.0]  
+[829; index=43752; tab=t.0]  
+[830; index=43754; tab=t.0]  
+[831; index=43757; tab=t.0] Actor Action
+[832; index=43771; tab=t.0] System Response
+[833; index=43791; tab=t.0] 1. Quản lý chọn phiếu và chọn Xác nhận nhập hàng.
+[834; index=43842; tab=t.0] 2. Hệ thống lấy thông tin phiếu, kiểm tra phiếu tồn tại, đang Chờ xác nhận và có ít nhất một dòng hàng hợp lệ.
+[835; index=43959; tab=t.0] 3. Hệ thống hiển thị thông tin phiếu và yêu cầu xác nhận nhập hàng.
+[836; index=44031; tab=t.0] 4. Quản lý chọn Xác nhận.
+[837; index=44058; tab=t.0] 5. Hệ thống tăng số lượng tồn kho theo từng sản phẩm và kích cỡ trong phiếu.
+[838; index=44139; tab=t.0]  
+[839; index=44142; tab=t.0] 6. Hệ thống ghi nhận lịch sử nhập kho theo phiếu.
+[840; index=44196; tab=t.0]  
+[841; index=44199; tab=t.0] 7. Hệ thống chuyển phiếu sang Đã xác nhận, ghi người xác nhận và thời gian.
+[842; index=44281; tab=t.0] 8. Hệ thống thông báo “Xác nhận nhập hàng thành công” và cập nhật thông tin phiếu.
+[843; index=44366; tab=t.0] Alternative Paths
+[844; index=44385; tab=t.0] 2.1. Không tìm thấy phiếu nhập:
+[845; index=44417; tab=t.0] 2.1.1 Hệ thống thông báo “Không tìm thấy phiếu nhập” và không thay đổi dữ liệu.
+[846; index=44497; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[847; index=44532; tab=t.0] 2.2. Phiếu không ở trạng thái Chờ xác nhận:
+[848; index=44576; tab=t.0] 2.2.1 Hệ thống thông báo “Chỉ được xác nhận phiếu đang Chờ xác nhận” và không cập nhật tồn kho.
+[849; index=44672; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[850; index=44707; tab=t.0] 2.3. Phiếu không có dòng hàng hợp lệ:
+[851; index=44745; tab=t.0] 2.3.1 Hệ thống thông báo phiếu chưa đủ điều kiện xác nhận và không thay đổi dữ liệu.
+[852; index=44830; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[853; index=44865; tab=t.0] 4.1. Quản lý chọn Hủy:
+[854; index=44888; tab=t.0] 4.1.1 Hệ thống đóng hộp thoại, giữ nguyên phiếu và tồn kho, quay về chi tiết phiếu nhập.
+[855; index=44977; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[856; index=45018; tab=t.0] UC5.3 - Hủy phiếu nhập
+[857; index=45044; tab=t.0] Thuộc tính
+[858; index=45056; tab=t.0] Nội dung
+[859; index=45069; tab=t.0] Use Case ID
+[860; index=45082; tab=t.0] UC5.3
+[861; index=45092; tab=t.0] Name Use Case
+[862; index=45107; tab=t.0] Hủy phiếu nhập
+[863; index=45126; tab=t.0] Summary
+[864; index=45135; tab=t.0] Cho phép Quản lý hủy phiếu đang Chờ xác nhận; phiếu được giữ lại để tra cứu và không làm thay đổi tồn kho.
+[865; index=45246; tab=t.0] Actor(s)
+[866; index=45256; tab=t.0] Quản lý
+[867; index=45268; tab=t.0] Precondition
+[868; index=45282; tab=t.0] Quản lý đã đăng nhập và truy cập chức năng Quản lý nhập hàng.
+[869; index=45348; tab=t.0] Postcondition
+[870; index=45363; tab=t.0] Thành công: phiếu chuyển sang Đã hủy, vẫn được lưu để tra cứu; tồn kho không thay đổi.
+[871; index=45450; tab=t.0] Khi Quản lý bỏ thao tác hoặc phiếu không đủ điều kiện hủy: dữ liệu được giữ nguyên.
+[872; index=45538; tab=t.0] Basic Course of Events:
+[873; index=45563; tab=t.0] Actor Action
+[874; index=45577; tab=t.0] System Response
+[875; index=45597; tab=t.0] 1. Quản lý chọn phiếu và chọn Hủy phiếu nhập.
+[876; index=45644; tab=t.0] 2. Hệ thống lấy thông tin phiếu, kiểm tra phiếu tồn tại và đang ở trạng thái Chờ xác nhận.
+[877; index=45741; tab=t.0] 3. Hệ thống hiển thị thông tin phiếu và yêu cầu xác nhận hủy phiếu.
+[878; index=45813; tab=t.0] 4. Quản lý chọn Xác nhận hủy phiếu.
+[879; index=45850; tab=t.0] 5. Hệ thống chuyển phiếu sang Đã hủy; giữ nguyên các dòng hàng và số lượng tồn kho.
+[880; index=45940; tab=t.0] 6. Hệ thống thông báo “Hủy phiếu nhập thành công” và cập nhật danh sách phiếu nhập.
+[881; index=46026; tab=t.0] Alternative Paths
+[882; index=46045; tab=t.0] 2.1. Không tìm thấy phiếu nhập:
+[883; index=46077; tab=t.0] 2.1.1 Hệ thống thông báo “Không tìm thấy phiếu nhập” và không thay đổi dữ liệu.
+[884; index=46157; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[885; index=46192; tab=t.0] 2.2. Phiếu không ở trạng thái Chờ xác nhận:
+[886; index=46236; tab=t.0] 2.2.1 Hệ thống thông báo “Chỉ được hủy phiếu đang Chờ xác nhận” và giữ nguyên dữ liệu.
+[887; index=46323; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[888; index=46358; tab=t.0] 4.1. Quản lý chọn Hủy tại hộp thoại xác nhận:
+[889; index=46404; tab=t.0] 4.1.1 Hệ thống đóng hộp thoại, không hủy phiếu và quay về chi tiết phiếu nhập.
+[890; index=46483; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[891; index=46522; tab=t.0] UC5.4 - Tra cứu phiếu nhập
+[892; index=46552; tab=t.0] Thuộc tính
+[893; index=46564; tab=t.0] Nội dung
+[894; index=46577; tab=t.0] Use Case ID
+[895; index=46590; tab=t.0] UC5.4
+[896; index=46600; tab=t.0] Name Use Case
+[897; index=46615; tab=t.0] Tra cứu phiếu nhập
+[898; index=46638; tab=t.0] Summary
+[899; index=46647; tab=t.0] Cho phép Quản lý và Nhân viên xem danh sách, tìm theo mã phiếu, lọc theo trạng thái và xem chi tiết phiếu nhập.
+[900; index=46763; tab=t.0] Actor(s)
+[901; index=46773; tab=t.0] Quản lý, Nhân viên
+[902; index=46796; tab=t.0] Precondition
+[903; index=46810; tab=t.0] Quản lý hoặc Nhân viên đã đăng nhập.
+[904; index=46851; tab=t.0] Postcondition
+[905; index=46866; tab=t.0] Danh sách hoặc chi tiết phiếu nhập được hiển thị theo yêu cầu. Thông tin phiếu nhập và số lượng tồn kho không thay đổi.
+[906; index=46990; tab=t.0] Basic Course of Events:
+[907; index=47014; tab=t.0]  
+[908; index=47016; tab=t.0]  
+[909; index=47018; tab=t.0]  
+[910; index=47021; tab=t.0] Actor Action
+[911; index=47035; tab=t.0] System Response
+[912; index=47055; tab=t.0] 1. Quản lý hoặc Nhân viên mở danh sách phiếu nhập.
+[913; index=47107; tab=t.0] 2. Hệ thống hiển thị danh sách gồm mã phiếu, ngày lập, người lập, tổng giá trị và trạng thái; kèm ô tìm mã phiếu và bộ lọc trạng thái. Phiếu mới nhất được hiển thị trước.
+[914; index=47282; tab=t.0] 3. Người dùng nhập mã phiếu, chọn trạng thái Chờ xác nhận, Đã xác nhận, Đã hủy hoặc Tất cả và chọn Tìm kiếm.
+[915; index=47392; tab=t.0] 4. Hệ thống tìm và hiển thị danh sách phiếu phù hợp với điều kiện đã chọn.
+[916; index=47471; tab=t.0] 5. Người dùng chọn một phiếu nhập.
+[917; index=47507; tab=t.0] 6. Hệ thống hiển thị chi tiết gồm mã phiếu, ngày lập, người lập, sản phẩm, kích cỡ, số lượng, đơn giá nhập, thành tiền từng dòng, tổng giá trị và trạng thái.
+[918; index=47667; tab=t.0] Alternative Paths
+[919; index=47686; tab=t.0] 2.1. Chưa có phiếu nhập:
+[920; index=47711; tab=t.0] 2.1.1 Hệ thống hiển thị danh sách trống và thông báo “Chưa có phiếu nhập”; vẫn hiển thị ô tìm kiếm và bộ lọc.
+[921; index=47821; tab=t.0] Tiếp tục tại bước 3.
+[922; index=47842; tab=t.0] 3.1. Không nhập mã phiếu:
+[923; index=47868; tab=t.0] 3.1.1 Hệ thống chỉ áp dụng bộ lọc trạng thái đã chọn.
+[924; index=47922; tab=t.0] Tiếp tục tại bước 4.
+[925; index=47943; tab=t.0] 3.2. Người dùng chọn trực tiếp từ danh sách:
+[926; index=47988; tab=t.0] 3.2.1 Người dùng chọn một phiếu mà không tìm kiếm.
+[927; index=48039; tab=t.0] Tiếp tục tại bước 6.
+[928; index=48060; tab=t.0] 4.1. Không có phiếu phù hợp:
+[929; index=48089; tab=t.0] 4.1.1 Hệ thống hiển thị kết quả trống và thông báo “Không tìm thấy phiếu nhập phù hợp”.
+[930; index=48177; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[931; index=48212; tab=t.0] 6.1. Không tìm thấy phiếu được chọn:
+[932; index=48249; tab=t.0] 6.1.1 Hệ thống thông báo “Không tìm thấy phiếu nhập” và không hiển thị chi tiết.
+[933; index=48330; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[934; index=48370; tab=t.0] 3.2.6. Quản lý bán hàng và đơn hàng - UC6
+[935; index=48415; tab=t.0] Hình 3.2.6. Sơ đồ use case cho quản lý bán hàng và đơn hàng
+[936; index=48476; tab=t.0] UC6.1 - Lập đơn hàng
+[937; index=48500; tab=t.0] Thuộc tính
+[938; index=48512; tab=t.0] Nội dung
+[939; index=48525; tab=t.0] Use Case ID
+[940; index=48538; tab=t.0] UC6.1
+[941; index=48548; tab=t.0] Name Use Case
+[942; index=48563; tab=t.0] Lập đơn hàng
+[943; index=48580; tab=t.0] Summary
+[944; index=48589; tab=t.0] Cho phép Nhân viên lập đơn cho khách hàng có hồ sơ, chọn sản phẩm đang hiển thị theo kích cỡ và lưu đơn ở trạng thái Chờ thanh toán.
+[945; index=48726; tab=t.0] Actor(s)
+[946; index=48736; tab=t.0] Nhân viên
+[947; index=48750; tab=t.0] Precondition
+[948; index=48764; tab=t.0] Nhân viên đã đăng nhập và truy cập chức năng Quản lý bán hàng và đơn hàng.
+[949; index=48843; tab=t.0] Postcondition
+[950; index=48858; tab=t.0] Thành công: đơn và các dòng hàng được lưu với khách hàng, người lập, thời điểm lập, sản phẩm, kích cỡ, số lượng, đơn giá và tổng tiền; trạng thái Chờ thanh toán. Tồn kho chưa giảm và hàng chưa được giữ chỗ.
+[951; index=49065; tab=t.0] Khi hủy hoặc dữ liệu không hợp lệ: hệ thống không lưu đơn mới, giữ dữ liệu đang nhập khi cần chỉnh sửa.
+[952; index=49173; tab=t.0] Basic Course of Events:
+[953; index=49197; tab=t.0]  
+[954; index=49199; tab=t.0]  
+[955; index=49201; tab=t.0]  
+[956; index=49203; tab=t.0]  
+[957; index=49205; tab=t.0]  
+[958; index=49207; tab=t.0]  
+[959; index=49209; tab=t.0]  
+[960; index=49212; tab=t.0] Actor Action
+[961; index=49226; tab=t.0] System Response
+[962; index=49246; tab=t.0] 1. Nhân viên chọn Lập đơn hàng.
+[963; index=49279; tab=t.0] 2. Hệ thống hiển thị form lập đơn, chức năng chọn khách hàng và danh sách sản phẩm đang hiển thị.
+[964; index=49381; tab=t.0] 3. Nhân viên chọn khách hàng đã có hồ sơ.
+[965; index=49424; tab=t.0] 4. Hệ thống kiểm tra và ghi nhận khách hàng cho đơn đang lập.
+[966; index=49490; tab=t.0] 5. Nhân viên chọn sản phẩm, kích cỡ, nhập số lượng cho các dòng hàng và chọn Lưu đơn.
+[967; index=49577; tab=t.0] 6. Hệ thống kiểm tra đã chọn khách hàng, đơn có ít nhất một dòng, số lượng từng dòng là số nguyên dương; từng sản phẩm và kích cỡ tồn tại, sản phẩm đang hiển thị.
+[968; index=49744; tab=t.0]  
+[969; index=49747; tab=t.0] 7. Với mỗi dòng hàng hợp lệ, hệ thống lấy giá bán hiện tại làm đơn giá của dòng và tính thành tiền. Các dòng trùng sản phẩm và kích cỡ được gộp số lượng.
+[970; index=49907; tab=t.0] 8. Hệ thống tính tổng tiền từ thành tiền các dòng hàng.
+[971; index=49967; tab=t.0]  
+[972; index=49970; tab=t.0] 9. Hệ thống sinh mã đơn và lưu đơn cùng các dòng hàng ở trạng thái Chờ thanh toán; ghi người lập và thời điểm lập.
+[973; index=50089; tab=t.0]  
+[974; index=50092; tab=t.0] 10. Hệ thống thông báo “Lập đơn hàng thành công” và hiển thị đơn đã lưu.
+[975; index=50167; tab=t.0] Alternative Paths
+[976; index=50186; tab=t.0] 3.1. Khách hàng chưa có hồ sơ:
+[977; index=50217; tab=t.0] 3.1.1 Nhân viên thực hiện chức năng Thêm khách hàng. Khi hồ sơ được tạo thành công, Nhân viên chọn khách hàng mới cho đơn.
+[978; index=50340; tab=t.0] Tiếp tục tại bước 4. Nếu Nhân viên hủy thêm khách hàng thì trở về form lập đơn, chưa ghi nhận khách hàng.
+[979; index=50446; tab=t.0] 4.1. Không tìm thấy khách hàng được chọn:
+[980; index=50488; tab=t.0] 4.1.1 Hệ thống thông báo “Không tìm thấy khách hàng” và không ghi nhận khách hàng cho đơn.
+[981; index=50579; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[982; index=50614; tab=t.0] 5.1. Nhân viên chọn Hủy:
+[983; index=50639; tab=t.0] 5.1.1 Hệ thống đóng form, không lưu đơn và quay về danh sách đơn hàng.
+[984; index=50710; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[985; index=50745; tab=t.0] 6.1. Chưa chọn khách hàng hoặc đơn chưa có sản phẩm:
+[986; index=50798; tab=t.0] 6.1.1 Hệ thống thông báo thông tin còn thiếu, giữ dữ liệu đang nhập và không lưu đơn.
+[987; index=50884; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[988; index=50919; tab=t.0] 6.2. Số lượng không hợp lệ:
+[989; index=50947; tab=t.0] 6.2.1 Hệ thống thông báo các dòng có số lượng không phải số nguyên dương, giữ dữ liệu đang nhập và không lưu đơn.
+[990; index=51061; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[991; index=51096; tab=t.0] 6.3. Sản phẩm hoặc kích cỡ không tồn tại, hoặc sản phẩm đang bị ẩn:
+[992; index=51164; tab=t.0] 6.3.1 Hệ thống thông báo các dòng sản phẩm không thể bán, giữ dữ liệu đang nhập và không lưu đơn.
+[993; index=51262; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[994; index=51301; tab=t.0] UC6.2 - Xác nhận thanh toán đơn hàng
+[995; index=51342; tab=t.0] Thuộc tính
+[996; index=51354; tab=t.0] Nội dung
+[997; index=51367; tab=t.0] Use Case ID
+[998; index=51380; tab=t.0] UC6.2
+[999; index=51390; tab=t.0] Name Use Case
+[1000; index=51405; tab=t.0] Xác nhận thanh toán đơn hàng
+[1001; index=51438; tab=t.0] Summary
+[1002; index=51447; tab=t.0] Cho phép Nhân viên xác nhận khoản tiền đã nhận cho đơn Chờ thanh toán; hệ thống kiểm tra tồn kho trước khi ghi nhận thanh toán và xuất kho.
+[1003; index=51591; tab=t.0] Actor(s)
+[1004; index=51601; tab=t.0] Nhân viên
+[1005; index=51615; tab=t.0] Precondition
+[1006; index=51629; tab=t.0] Nhân viên đã đăng nhập và truy cập chức năng Quản lý bán hàng và đơn hàng.
+[1007; index=51708; tab=t.0] Postcondition
+[1008; index=51723; tab=t.0] Thành công: đơn chuyển sang Đã thanh toán; phương thức, số tiền nhận, người xác nhận và thời điểm thanh toán được lưu. Tồn kho giảm theo từng sản phẩm và kích cỡ; lịch sử xuất kho được ghi nhận.
+[1009; index=51918; tab=t.0] Khi hủy thao tác hoặc điều kiện thanh toán không đáp ứng: trạng thái đơn và tồn kho được giữ nguyên.
+[1010; index=52023; tab=t.0] Basic Course of Events:
+[1011; index=52048; tab=t.0] Actor Action
+[1012; index=52062; tab=t.0] System Response
+[1013; index=52082; tab=t.0] 1. Nhân viên chọn đơn và chọn Xác nhận thanh toán.
+[1014; index=52134; tab=t.0] 2. Hệ thống lấy thông tin đơn, kiểm tra đơn tồn tại, đang Chờ thanh toán và có dòng hàng; hiển thị tổng tiền cùng form xác nhận thanh toán.
+[1015; index=52278; tab=t.0] 3. Nhân viên chọn Tiền mặt hoặc Chuyển khoản, nhập số tiền nhận, xác nhận đã nhận tiền và chọn Xác nhận thanh toán.
+[1016; index=52395; tab=t.0] 4. Hệ thống kiểm tra phương thức, số tiền nhận và việc xác nhận đã nhận tiền; số tiền nhận phải đủ tổng tiền đơn.
+[1017; index=52513; tab=t.0]  
+[1018; index=52516; tab=t.0] 5. Hệ thống kiểm tra số lượng tồn kho của từng sản phẩm và kích cỡ trong đơn. Chỉ tiếp tục khi tất cả các dòng đều đủ hàng.
+[1019; index=52644; tab=t.0]  
+[1020; index=52647; tab=t.0] 6. Hệ thống giảm tồn kho theo số lượng của từng sản phẩm và kích cỡ trong đơn.
+[1021; index=52730; tab=t.0]  
+[1022; index=52733; tab=t.0] 7. Hệ thống ghi nhận lịch sử xuất kho cho các dòng hàng theo đơn.
+[1023; index=52803; tab=t.0]  
+[1024; index=52806; tab=t.0] 8. Hệ thống chuyển đơn sang Đã thanh toán, lưu phương thức, số tiền nhận, người xác nhận và thời điểm thanh toán.
+[1025; index=52926; tab=t.0] 9. Hệ thống thông báo “Thanh toán thành công” và hiển thị thông tin đơn sau thanh toán.
+[1026; index=53016; tab=t.0] Alternative Paths
+[1027; index=53035; tab=t.0] 2.1. Không tìm thấy đơn hàng:
+[1028; index=53065; tab=t.0] 2.1.1 Hệ thống thông báo “Không tìm thấy đơn hàng” và không mở form thanh toán.
+[1029; index=53145; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1030; index=53180; tab=t.0] 2.2. Đơn không ở trạng thái Chờ thanh toán hoặc chưa có dòng hàng:
+[1031; index=53247; tab=t.0] 2.2.1 Hệ thống thông báo “Đơn hàng không đủ điều kiện thanh toán” và không thay đổi dữ liệu.
+[1032; index=53340; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1033; index=53375; tab=t.0] 3.1. Nhân viên chọn Hủy:
+[1034; index=53400; tab=t.0] 3.1.1 Hệ thống đóng form thanh toán, giữ nguyên đơn và tồn kho, quay về chi tiết đơn hàng.
+[1035; index=53491; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1036; index=53526; tab=t.0] 4.1. Thiếu phương thức hoặc số tiền nhận không hợp lệ:
+[1037; index=53581; tab=t.0] 4.1.1 Hệ thống thông báo các thông tin cần sửa, giữ dữ liệu đang nhập và chưa ghi nhận thanh toán.
+[1038; index=53680; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1039; index=53715; tab=t.0] 4.2. Số tiền nhận thấp hơn tổng tiền:
+[1040; index=53753; tab=t.0] 4.2.1 Hệ thống thông báo “Số tiền nhận chưa đủ” và không thay đổi đơn hoặc tồn kho.
+[1041; index=53837; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1042; index=53872; tab=t.0] 4.3. Nhân viên chưa xác nhận đã nhận tiền:
+[1043; index=53915; tab=t.0] 4.3.1 Hệ thống thông báo “Chưa xác nhận đã nhận tiền” và không ghi nhận thanh toán. Với chuyển khoản, Nhân viên tự đối chiếu khoản tiền đã nhận.
+[1044; index=54060; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1045; index=54095; tab=t.0] 5.1. Có sản phẩm và kích cỡ không đủ tồn kho:
+[1046; index=54141; tab=t.0] 5.1.1 Hệ thống thông báo các dòng không đủ hàng, giữ nguyên đơn ở trạng thái Chờ thanh toán và không giảm tồn kho của bất kỳ dòng nào.
+[1047; index=54276; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1048; index=54314; tab=t.0] UC6.3 - Tra cứu đơn hàng
+[1049; index=54342; tab=t.0] Thuộc tính
+[1050; index=54354; tab=t.0] Nội dung
+[1051; index=54367; tab=t.0] Use Case ID
+[1052; index=54380; tab=t.0] UC6.3
+[1053; index=54390; tab=t.0] Name Use Case
+[1054; index=54405; tab=t.0] Tra cứu đơn hàng
+[1055; index=54426; tab=t.0] Summary
+[1056; index=54435; tab=t.0] Cho phép Nhân viên và Quản lý xem danh sách, tìm kiếm, lọc theo trạng thái và xem chi tiết đơn hàng.
+[1057; index=54540; tab=t.0] Actor(s)
+[1058; index=54550; tab=t.0] Nhân viên, Quản lý
+[1059; index=54573; tab=t.0] Precondition
+[1060; index=54587; tab=t.0] Nhân viên hoặc Quản lý đã đăng nhập.
+[1061; index=54628; tab=t.0] Postcondition
+[1062; index=54643; tab=t.0] Danh sách hoặc chi tiết đơn phù hợp được hiển thị. Dữ liệu đơn hàng và số lượng tồn kho không thay đổi.
+[1063; index=54751; tab=t.0] Basic Course of Events:
+[1064; index=54776; tab=t.0] Actor Action
+[1065; index=54790; tab=t.0] System Response
+[1066; index=54810; tab=t.0] 1. Người dùng mở danh sách đơn hàng.
+[1067; index=54848; tab=t.0] 2. Hệ thống hiển thị danh sách đơn mới nhất trước, gồm mã đơn, ngày lập, người lập, khách hàng, tổng tiền và trạng thái; kèm ô tìm kiếm và bộ lọc.
+[1068; index=54999; tab=t.0] 3. Người dùng nhập điều kiện mã đơn, khách hàng, khoảng ngày lập và trạng thái, rồi chọn Tìm kiếm.
+[1069; index=55099; tab=t.0] 4. Hệ thống kiểm tra điều kiện tìm kiếm; ngày bắt đầu không được sau ngày kết thúc khi nhập khoảng ngày.
+[1070; index=55210; tab=t.0] 5. Hệ thống tra cứu và hiển thị danh sách đơn phù hợp. Bộ lọc trạng thái gồm Chờ thanh toán, Đã thanh toán, Đã hủy hoặc Tất cả.
+[1071; index=55342; tab=t.0] 6. Người dùng chọn một đơn hàng.
+[1072; index=55376; tab=t.0] 7. Hệ thống lấy và hiển thị chi tiết gồm mã đơn, khách hàng, người lập, thời điểm lập, sản phẩm, kích cỡ, số lượng, đơn giá đã lưu trong đơn, thành tiền, tổng tiền và trạng thái; kèm thông tin thanh toán nếu đơn đã thanh toán.
+[1073; index=55605; tab=t.0] Alternative Paths
+[1074; index=55624; tab=t.0] 2.1. Chưa có đơn hàng:
+[1075; index=55647; tab=t.0] 2.1.1 Hệ thống hiển thị danh sách trống và thông báo “Chưa có đơn hàng”; vẫn hiển thị ô tìm kiếm và bộ lọc.
+[1076; index=55755; tab=t.0] Tiếp tục tại bước 3.
+[1077; index=55776; tab=t.0] 3.1. Không nhập điều kiện tìm kiếm:
+[1078; index=55812; tab=t.0] 3.1.1 Hệ thống tra cứu toàn bộ đơn hàng.
+[1079; index=55853; tab=t.0] Tiếp tục tại bước 5.
+[1080; index=55874; tab=t.0] 3.2. Người dùng chọn trực tiếp từ danh sách:
+[1081; index=55919; tab=t.0] 3.2.1 Người dùng chọn một đơn mà không tìm kiếm.
+[1082; index=55968; tab=t.0] Tiếp tục tại bước 7.
+[1083; index=55989; tab=t.0] 4.1. Khoảng ngày không hợp lệ:
+[1084; index=56020; tab=t.0] 4.1.1 Hệ thống thông báo “Ngày bắt đầu phải trước hoặc bằng ngày kết thúc” và không thực hiện truy vấn.
+[1085; index=56124; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1086; index=56159; tab=t.0] 5.1. Không có kết quả phù hợp:
+[1087; index=56190; tab=t.0] 5.1.1 Hệ thống thông báo “Không tìm thấy đơn hàng phù hợp” và hiển thị danh sách trống.
+[1088; index=56278; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1089; index=56313; tab=t.0] 7.1. Không tìm thấy đơn được chọn:
+[1090; index=56348; tab=t.0] 7.1.1 Hệ thống thông báo “Không tìm thấy đơn hàng” và không hiển thị chi tiết.
+[1091; index=56427; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1092; index=56465; tab=t.0] UC6.4 - Hủy đơn hàng
+[1093; index=56489; tab=t.0] Thuộc tính
+[1094; index=56501; tab=t.0] Nội dung
+[1095; index=56514; tab=t.0] Use Case ID
+[1096; index=56527; tab=t.0] UC6.4
+[1097; index=56537; tab=t.0] Name Use Case
+[1098; index=56552; tab=t.0] Hủy đơn hàng
+[1099; index=56569; tab=t.0] Summary
+[1100; index=56578; tab=t.0] Cho phép Nhân viên hoặc Quản lý hủy đơn đang Chờ thanh toán; đơn được giữ lại để tra cứu và không làm thay đổi tồn kho.
+[1101; index=56702; tab=t.0] Actor(s)
+[1102; index=56712; tab=t.0] Nhân viên, Quản lý
+[1103; index=56735; tab=t.0] Precondition
+[1104; index=56749; tab=t.0] Nhân viên hoặc Quản lý đã đăng nhập.
+[1105; index=56790; tab=t.0] Postcondition
+[1106; index=56805; tab=t.0] Thành công: đơn chuyển sang Đã hủy, ghi người hủy và thời điểm hủy; thông tin đơn và các dòng hàng được giữ lại. Tồn kho không thay đổi; đơn đã hủy không được tính vào doanh thu hoặc số lượng sản phẩm bán ra.
+[1107; index=57014; tab=t.0] Khi bỏ thao tác hoặc đơn không đủ điều kiện hủy: dữ liệu được giữ nguyên.
+[1108; index=57092; tab=t.0] Basic Course of Events:
+[1109; index=57117; tab=t.0] Actor Action
+[1110; index=57131; tab=t.0] System Response
+[1111; index=57151; tab=t.0] 1. Người dùng chọn đơn và chọn Hủy đơn hàng.
+[1112; index=57197; tab=t.0] 2. Hệ thống lấy thông tin đơn, kiểm tra đơn tồn tại và đang Chờ thanh toán; hiển thị thông tin đơn và hộp thoại xác nhận hủy.
+[1113; index=57327; tab=t.0] 3. Người dùng chọn Xác nhận hủy đơn.
+[1114; index=57365; tab=t.0] 4. Hệ thống chuyển đơn sang Đã hủy, ghi người hủy và thời điểm hủy; giữ nguyên các dòng hàng và tồn kho.
+[1115; index=57474; tab=t.0]  
+[1116; index=57477; tab=t.0] 5. Hệ thống thông báo “Hủy đơn hàng thành công”.
+[1117; index=57530; tab=t.0]  
+[1118; index=57533; tab=t.0] 6. Hệ thống cập nhật danh sách đơn hàng.
+[1119; index=57576; tab=t.0] Alternative Paths
+[1120; index=57595; tab=t.0] 2.1. Không tìm thấy đơn hàng:
+[1121; index=57625; tab=t.0] 2.1.1 Hệ thống thông báo “Không tìm thấy đơn hàng” và không mở hộp thoại xác nhận.
+[1122; index=57708; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1123; index=57743; tab=t.0] 2.2. Đơn không ở trạng thái Chờ thanh toán:
+[1124; index=57787; tab=t.0] 2.2.1 Hệ thống thông báo “Chỉ được hủy đơn đang Chờ thanh toán” và giữ nguyên dữ liệu.
+[1125; index=57874; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1126; index=57909; tab=t.0] 3.1. Người dùng chọn Hủy tại hộp thoại xác nhận:
+[1127; index=57958; tab=t.0] 3.1.1 Hệ thống đóng hộp thoại, không hủy đơn và quay về chi tiết đơn hàng.
+[1128; index=58033; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1129; index=58072; tab=t.0] 3.2.7 Quản lý tồn kho - UC7
+[1130; index=58106; tab=t.0] UC7.1 - Tra cứu Tồn kho
+[1131; index=58134; tab=t.0] Thuộc tính
+[1132; index=58146; tab=t.0] Nội dung
+[1133; index=58159; tab=t.0] Use Case ID
+[1134; index=58172; tab=t.0] UC7.1
+[1135; index=58182; tab=t.0] Name Use Case
+[1136; index=58197; tab=t.0] Tra cứu tồn kho
+[1137; index=58217; tab=t.0] Summary
+[1138; index=58226; tab=t.0] Cho phép Quản lý xem số lượng tồn theo từng sản phẩm và kích cỡ, tìm kiếm theo mã hoặc tên sản phẩm và lọc các sản phẩm sắp hết hoặc hết hàng; sản phẩm đang Ẩn vẫn được theo dõi.
+[1139; index=58409; tab=t.0] Actor(s)
+[1140; index=58419; tab=t.0] Quản lý
+[1141; index=58431; tab=t.0] Precondition
+[1142; index=58445; tab=t.0] 1. Quản lý đã đăng nhập thành công.
+[1143; index=58481; tab=t.0] 2. Quản lý truy cập chức năng Quản lý tồn kho.
+[1144; index=58532; tab=t.0] Postcondition
+[1145; index=58547; tab=t.0] 1. Danh sách tồn kho phù hợp với từ khóa và bộ lọc đã chọn được hiển thị, kể cả sản phẩm đang Ẩn.
+[1146; index=58645; tab=t.0] 2. Số lượng tồn kho và dữ liệu sản phẩm không thay đổi.
+[1147; index=58705; tab=t.0] Basic Course of Events
+[1148; index=58729; tab=t.0] Actor Action
+[1149; index=58743; tab=t.0] System Response
+[1150; index=58763; tab=t.0] 1. Quản lý chọn chức năng Quản lý tồn kho.
+[1151; index=58807; tab=t.0] 2. Hệ thống lấy số lượng tồn của tất cả sản phẩm theo từng kích cỡ, kể cả sản phẩm đang Ẩn.
+[1152; index=58905; tab=t.0] 3. Hệ thống xác định trạng thái tồn của từng sản phẩm theo kích cỡ (Còn hàng, Sắp hết, Hết hàng).
+[1153; index=59009; tab=t.0] 4. Hệ thống hiển thị danh sách gồm mã sản phẩm, tên sản phẩm, loại, đơn vị tính, kích cỡ, số lượng tồn và trạng thái tồn; sản phẩm đang bị ẩn có nhãn "Ẩn"; kèm ô tìm kiếm và bộ lọc trạng thái tồn.
+[1154; index=59210; tab=t.0] 5. Quản lý nhập mã hoặc tên sản phẩm, chọn bộ lọc Tất cả, Sắp hết hoặc Hết hàng và chọn Tìm kiếm.
+[1155; index=59309; tab=t.0] 6. Hệ thống truy vấn danh sách tồn kho theo từ khóa và bộ lọc đã chọn.
+[1156; index=59386; tab=t.0] 7. Hệ thống hiển thị danh sách kết quả phù hợp.
+[1157; index=59436; tab=t.0] Alternative Paths
+[1158; index=59455; tab=t.0] 2.1. Kho chưa có sản phẩm
+[1159; index=59481; tab=t.0] 2.1.1. Hệ thống hiển thị danh sách trống và thông báo “Không tồn tại dữ liệu”.
+[1160; index=59560; tab=t.0] 2.1.2.Chức năng cuối cùng đã được thực hiện. 
+[1161; index=59606; tab=t.0] 5.1. Không nhập từ khóa:
+[1162; index=59631; tab=t.0] 5.1.1 Hệ thống chỉ áp dụng bộ lọc trạng thái tồn đã chọn; nếu chọn Tất cả, hệ thống hiển thị toàn bộ danh sách tồn kho.
+[1163; index=59751; tab=t.0] Tiếp tục tại bước 6.
+[1164; index=59772; tab=t.0] 7.1. Không có sản phẩm phù hợp:
+[1165; index=59804; tab=t.0] 7.1.1 Hệ thống hiển thị danh sách trống và thông báo "Không tìm thấy sản phẩm phù hợp".
+[1166; index=59892; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1167; index=59930; tab=t.0]  
+[1168; index=59937; tab=t.0] UC7.2 – Điều chỉnh tồn kho
+[1169; index=59967; tab=t.0] Thuộc tính
+[1170; index=59979; tab=t.0] Nội dung
+[1171; index=59992; tab=t.0] Use Case ID
+[1172; index=60005; tab=t.0] UC7.2
+[1173; index=60015; tab=t.0] Name Use Case
+[1174; index=60030; tab=t.0] Điều chỉnh tồn kho
+[1175; index=60053; tab=t.0] Summary
+[1176; index=60062; tab=t.0] Cho phép Quản lý điều chỉnh số lượng tồn theo số lượng thực tế khi kiểm kê phát hiện chênh lệch hoặc phát sinh hao hụt; bắt buộc ghi lý do và lưu lịch sử điều chỉnh.
+[1177; index=60232; tab=t.0] Actor(s)
+[1178; index=60242; tab=t.0] Quản lý
+[1179; index=60254; tab=t.0] Precondition
+[1180; index=60268; tab=t.0] 1. Quản lý đã đăng nhập thành công.
+[1181; index=60304; tab=t.0] 2. Quản lý truy cập chức năng Quản lý tồn kho.
+[1182; index=60351; tab=t.0] 3. Sản phẩm và kích cỡ cần điều chỉnh tồn tại trong hệ thống, kể cả sản phẩm đang Ẩn.
+[1183; index=60441; tab=t.0] Postcondition
+[1184; index=60456; tab=t.0] Thành công: số lượng tồn của sản phẩm theo kích cỡ được cập nhật bằng số lượng thực tế; hệ thống lưu số lượng trước và sau điều chỉnh, lý do, người thực hiện và thời gian; trạng thái tồn của sản phẩm được cập nhật. Khi Quản lý hủy thao tác hoặc thông tin không hợp lệ, số lượng tồn được giữ nguyên và không ghi lịch sử điều chỉnh.
+[1185; index=60791; tab=t.0] Basic Course of Events
+[1186; index=60815; tab=t.0] Actor Action
+[1187; index=60829; tab=t.0] System Response
+[1188; index=60849; tab=t.0] 1. Quản lý chọn sản phẩm và kích cỡ trong danh sách tồn kho, sau đó chọn Điều chỉnh tồn kho.
+[1189; index=60943; tab=t.0] 2. Hệ thống lấy thông tin tồn kho và kiểm tra sản phẩm, kích cỡ tồn tại.
+[1190; index=61022; tab=t.0] 3. Hệ thống hiển thị form điều chỉnh tồn kho, gồm thông tin sản phẩm, kích cỡ, số lượng tồn hiện tại, trường nhập số lượng thực tế và lý do điều chỉnh.
+[1191; index=61178; tab=t.0] 4. Quản lý nhập số lượng thực tế, nhập lý do điều chỉnh (kiểm kê chênh lệch, hao hụt...) và chọn Lưu.
+[1192; index=61281; tab=t.0] 5. Hệ thống kiểm tra số lượng thực tế là số nguyên không âm, khác số lượng tồn hiện tại và lý do không để trống.
+[1193; index=61400; tab=t.0] 6. Hệ thống cập nhật số lượng tồn theo số lượng thực tế.
+[1194; index=61463; tab=t.0] 7. Hệ thống ghi lịch sử điều chỉnh gồm số lượng trước, số lượng sau, lý do, người thực hiện và thời gian.
+[1195; index=61575; tab=t.0] 8. Hệ thống thông báo "Điều chỉnh tồn kho thành công", hiển thị số lượng tồn mới và trạng thái tồn đã cập nhật.
+[1196; index=61689; tab=t.0] Alternative Paths
+[1197; index=61708; tab=t.0] 2.1. Không tìm thấy sản phẩm hoặc kích cỡ:
+[1198; index=61751; tab=t.0] 2.1.1 Hệ thống thông báo "Không tìm thấy sản phẩm" và không thay đổi dữ liệu.
+[1199; index=61829; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1200; index=61864; tab=t.0] 4.1. Quản lý chọn Hủy:
+[1201; index=61887; tab=t.0] 4.1.1 Hệ thống đóng form, giữ nguyên số lượng tồn và quay về danh sách tồn kho.
+[1202; index=61967; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1203; index=62002; tab=t.0] 5.1. Số lượng thực tế không hợp lệ:
+[1204; index=62038; tab=t.0] 5.1.1 Hệ thống thông báo "Số lượng thực tế phải là số nguyên không âm", giữ thông tin đang nhập và không cập nhật tồn kho.
+[1205; index=62161; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1206; index=62196; tab=t.0] 5.2. Số lượng thực tế bằng số lượng tồn hiện tại:
+[1207; index=62246; tab=t.0] 5.2.1 Hệ thống thông báo "Số lượng thực tế không thay đổi so với tồn hiện tại", giữ thông tin đang nhập và không cập nhật tồn kho.
+[1208; index=62377; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1209; index=62412; tab=t.0] 5.3. Chưa nhập lý do điều chỉnh:
+[1210; index=62445; tab=t.0] 5.3.1 Hệ thống thông báo "Vui lòng nhập lý do điều chỉnh", giữ thông tin đang nhập và không cập nhật tồn kho.
+[1211; index=62555; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1212; index=62595; tab=t.0]  
+[1213; index=62599; tab=t.0] 3.2.8. Thống kê và báo cáo – UC8
+[1214; index=62636; tab=t.0] Hình 3.2.7. Sơ đồ use case cho thống kê và báo cáo
+[1215; index=62687; tab=t.0] UC8.1 - Thống kê doanh thu
+[1216; index=62718; tab=t.0] Thuộc tính
+[1217; index=62730; tab=t.0] Nội dung
+[1218; index=62743; tab=t.0] Use Case ID
+[1219; index=62756; tab=t.0] UC8.1
+[1220; index=62766; tab=t.0] Name Use Case
+[1221; index=62781; tab=t.0] Thống kê doanh thu
+[1222; index=62804; tab=t.0] Summary
+[1223; index=62813; tab=t.0] Cho phép Quản lý xem doanh thu trong khoảng thời gian đã chọn, tổng hợp từ các đơn Đã thanh toán theo thời điểm thanh toán và đơn giá lưu trong đơn.
+[1224; index=62966; tab=t.0] Actor(s)
+[1225; index=62976; tab=t.0] Quản lý
+[1226; index=62988; tab=t.0] Precondition
+[1227; index=63002; tab=t.0] Quản lý đã đăng nhập thành công.
+[1228; index=63039; tab=t.0] Postcondition
+[1229; index=63054; tab=t.0] 1. Doanh thu theo khoảng thời gian đã chọn được hiển thị, chỉ tính các đơn Đã thanh toán.
+[1230; index=63144; tab=t.0] 2. Dữ liệu đơn hàng và số lượng tồn kho không thay đổi.
+[1231; index=63204; tab=t.0] Basic Course of Events:
+[1232; index=63228; tab=t.0]  
+[1233; index=63230; tab=t.0]  
+[1234; index=63232; tab=t.0]  
+[1235; index=63234; tab=t.0]  
+[1236; index=63237; tab=t.0] Actor Action
+[1237; index=63251; tab=t.0] System Response
+[1238; index=63271; tab=t.0] 1. Quản lý chọn Thống kê và báo cáo, sau đó chọn Thống kê doanh thu.
+[1239; index=63341; tab=t.0] 2. Hệ thống hiển thị form chọn khoảng thời gian (từ ngày, đến ngày).
+[1240; index=63414; tab=t.0] 3. Quản lý chọn khoảng thời gian và chọn Xem thống kê.
+[1241; index=63470; tab=t.0] 4. Hệ thống kiểm tra khoảng thời gian đã chọn đầy đủ và ngày bắt đầu không sau ngày kết thúc.
+[1242; index=63570; tab=t.0] 5. Hệ thống lấy các đơn Đã thanh toán có thời điểm thanh toán trong khoảng thời gian, tính doanh thu theo số lượng và đơn giá lưu trong từng đơn; đơn Chờ thanh toán và đơn Đã hủy không được tính.
+[1243; index=63772; tab=t.0] 6. Hệ thống hiển thị tổng doanh thu, số đơn Đã thanh toán và bảng doanh thu theo từng ngày (ngày, số đơn, doanh thu).
+[1244; index=63892; tab=t.0] Alternative Paths
+[1245; index=63911; tab=t.0]  3.1. Quản lý chọn Hủy:
+[1246; index=63935; tab=t.0] 3.1.1 Hệ thống đóng form và quay về chức năng Thống kê và báo cáo.
+[1247; index=64002; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1248; index=64037; tab=t.0] 4.1. Chưa chọn đủ khoảng thời gian:
+[1249; index=64073; tab=t.0] 4.1.1 Hệ thống thông báo "Vui lòng chọn khoảng thời gian", giữ thông tin đã chọn và không thực hiện thống kê.
+[1250; index=64183; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1251; index=64218; tab=t.0] 4.2. Khoảng thời gian không hợp lệ:
+[1252; index=64254; tab=t.0] 4.2.1 Hệ thống thông báo "Ngày bắt đầu không được sau ngày kết thúc", giữ thông tin đã chọn và không thực hiện thống kê.
+[1253; index=64375; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1254; index=64410; tab=t.0] 5.1. Không có đơn Đã thanh toán trong khoảng thời gian:
+[1255; index=64466; tab=t.0] 5.1.1 Hệ thống hiển thị tổng doanh thu bằng 0, số đơn bằng 0 và thông báo "Không có dữ liệu thống kê trong khoảng thời gian đã chọn".
+[1256; index=64600; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1257; index=64643; tab=t.0] UC8.2 - Thống kê sản phẩm bán ra
+[1258; index=64679; tab=t.0] Thuộc tính
+[1259; index=64691; tab=t.0] Nội dung
+[1260; index=64704; tab=t.0] Use Case ID
+[1261; index=64717; tab=t.0] UC8.2
+[1262; index=64727; tab=t.0] Name Use Case
+[1263; index=64742; tab=t.0] Thống kê sản phẩm bán ra
+[1264; index=64771; tab=t.0] Summary
+[1265; index=64780; tab=t.0] Cho phép Quản lý xem số lượng sản phẩm bán ra theo từng sản phẩm và kích cỡ trong khoảng thời gian đã chọn, tổng hợp từ các đơn Đã thanh toán; danh sách có thể sắp xếp theo số lượng bán.
+[1266; index=64971; tab=t.0] Actor(s)
+[1267; index=64981; tab=t.0] Quản lý
+[1268; index=64993; tab=t.0] Precondition
+[1269; index=65007; tab=t.0] Quản lý đã đăng nhập thành công.
+[1270; index=65044; tab=t.0] Postcondition
+[1271; index=65059; tab=t.0] 1. Số lượng sản phẩm bán ra theo khoảng thời gian đã chọn được hiển thị, chỉ tính các đơn Đã thanh toán.
+[1272; index=65164; tab=t.0] 2. Dữ liệu đơn hàng và số lượng tồn kho không thay đổi.
+[1273; index=65224; tab=t.0] Basic Course of Events:
+[1274; index=65248; tab=t.0]  
+[1275; index=65250; tab=t.0]  
+[1276; index=65252; tab=t.0]  
+[1277; index=65254; tab=t.0]  
+[1278; index=65257; tab=t.0] Actor Action
+[1279; index=65271; tab=t.0] System Response
+[1280; index=65291; tab=t.0] 1. Quản lý chọn Thống kê sản phẩm bán ra.
+[1281; index=65334; tab=t.0] 2. Hệ thống hiển thị form chọn khoảng thời gian (từ ngày, đến ngày).
+[1282; index=65407; tab=t.0] 3. Quản lý chọn khoảng thời gian và chọn Xem thống kê.
+[1283; index=65463; tab=t.0] 4. Hệ thống kiểm tra khoảng thời gian đã chọn đầy đủ và ngày bắt đầu không sau ngày kết thúc.
+[1284; index=65563; tab=t.0] 5. Hệ thống lấy các đơn Đã thanh toán có thời điểm thanh toán trong khoảng thời gian, tổng hợp số lượng bán và thành tiền theo đơn giá lưu trong đơn của từng sản phẩm theo kích cỡ; đơn Chờ thanh toán và đơn Đã hủy không được tính.
+[1285; index=65800; tab=t.0] 6. Hệ thống hiển thị bảng gồm mã sản phẩm, tên sản phẩm, kích cỡ, số lượng bán, thành tiền, kèm tổng số lượng bán ra; mặc định sắp xếp giảm dần theo số lượng bán.
+[1286; index=65967; tab=t.0] 7. Quản lý chọn sắp xếp tăng dần hoặc giảm dần theo số lượng bán.
+[1287; index=66034; tab=t.0] 8. Hệ thống sắp xếp lại danh sách theo lựa chọn.
+[1288; index=66085; tab=t.0] Alternative Paths
+[1289; index=66104; tab=t.0]  3.1. Quản lý chọn Hủy:
+[1290; index=66128; tab=t.0] 3.1.1 Hệ thống đóng form và quay về chức năng Thống kê và báo cáo.
+[1291; index=66195; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1292; index=66230; tab=t.0] 4.1. Chưa chọn đủ khoảng thời gian:
+[1293; index=66266; tab=t.0] 4.1.1 Hệ thống thông báo "Vui lòng chọn khoảng thời gian", giữ thông tin đã chọn và không thực hiện thống kê.
+[1294; index=66376; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1295; index=66411; tab=t.0] 4.2. Khoảng thời gian không hợp lệ:
+[1296; index=66447; tab=t.0] 4.2.1 Hệ thống thông báo "Ngày bắt đầu không được sau ngày kết thúc", giữ thông tin đã chọn và không thực hiện thống kê.
+[1297; index=66568; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1298; index=66603; tab=t.0] 5.1. Không có đơn Đã thanh toán trong khoảng thời gian:
+[1299; index=66659; tab=t.0] 5.1.1 Hệ thống hiển thị kết quả trống, tổng số lượng bán ra bằng 0 và thông báo "Không có dữ liệu thống kê trong khoảng thời gian đã chọn".
+[1300; index=66799; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1301; index=66837; tab=t.0] UC8.3 - Thống kê tồn kho
+[1302; index=66865; tab=t.0] Thuộc tính
+[1303; index=66877; tab=t.0] Nội dung
+[1304; index=66890; tab=t.0] Use Case ID
+[1305; index=66903; tab=t.0] UC8.3
+[1306; index=66913; tab=t.0] Name Use Case
+[1307; index=66928; tab=t.0] Thống kê tồn kho
+[1308; index=66949; tab=t.0] Summary
+[1309; index=66958; tab=t.0] Cho phép Quản lý xem tổng hợp tồn kho hiện tại: số sản phẩm theo từng trạng thái tồn, tổng số lượng tồn và danh sách sản phẩm sắp hết hoặc hết hàng để chủ động lập kế hoạch nhập hàng.
+[1310; index=67146; tab=t.0] Actor(s)
+[1311; index=67156; tab=t.0] Quản lý
+[1312; index=67168; tab=t.0] Precondition
+[1313; index=67182; tab=t.0] Quản lý đã đăng nhập thành công.
+[1314; index=67219; tab=t.0] Postcondition
+[1315; index=67234; tab=t.0] 1. Thống kê tồn kho phản ánh số lượng tồn hiện tại được hiển thị, kể cả sản phẩm đang Ẩn.
+[1316; index=67324; tab=t.0] 2. Số lượng tồn kho và dữ liệu sản phẩm không thay đổi.
+[1317; index=67384; tab=t.0] Basic Course of Events:
+[1318; index=67409; tab=t.0] Actor Action
+[1319; index=67423; tab=t.0] System Response
+[1320; index=67443; tab=t.0] 1. Quản lý chọn Thống kê tồn kho.
+[1321; index=67478; tab=t.0] 2. Hệ thống lấy số lượng tồn hiện tại của từng sản phẩm theo kích cỡ, kể cả sản phẩm đang Ẩn.
+[1322; index=67578; tab=t.0] 3. Hệ thống xác định trạng thái tồn của từng sản phẩm theo kích cỡ (Còn hàng, Sắp hết, Hết hàng).
+[1323; index=67682; tab=t.0] 4. Hệ thống hiển thị bảng tổng hợp gồm số lượng mặt hàng theo từng trạng thái Còn hàng, Sắp hết, Hết hàng và tổng số lượng tồn của toàn kho; mỗi kích thước của một sản phẩm được tính là một mặt hàng.
+[1324; index=67888; tab=t.0] 5. Hệ thống hiển thị danh sách cảnh báo các sản phẩm Sắp hết và Hết hàng gồm mã sản phẩm, tên sản phẩm, kích cỡ, số lượng tồn và trạng thái tồn.
+[1325; index=68035; tab=t.0] Alternative Paths
+[1326; index=68054; tab=t.0] 2.1. Kho chưa có sản phẩm.
+[1327; index=68081; tab=t.0] 2.1.1. Hệ thống hiển thị các chỉ tiêu tổng hợp bằng 0, danh sách trống và thông báo “Không có dữ liệu tồn tại”.
+[1328; index=68193; tab=t.0] 2.1.2.Chức năng cuối cùng đã được thực hiện. .
+[1329; index=68241; tab=t.0] 5.1. Không có sản phẩm Sắp hết hoặc Hết hàng:
+[1330; index=68287; tab=t.0] 5.1.1 Hệ thống thông báo "Không có sản phẩm cần cảnh báo tồn kho"; bảng tổng hợp vẫn được hiển thị.
+[1331; index=68393; tab=t.0] UC8.4 - Thống kê khách hàng mua nhiều nhất
+[1332; index=68439; tab=t.0] Thuộc tính
+[1333; index=68451; tab=t.0] Nội dung
+[1334; index=68464; tab=t.0] Use Case ID
+[1335; index=68477; tab=t.0] UC8.4
+[1336; index=68487; tab=t.0] Name Use Case
+[1337; index=68502; tab=t.0] Thống kê khách hàng mua nhiều nhất
+[1338; index=68541; tab=t.0] Summary
+[1339; index=68550; tab=t.0] Cho phép Quản lý xem danh sách khách hàng có tổng giá trị mua cao nhất trong khoảng thời gian đã chọn, xếp hạng giảm dần theo tổng giá trị mua của các đơn Đã thanh toán.
+[1340; index=68724; tab=t.0] Actor(s)
+[1341; index=68734; tab=t.0] Quản lý
+[1342; index=68746; tab=t.0] Precondition
+[1343; index=68760; tab=t.0] Quản lý đã đăng nhập thành công.
+[1344; index=68797; tab=t.0] Postcondition
+[1345; index=68812; tab=t.0] 1. Danh sách khách hàng mua nhiều được xếp hạng theo tổng giá trị mua trong khoảng thời gian đã chọn, chỉ tính các đơn Đã thanh toán.
+[1346; index=68946; tab=t.0] 2. Dữ liệu khách hàng, đơn hàng và số lượng tồn kho không thay đổi.
+[1347; index=69018; tab=t.0] Basic Course of Events:
+[1348; index=69043; tab=t.0] Actor Action
+[1349; index=69057; tab=t.0] System Response
+[1350; index=69077; tab=t.0] 1. Quản lý chọn Thống kê khách hàng mua nhiều nhất.
+[1351; index=69130; tab=t.0] 2. Hệ thống hiển thị form chọn khoảng thời gian (từ ngày, đến ngày).
+[1352; index=69203; tab=t.0] 3. Quản lý chọn khoảng thời gian và chọn Xem thống kê.
+[1353; index=69259; tab=t.0] 4. Hệ thống kiểm tra khoảng thời gian đã chọn đầy đủ và ngày bắt đầu không sau ngày kết thúc.
+[1354; index=69359; tab=t.0] 5. Hệ thống lấy các đơn Đã thanh toán có thời điểm thanh toán trong khoảng thời gian, tổng hợp số đơn và tổng giá trị mua theo từng khách hàng, xếp hạng giảm dần theo tổng giá trị mua; đơn Chờ thanh toán và đơn Đã hủy không được tính.
+[1355; index=69600; tab=t.0] 6. Hệ thống hiển thị bảng gồm thứ hạng, mã khách hàng, họ tên, số điện thoại, số đơn và tổng giá trị mua.
+[1356; index=69708; tab=t.0] Alternative Paths
+[1357; index=69727; tab=t.0] 3.1. Quản lý chọn Hủy:
+[1358; index=69750; tab=t.0] 3.1.1 Hệ thống đóng form và quay về chức năng Thống kê và báo cáo.
+[1359; index=69817; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1360; index=69852; tab=t.0] 4.1. Chưa chọn đủ khoảng thời gian:
+[1361; index=69888; tab=t.0] 4.1.1 Hệ thống thông báo "Vui lòng chọn khoảng thời gian", giữ thông tin đã chọn và không thực hiện thống kê.
+[1362; index=69998; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1363; index=70033; tab=t.0] 4.2. Khoảng thời gian không hợp lệ:
+[1364; index=70069; tab=t.0] 4.2.1 Hệ thống thông báo "Ngày bắt đầu không được sau ngày kết thúc", giữ thông tin đã chọn và không thực hiện thống kê.
+[1365; index=70190; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1366; index=70225; tab=t.0] 5.1. Không có đơn Đã thanh toán trong khoảng thời gian:
+[1367; index=70281; tab=t.0] 5.1.1 Hệ thống hiển thị kết quả trống và thông báo "Không có dữ liệu thống kê trong khoảng thời gian đã chọn".
+[1368; index=70392; tab=t.0] Kết thúc lượt thực hiện chức năng.
+[1369; index=70432; tab=t.0]  
+[1370; index=70434; tab=t.0]  3.3. Sequence Diagram cho các chức năng 
+[1371; index=70476; tab=t.0]  3.3.1. Các chức năng hệ thống chung 
+[1372; index=70514; tab=t.0] UC1 - Đăng nhập
+[1373; index=70533; tab=t.0] 3.3.2. Quản lý sản phẩm 
+[1374; index=70558; tab=t.0] UC2.1 - Thêm sản phẩm  
+[1375; index=70582; tab=t.0]    
+[1376; index=70587; tab=t.0] Hình 3.3.2.1.. Sequence diagram UC2.1 – Thêm sản phẩm
+[1377; index=70641; tab=t.0] UC2.2 - Thay đổi trạng thái hiển thị sản phẩm
+[1378; index=70687; tab=t.0]      
+[1379; index=70694; tab=t.0] Hình 3.3.2.2. Sequence diagram UC2.2 – Thay đổi trạng thái hiển thị sản phẩm 
+[1380; index=70773; tab=t.0] UC2.3 - Sửa sản phẩm
+[1381; index=70794; tab=t.0]   
+[1382; index=70798; tab=t.0] Hình 3.3.2.3. Sequence diagram UC2.3 – Sửa sản phẩm
+[1383; index=70850; tab=t.0]  
+[1384; index=70852; tab=t.0] UC2.4 - Tra cứu thông tin sản phẩm
+[1385; index=70887; tab=t.0]    
+[1386; index=70892; tab=t.0] Hình 3.3.2.4. Sequence diagram UC2.4 - Tra cứu thông tin sản phẩm
+[1387; index=70958; tab=t.0] 3.3.3. Quản lý khách hàng 
+[1388; index=70985; tab=t.0] UC3.1 - Thêm hồ sơ khách hàng
+[1389; index=71015; tab=t.0]    
+[1390; index=71020; tab=t.0] Hình 3.3.3.1. Sequence diagram UC3.1 - Thêm hồ sơ khách hàng
+[1391; index=71082; tab=t.0] UC3.2 - Cập nhật thông tin khách hàng
+[1392; index=71120; tab=t.0]   
+[1393; index=71124; tab=t.0] Hình 3.3.3.2. Sequence diagram UC3.2 - Cập nhật thông tin khách hàng
+[1394; index=71193; tab=t.0] UC3.3 - Tra cứu thông tin khách hàng
+[1395; index=71230; tab=t.0]  
+[1396; index=71233; tab=t.0] Hình 3.3.3.3. Sequence diagram UC3.3 - Tra cứu thông tin khách hàng
+[1397; index=71302; tab=t.0] UC3.4 - Xem lịch sử mua
+[1398; index=71326; tab=t.0]  
+[1399; index=71329; tab=t.0] Hình 3.3.3.4. Sequence diagram UC3.4 - Xem lịch sử mua
+[1400; index=71385; tab=t.0] 3.3.4. Quản lý nhân viên 
+[1401; index=71411; tab=t.0] UC4.1 - Thêm nhân viên mới 
+[1402; index=71441; tab=t.0] UC4.2 - Thay đổi trạng thái tài khoản nhân viên
+[1403; index=71493; tab=t.0] UC4.3 - Sửa thông tin nhân viên
+[1404; index=71527; tab=t.0] UC4.4 - Tra cứu nhân viên
+[1405; index=71555; tab=t.0] 3.3.5. Quản lý nhập hàng 
+[1406; index=71581; tab=t.0] UC5.1 - Lập phiếu nhập
+[1407; index=71607; tab=t.0] UC5.2 - Xác nhận nhập hàng 
+[1408; index=71637; tab=t.0] UC5.3 - Hủy phiếu nhập
+[1409; index=71662; tab=t.0] UC5.4 - Tra cứu phiếu nhập
+[1410; index=71691; tab=t.0] 3.3.6. Quản lý bán hàng và đơn hàng 
+[1411; index=71728; tab=t.0] UC6.1 - Lập đơn hàng
+[1412; index=71750; tab=t.0] UC6.2 - Xác nhận thanh toán đơn hàng
+[1413; index=71788; tab=t.0] UC6.3 - Tra cứu đơn hàng
+[1414; index=71815; tab=t.0] UC6.4 - Hủy đơn hàng
+[1415; index=71838; tab=t.0] 3.3.7 Quản lý tồn kho
+[1416; index=71860; tab=t.0] UC7.1 - Tra cứu Tồn kho
+[1417; index=71888; tab=t.0] UC7.2 – Điều chỉnh tồn kho
+[1418; index=71918; tab=t.0] 3.3.8. Thống kê và báo cáo
+[1419; index=71945; tab=t.0] UC8.1 - Thống kê doanh thu
+[1420; index=71976; tab=t.0] UC8.2 - Thống kê sản phẩm bán ra
+[1421; index=72013; tab=t.0] UC8.3 - Thống kê tồn kho
+[1422; index=72061; tab=t.0] UC8.4 - Thống kê khách hàng mua nhiều nhất
+[1423; index=72108; tab=t.0] 3.4. Lược đồ cơ sở dữ liệu và bảng mô tả
+[1424; index=72149; tab=t.0] 3.4.1.Lược đồ CSDL
+[1425; index=72168; tab=t.0]  
+[1426; index=72171; tab=t.0] Hình 3.4.1. Lược đồ cơ sở dữ liệu của hệ thống
+[1427; index=72220; tab=t.0] 3.4.2.  Bảng mô tả tổng quát
+[1428; index=72253; tab=t.0] STT
+[1429; index=72258; tab=t.0] Tên bảng
+[1430; index=72268; tab=t.0] Mô tả
+[1431; index=72276; tab=t.0] 1
+[1432; index=72279; tab=t.0] TaiKhoan
+[1433; index=72289; tab=t.0] Bảng thông tin tài khoản đăng nhập, vai trò và trạng thái tài khoản.
+[1434; index=72360; tab=t.0] 2
+[1435; index=72363; tab=t.0] NhanVien
+[1436; index=72373; tab=t.0] Bảng thông tin hồ sơ nhân viên của cửa hàng.
+[1437; index=72420; tab=t.0] 3
+[1438; index=72423; tab=t.0] KhachHang
+[1439; index=72434; tab=t.0] Bảng thông tin hồ sơ khách hàng.
+[1440; index=72469; tab=t.0] 4
+[1441; index=72472; tab=t.0] SanPham
+[1442; index=72481; tab=t.0] Bảng thông tin sản phẩm và trạng thái hiển thị.
+[1443; index=72531; tab=t.0] 5
+[1444; index=72534; tab=t.0] SanPhamKichCo
+[1445; index=72549; tab=t.0] Bảng thông tin kích cỡ và số lượng tồn của từng sản phẩm.
+[1446; index=72609; tab=t.0] 6
+[1447; index=72612; tab=t.0] PhieuNhap
+[1448; index=72623; tab=t.0] Bảng thông tin chung và trạng thái phiếu nhập hàng.
+[1449; index=72677; tab=t.0] 7
+[1450; index=72680; tab=t.0] ChiTietPhieuNhap
+[1451; index=72698; tab=t.0] Bảng thông tin các dòng sản phẩm trong phiếu nhập hàng.
+[1452; index=72756; tab=t.0] 8
+[1453; index=72759; tab=t.0] DonHang
+[1454; index=72768; tab=t.0] Bảng thông tin đơn hàng, thanh toán và hủy đơn.
+[1455; index=72818; tab=t.0] 9
+[1456; index=72821; tab=t.0] ChiTietDonHang
+[1457; index=72837; tab=t.0] Bảng thông tin các dòng sản phẩm trong đơn hàng.
+[1458; index=72888; tab=t.0] 10
+[1459; index=72892; tab=t.0] LichSuTonKho
+[1460; index=72906; tab=t.0] Bảng thông tin lịch sử nhập kho, xuất kho và điều chỉnh tồn kho.
+[1461; index=72973; tab=t.0] 3.4.3. Bảng mô tả chi tiết
+[1462; index=73000; tab=t.0] TaiKhoan
+[1463; index=73012; tab=t.0] STT
+[1464; index=73017; tab=t.0] Thuộc tính
+[1465; index=73029; tab=t.0] Kiểu dữ liệu
+[1466; index=73043; tab=t.0] Mô tả
+[1467; index=73051; tab=t.0] 1
+[1468; index=73054; tab=t.0] maTaiKhoan
+[1469; index=73066; tab=t.0] BIGINT
+[1470; index=73074; tab=t.0] Mã tài khoản, khóa chính của bảng.
+[1471; index=73111; tab=t.0] 2
+[1472; index=73114; tab=t.0] maNhanVien
+[1473; index=73126; tab=t.0] BIGINT
+[1474; index=73134; tab=t.0] Mã nhân viên sở hữu tài khoản; khóa ngoại đến NhanVien. Mỗi nhân viên có một tài khoản.
+[1475; index=73224; tab=t.0] 3
+[1476; index=73227; tab=t.0] tenDangNhap
+[1477; index=73240; tab=t.0] VARCHAR(100)
+[1478; index=73254; tab=t.0] Tên đăng nhập tài khoản, không được trùng.
+[1479; index=73299; tab=t.0] 4
+[1480; index=73302; tab=t.0] matKhau
+[1481; index=73311; tab=t.0] VARCHAR(255)
+[1482; index=73325; tab=t.0] Mật khẩu đăng nhập được lưu dưới dạng băm.
+[1483; index=73370; tab=t.0] 5
+[1484; index=73373; tab=t.0] vaiTro
+[1485; index=73381; tab=t.0] VARCHAR(20)
+[1486; index=73394; tab=t.0] Vai trò Quản lý hoặc Nhân viên. Tài khoản tạo mới mặc định là Nhân viên; chỉ có một tài khoản Quản lý ban đầu.
+[1487; index=73507; tab=t.0] 6
+[1488; index=73510; tab=t.0] trangThai
+[1489; index=73521; tab=t.0] VARCHAR(20)
+[1490; index=73534; tab=t.0] Trạng thái Đang hoạt động hoặc Vô hiệu hóa. Tài khoản bị vô hiệu hóa không được đăng nhập.
+[1491; index=73626; tab=t.0] NhanVien
+[1492; index=73638; tab=t.0] STT
+[1493; index=73643; tab=t.0] Thuộc tính
+[1494; index=73655; tab=t.0] Kiểu dữ liệu
+[1495; index=73669; tab=t.0] Mô tả
+[1496; index=73677; tab=t.0] 1
+[1497; index=73680; tab=t.0] maNhanVien
+[1498; index=73692; tab=t.0] BIGINT
+[1499; index=73700; tab=t.0] Mã nhân viên, khóa chính của bảng.
+[1500; index=73737; tab=t.0] 2
+[1501; index=73740; tab=t.0] hoTen
+[1502; index=73747; tab=t.0] VARCHAR(150)
+[1503; index=73761; tab=t.0] Họ tên nhân viên.
+[1504; index=73781; tab=t.0] 3
+[1505; index=73784; tab=t.0] soDienThoai
+[1506; index=73797; tab=t.0] VARCHAR(20)
+[1507; index=73810; tab=t.0] Số điện thoại liên hệ của nhân viên.
+[1508; index=73849; tab=t.0] 4
+[1509; index=73852; tab=t.0] email
+[1510; index=73859; tab=t.0] VARCHAR(254)
+[1511; index=73873; tab=t.0] Địa chỉ email của nhân viên.
+[1512; index=73904; tab=t.0] 5
+[1513; index=73907; tab=t.0] chucVu
+[1514; index=73915; tab=t.0] VARCHAR(100)
+[1515; index=73929; tab=t.0] Chức vụ công việc của nhân viên.
+[1516; index=73964; tab=t.0] 6
+[1517; index=73967; tab=t.0] ngayVaoLam
+[1518; index=73979; tab=t.0] DATE
+[1519; index=73985; tab=t.0] Ngày nhân viên bắt đầu làm việc tại cửa hàng.
+[1520; index=74032; tab=t.0] KhachHang
+[1521; index=74045; tab=t.0] STT
+[1522; index=74050; tab=t.0] Thuộc tính
+[1523; index=74062; tab=t.0] Kiểu dữ liệu
+[1524; index=74076; tab=t.0] Mô tả
+[1525; index=74084; tab=t.0] 1
+[1526; index=74087; tab=t.0] maKhachHang
+[1527; index=74100; tab=t.0] BIGINT
+[1528; index=74108; tab=t.0] Mã hồ sơ khách hàng, khóa chính của bảng.
+[1529; index=74152; tab=t.0] 2
+[1530; index=74155; tab=t.0] hoTen
+[1531; index=74162; tab=t.0] VARCHAR(150)
+[1532; index=74176; tab=t.0] Họ tên khách hàng.
+[1533; index=74197; tab=t.0] 3
+[1534; index=74200; tab=t.0] soDienThoai
+[1535; index=74213; tab=t.0] VARCHAR(20)
+[1536; index=74226; tab=t.0] Số điện thoại liên hệ của khách hàng.
+[1537; index=74266; tab=t.0] 4
+[1538; index=74269; tab=t.0] diaChi
+[1539; index=74277; tab=t.0] VARCHAR(255)
+[1540; index=74291; tab=t.0] Địa chỉ của khách hàng.
+[1541; index=74316; tab=t.0] SanPham
+[1542; index=74327; tab=t.0] STT
+[1543; index=74332; tab=t.0] Thuộc tính
+[1544; index=74344; tab=t.0] Kiểu dữ liệu
+[1545; index=74358; tab=t.0] Mô tả
+[1546; index=74366; tab=t.0] 1
+[1547; index=74369; tab=t.0] maSanPham
+[1548; index=74380; tab=t.0] VARCHAR(30)
+[1549; index=74393; tab=t.0] Mã sản phẩm, khóa chính của bảng.
+[1550; index=74429; tab=t.0] 2
+[1551; index=74432; tab=t.0] tenSanPham
+[1552; index=74444; tab=t.0] VARCHAR(150)
+[1553; index=74458; tab=t.0] Tên sản phẩm kinh doanh tại cửa hàng.
+[1554; index=74498; tab=t.0] 3
+[1555; index=74501; tab=t.0] loaiSanPham
+[1556; index=74514; tab=t.0] VARCHAR(100)
+[1557; index=74528; tab=t.0] Loại sản phẩm, dùng để phân loại và tìm kiếm.
+[1558; index=74576; tab=t.0] 4
+[1559; index=74579; tab=t.0] donViTinh
+[1560; index=74590; tab=t.0] VARCHAR(30)
+[1561; index=74603; tab=t.0] Đơn vị tính của sản phẩm.
+[1562; index=74631; tab=t.0] 5
+[1563; index=74634; tab=t.0] giaBan
+[1564; index=74642; tab=t.0] DECIMAL(18,2)
+[1565; index=74657; tab=t.0] Giá bán hiện tại của sản phẩm.
+[1566; index=74690; tab=t.0] 6
+[1567; index=74693; tab=t.0] moTa
+[1568; index=74699; tab=t.0] TEXT
+[1569; index=74705; tab=t.0] Nội dung mô tả sản phẩm.
+[1570; index=74732; tab=t.0] 7
+[1571; index=74735; tab=t.0] hinhAnh
+[1572; index=74744; tab=t.0] VARCHAR(500)
+[1573; index=74758; tab=t.0] Đường dẫn hoặc địa chỉ hình ảnh sản phẩm.
+[1574; index=74802; tab=t.0] 8
+[1575; index=74805; tab=t.0] hienThi
+[1576; index=74814; tab=t.0] BOOLEAN
+[1577; index=74823; tab=t.0] Trạng thái hiển thị sản phẩm. Sản phẩm bị ẩn không được chọn khi lập đơn bán mới.
+[1578; index=74907; tab=t.0] 9
+[1579; index=74910; tab=t.0] nguongCanhBao
+[1580; index=74925; tab=t.0] INT
+[1581; index=74930; tab=t.0] Ngưỡng cảnh báo sắp hết hàng, mặc định bằng 5; đối chiếu với tồn kho theo từng kích cỡ.
+[1582; index=75019; tab=t.0] SanPhamKichCo
+[1583; index=75036; tab=t.0] STT
+[1584; index=75041; tab=t.0] Thuộc tính
+[1585; index=75053; tab=t.0] Kiểu dữ liệu
+[1586; index=75067; tab=t.0] Mô tả
+[1587; index=75075; tab=t.0] 1
+[1588; index=75078; tab=t.0] maSanPham
+[1589; index=75089; tab=t.0] VARCHAR(30)
+[1590; index=75102; tab=t.0] Mã sản phẩm; khóa ngoại đến SanPham và thuộc khóa chính ghép với kichCo.
+[1591; index=75177; tab=t.0] 2
+[1592; index=75180; tab=t.0] kichCo
+[1593; index=75188; tab=t.0] VARCHAR(50)
+[1594; index=75201; tab=t.0] Kích cỡ của sản phẩm; cùng maSanPham xác định duy nhất một mặt hàng trong kho.
+[1595; index=75282; tab=t.0] 3
+[1596; index=75285; tab=t.0] soLuongTon
+[1597; index=75297; tab=t.0] INT
+[1598; index=75302; tab=t.0] Số lượng tồn hiện tại của sản phẩm theo kích cỡ; là số nguyên không âm.
+[1599; index=75375; tab=t.0] PhieuNhap
+[1600; index=75388; tab=t.0] STT
+[1601; index=75393; tab=t.0] Thuộc tính
+[1602; index=75405; tab=t.0] Kiểu dữ liệu
+[1603; index=75419; tab=t.0] Mô tả
+[1604; index=75427; tab=t.0] 1
+[1605; index=75430; tab=t.0] maPhieuNhap
+[1606; index=75443; tab=t.0] BIGINT
+[1607; index=75451; tab=t.0] Mã phiếu nhập, khóa chính của bảng.
+[1608; index=75489; tab=t.0] 2
+[1609; index=75492; tab=t.0] maNguoiLap
+[1610; index=75504; tab=t.0] BIGINT
+[1611; index=75512; tab=t.0] Mã người lập phiếu; khóa ngoại đến NhanVien. Chỉ tài khoản Quản lý được lập phiếu nhập.
+[1612; index=75602; tab=t.0] 3
+[1613; index=75605; tab=t.0] ngayLap
+[1614; index=75614; tab=t.0] DATETIME
+[1615; index=75624; tab=t.0] Thời điểm lập phiếu nhập.
+[1616; index=75652; tab=t.0] 4
+[1617; index=75655; tab=t.0] trangThai
+[1618; index=75666; tab=t.0] VARCHAR(20)
+[1619; index=75679; tab=t.0] Trạng thái phiếu: Chờ xác nhận, Đã xác nhận hoặc Đã hủy.
+[1620; index=75738; tab=t.0] 5
+[1621; index=75741; tab=t.0] tongGiaTri
+[1622; index=75753; tab=t.0] DECIMAL(18,2)
+[1623; index=75768; tab=t.0] Tổng thành tiền các dòng hàng trong phiếu nhập.
+[1624; index=75818; tab=t.0] 6
+[1625; index=75821; tab=t.0] maNguoiXacNhan
+[1626; index=75837; tab=t.0] BIGINT
+[1627; index=75845; tab=t.0] Mã người xác nhận nhập hàng; khóa ngoại đến NhanVien. Cho phép NULL khi phiếu chưa được xác nhận.
+[1628; index=75945; tab=t.0] 7
+[1629; index=75948; tab=t.0] thoiDiemXacNhan
+[1630; index=75965; tab=t.0] DATETIME
+[1631; index=75975; tab=t.0] Thời điểm xác nhận nhập hàng; cho phép NULL khi phiếu chưa được xác nhận.
+[1632; index=76050; tab=t.0] ChiTietPhieuNhap
+[1633; index=76070; tab=t.0] STT
+[1634; index=76075; tab=t.0] Thuộc tính
+[1635; index=76087; tab=t.0] Kiểu dữ liệu
+[1636; index=76101; tab=t.0] Mô tả
+[1637; index=76109; tab=t.0] 1
+[1638; index=76112; tab=t.0] maPhieuNhap
+[1639; index=76125; tab=t.0] BIGINT
+[1640; index=76133; tab=t.0] Mã phiếu nhập; khóa ngoại đến PhieuNhap và thuộc khóa chính ghép với soDong.
+[1641; index=76212; tab=t.0] 2
+[1642; index=76215; tab=t.0] soDong
+[1643; index=76223; tab=t.0] INT
+[1644; index=76228; tab=t.0] Số thứ tự dòng hàng trong một phiếu; cùng maPhieuNhap xác định duy nhất dòng nhập.
+[1645; index=76313; tab=t.0] 3
+[1646; index=76316; tab=t.0] maSanPham
+[1647; index=76327; tab=t.0] VARCHAR(30)
+[1648; index=76340; tab=t.0] Mã sản phẩm nhập; cùng kichCo tạo khóa ngoại ghép đến SanPhamKichCo.
+[1649; index=76411; tab=t.0] 4
+[1650; index=76414; tab=t.0] kichCo
+[1651; index=76422; tab=t.0] VARCHAR(50)
+[1652; index=76435; tab=t.0] Kích cỡ sản phẩm nhập; thuộc khóa ngoại ghép với maSanPham.
+[1653; index=76497; tab=t.0] 5
+[1654; index=76500; tab=t.0] soLuong
+[1655; index=76509; tab=t.0] INT
+[1656; index=76514; tab=t.0] Số lượng nhập của dòng hàng, là số nguyên dương.
+[1657; index=76565; tab=t.0] 6
+[1658; index=76568; tab=t.0] donGiaNhap
+[1659; index=76580; tab=t.0] DECIMAL(18,2)
+[1660; index=76595; tab=t.0] Đơn giá nhập được lưu cho dòng hàng, lớn hơn 0.
+[1661; index=76645; tab=t.0] 7
+[1662; index=76648; tab=t.0] thanhTien
+[1663; index=76659; tab=t.0] DECIMAL(18,2)
+[1664; index=76674; tab=t.0] Thành tiền dòng nhập, bằng soLuong nhân donGiaNhap.
+[1665; index=76727; tab=t.0] DonHang
+[1666; index=76738; tab=t.0] STT
+[1667; index=76743; tab=t.0] Thuộc tính
+[1668; index=76755; tab=t.0] Kiểu dữ liệu
+[1669; index=76769; tab=t.0] Mô tả
+[1670; index=76777; tab=t.0] 1
+[1671; index=76780; tab=t.0] maDonHang
+[1672; index=76791; tab=t.0] BIGINT
+[1673; index=76799; tab=t.0] Mã đơn hàng, khóa chính của bảng.
+[1674; index=76835; tab=t.0] 2
+[1675; index=76838; tab=t.0] maKhachHang
+[1676; index=76851; tab=t.0] BIGINT
+[1677; index=76859; tab=t.0] Mã khách hàng mua hàng; khóa ngoại đến KhachHang. Mỗi đơn phải gắn với một hồ sơ khách hàng.
+[1678; index=76954; tab=t.0] 3
+[1679; index=76957; tab=t.0] maNguoiLap
+[1680; index=76969; tab=t.0] BIGINT
+[1681; index=76977; tab=t.0] Mã nhân viên lập đơn; khóa ngoại đến NhanVien.
+[1682; index=77026; tab=t.0] 4
+[1683; index=77029; tab=t.0] thoiDiemLap
+[1684; index=77042; tab=t.0] DATETIME
+[1685; index=77052; tab=t.0] Thời điểm lập đơn hàng.
+[1686; index=77078; tab=t.0] 5
+[1687; index=77081; tab=t.0] trangThai
+[1688; index=77092; tab=t.0] VARCHAR(20)
+[1689; index=77105; tab=t.0] Trạng thái đơn: Chờ thanh toán, Đã thanh toán hoặc Đã hủy.
+[1690; index=77166; tab=t.0] 6
+[1691; index=77169; tab=t.0] tongTien
+[1692; index=77179; tab=t.0] DECIMAL(18,2)
+[1693; index=77194; tab=t.0] Tổng thành tiền các dòng hàng trong đơn.
+[1694; index=77237; tab=t.0] 7
+[1695; index=77240; tab=t.0] phuongThucThanhToan
+[1696; index=77261; tab=t.0] VARCHAR(20)
+[1697; index=77274; tab=t.0] Phương thức Tiền mặt hoặc Chuyển khoản; cho phép NULL khi đơn chưa thanh toán.
+[1698; index=77355; tab=t.0] 8
+[1699; index=77358; tab=t.0] soTienNhan
+[1700; index=77370; tab=t.0] DECIMAL(18,2)
+[1701; index=77385; tab=t.0] Số tiền nhân viên xác nhận đã nhận; cho phép NULL khi đơn chưa thanh toán.
+[1702; index=77462; tab=t.0] 9
+[1703; index=77465; tab=t.0] maNguoiThanhToan
+[1704; index=77483; tab=t.0] BIGINT
+[1705; index=77491; tab=t.0] Mã nhân viên xác nhận thanh toán; khóa ngoại đến NhanVien. Cho phép NULL khi đơn chưa thanh toán.
+[1706; index=77591; tab=t.0] 10
+[1707; index=77595; tab=t.0] thoiDiemThanhToan
+[1708; index=77614; tab=t.0] DATETIME
+[1709; index=77624; tab=t.0] Thời điểm thanh toán; cho phép NULL khi đơn chưa thanh toán. Dùng để lọc số liệu bán hàng.
+[1710; index=77717; tab=t.0] 11
+[1711; index=77721; tab=t.0] maNguoiHuy
+[1712; index=77733; tab=t.0] BIGINT
+[1713; index=77741; tab=t.0] Mã người hủy đơn; khóa ngoại đến NhanVien. Cho phép NULL khi đơn chưa bị hủy.
+[1714; index=77821; tab=t.0] 12
+[1715; index=77825; tab=t.0] thoiDiemHuy
+[1716; index=77838; tab=t.0] DATETIME
+[1717; index=77848; tab=t.0] Thời điểm hủy đơn; cho phép NULL khi đơn chưa bị hủy.
+[1718; index=77903; tab=t.0] ChiTietDonHang
+[1719; index=77921; tab=t.0] STT
+[1720; index=77926; tab=t.0] Thuộc tính
+[1721; index=77938; tab=t.0] Kiểu dữ liệu
+[1722; index=77952; tab=t.0] Mô tả
+[1723; index=77960; tab=t.0] 1
+[1724; index=77963; tab=t.0] maDonHang
+[1725; index=77974; tab=t.0] BIGINT
+[1726; index=77982; tab=t.0] Mã đơn hàng; khóa ngoại đến DonHang và thuộc khóa chính ghép với maSanPham, kichCo.
+[1727; index=78068; tab=t.0] 2
+[1728; index=78071; tab=t.0] maSanPham
+[1729; index=78082; tab=t.0] VARCHAR(30)
+[1730; index=78095; tab=t.0] Mã sản phẩm bán; thuộc khóa chính ghép và cùng kichCo tham chiếu SanPhamKichCo.
+[1731; index=78177; tab=t.0] 3
+[1732; index=78180; tab=t.0] kichCo
+[1733; index=78188; tab=t.0] VARCHAR(50)
+[1734; index=78201; tab=t.0] Kích cỡ sản phẩm bán; thuộc khóa chính ghép và khóa ngoại ghép với maSanPham.
+[1735; index=78281; tab=t.0] 4
+[1736; index=78284; tab=t.0] soLuong
+[1737; index=78293; tab=t.0] INT
+[1738; index=78298; tab=t.0] Số lượng bán của dòng hàng, là số nguyên dương.
+[1739; index=78348; tab=t.0] 5
+[1740; index=78351; tab=t.0] donGiaBan
+[1741; index=78362; tab=t.0] DECIMAL(18,2)
+[1742; index=78377; tab=t.0] Đơn giá được lưu tại thời điểm lập đơn; không thay đổi theo giá bán hiện tại của sản phẩm.
+[1743; index=78470; tab=t.0] 6
+[1744; index=78473; tab=t.0] thanhTien
+[1745; index=78484; tab=t.0] DECIMAL(18,2)
+[1746; index=78499; tab=t.0] Thành tiền dòng bán, bằng soLuong nhân donGiaBan.
+[1747; index=78550; tab=t.0] LichSuTonKho
+[1748; index=78566; tab=t.0] STT
+[1749; index=78571; tab=t.0] Thuộc tính
+[1750; index=78583; tab=t.0] Kiểu dữ liệu
+[1751; index=78597; tab=t.0] Mô tả
+[1752; index=78605; tab=t.0] 1
+[1753; index=78608; tab=t.0] maBienDong
+[1754; index=78620; tab=t.0] BIGINT
+[1755; index=78628; tab=t.0] Mã biến động tồn kho, khóa chính của bảng.
+[1756; index=78673; tab=t.0] 2
+[1757; index=78676; tab=t.0] maSanPham
+[1758; index=78687; tab=t.0] VARCHAR(30)
+[1759; index=78700; tab=t.0] Mã sản phẩm có biến động; cùng kichCo tạo khóa ngoại ghép đến SanPhamKichCo.
+[1760; index=78779; tab=t.0] 3
+[1761; index=78782; tab=t.0] kichCo
+[1762; index=78790; tab=t.0] VARCHAR(50)
+[1763; index=78803; tab=t.0] Kích cỡ sản phẩm có biến động; thuộc khóa ngoại ghép với maSanPham.
+[1764; index=78873; tab=t.0] 4
+[1765; index=78876; tab=t.0] loaiBienDong
+[1766; index=78890; tab=t.0] VARCHAR(20)
+[1767; index=78903; tab=t.0] Loại biến động: NHAP (nhập kho), BAN (xuất kho bán hàng), DIEU_CHINH (điều chỉnh tồn).
+[1768; index=78992; tab=t.0] 5
+[1769; index=78995; tab=t.0] soLuongTruoc
+[1770; index=79009; tab=t.0] INT
+[1771; index=79014; tab=t.0] Số lượng tồn trước khi ghi nhận biến động.
+[1772; index=79059; tab=t.0] 6
+[1773; index=79062; tab=t.0] soLuongSau
+[1774; index=79074; tab=t.0] INT
+[1775; index=79079; tab=t.0] Số lượng tồn sau khi ghi nhận biến động.
+[1776; index=79122; tab=t.0] 7
+[1777; index=79125; tab=t.0] lyDo
+[1778; index=79131; tab=t.0] VARCHAR(500)
+[1779; index=79145; tab=t.0] Lý do điều chỉnh tồn kho; bắt buộc khi loại biến động là DIEU_CHINH, các trường hợp khác có thể NULL.
+[1780; index=79249; tab=t.0] 8
+[1781; index=79252; tab=t.0] maNguoiThucHien
+[1782; index=79269; tab=t.0] BIGINT
+[1783; index=79277; tab=t.0] Mã người thực hiện nghiệp vụ; khóa ngoại đến NhanVien.
+[1784; index=79334; tab=t.0] 9
+[1785; index=79337; tab=t.0] thoiDiem
+[1786; index=79347; tab=t.0] DATETIME
+[1787; index=79357; tab=t.0] Thời điểm ghi nhận biến động tồn kho.
+[1788; index=79397; tab=t.0] 10
+[1789; index=79401; tab=t.0] maPhieuNhap
+[1790; index=79414; tab=t.0] BIGINT
+[1791; index=79422; tab=t.0] Mã phiếu nhập nguồn; khóa ngoại đến PhieuNhap. Có giá trị với NHAP, còn lại là NULL.
+[1792; index=79509; tab=t.0] 11
+[1793; index=79513; tab=t.0] maDonHang
+[1794; index=79524; tab=t.0] BIGINT
+[1795; index=79532; tab=t.0] Mã đơn hàng nguồn; khóa ngoại đến DonHang. Có giá trị với BAN, còn lại là NULL.
+[1796; index=79613; tab=t.0]  
+[1797; index=79615; tab=t.0] 3.5  Sơ đồ lớp
+[1798; index=79630; tab=t.0] 3.5.1. Sơ đồ lớp
+[1799; index=79647; tab=t.0]  
+[1800; index=79651; tab=t.0] Hình 3.5.1. Sơ đồ lớp
+[1801; index=79673; tab=t.0] 3.5.2. Danh sách sơ đồ lớp
+[1802; index=79704; tab=t.0] STT
+[1803; index=79709; tab=t.0] Tên lớp
+[1804; index=79718; tab=t.0] Mô tả
+[1805; index=79726; tab=t.0] 1
+[1806; index=79729; tab=t.0] TaiKhoan
+[1807; index=79739; tab=t.0] Lớp lưu thông tin đăng nhập, vai trò và trạng thái tài khoản.
+[1808; index=79803; tab=t.0] 2
+[1809; index=79806; tab=t.0] NhanVien
+[1810; index=79816; tab=t.0] Lớp lưu và quản lý hồ sơ nhân viên của cửa hàng.
+[1811; index=79867; tab=t.0] 3
+[1812; index=79870; tab=t.0] KhachHang
+[1813; index=79881; tab=t.0] Lớp lưu và quản lý hồ sơ khách hàng.
+[1814; index=79920; tab=t.0] 4
+[1815; index=79923; tab=t.0] SanPham
+[1816; index=79932; tab=t.0] Lớp quản lý thông tin sản phẩm, kích cỡ và số lượng tồn kho.
+[1817; index=79995; tab=t.0] 5
+[1818; index=79998; tab=t.0] PhieuNhap
+[1819; index=80009; tab=t.0] Lớp quản lý phiếu nhập và các dòng hàng nhập.
+[1820; index=80057; tab=t.0] 6
+[1821; index=80060; tab=t.0] DonHang
+[1822; index=80069; tab=t.0] Lớp quản lý đơn hàng, các dòng hàng, thanh toán và hủy đơn.
+[1823; index=80131; tab=t.0] 7
+[1824; index=80134; tab=t.0] ChiTietDonHang
+[1825; index=80150; tab=t.0] Lớp lưu số lượng, đơn giá và thành tiền của từng dòng bán hàng.
+[1826; index=80216; tab=t.0] 8
+[1827; index=80219; tab=t.0] LichSuTonKho
+[1828; index=80233; tab=t.0] Lớp ghi nhận lịch sử nhập kho, xuất kho và điều chỉnh tồn kho.
+[1829; index=80298; tab=t.0] 3.5.3. Mô tả sơ đồ lớp
+[1830; index=80321; tab=t.0] Quy ước: dấu ? biểu thị giá trị có thể chưa có hoặc kết quả có thể không tìm thấy; List là danh sách; Map là tập ánh xạ theo khóa.
+[1831; index=80452; tab=t.0] 1.5.7.1. TaiKhoan
+[1832; index=80470; tab=t.0] Danh sách thuộc tính
+[1833; index=80494; tab=t.0] STT
+[1834; index=80499; tab=t.0] Tên thuộc tính
+[1835; index=80515; tab=t.0] Mô tả
+[1836; index=80523; tab=t.0] 1
+[1837; index=80526; tab=t.0] maTaiKhoan
+[1838; index=80538; tab=t.0] Mã định danh tài khoản.
+[1839; index=80564; tab=t.0] 2
+[1840; index=80567; tab=t.0] maNhanVien
+[1841; index=80579; tab=t.0] Mã nhân viên.
+[1842; index=80595; tab=t.0] 3
+[1843; index=80598; tab=t.0] tenDangNhap
+[1844; index=80611; tab=t.0] Tên đăng nhập, không được trùng.
+[1845; index=80646; tab=t.0] 4
+[1846; index=80649; tab=t.0] matKhau
+[1847; index=80658; tab=t.0] Mật khẩu được lưu dưới dạng băm.
+[1848; index=80693; tab=t.0] 5
+[1849; index=80696; tab=t.0] vaiTro
+[1850; index=80704; tab=t.0] Vai trò Quản lý hoặc Nhân viên; tài khoản mới mặc định là Nhân viên.
+[1851; index=80775; tab=t.0] 6
+[1852; index=80778; tab=t.0] trangThai
+[1853; index=80789; tab=t.0] Đang hoạt động hoặc Vô hiệu hóa; tài khoản vô hiệu hóa không được đăng nhập.
+[1854; index=80867; tab=t.0] Danh sách phương thức
+[1855; index=80892; tab=t.0] STT
+[1856; index=80897; tab=t.0] Tên phương thức
+[1857; index=80914; tab=t.0] Mô tả
+[1858; index=80922; tab=t.0] 1
+[1859; index=80925; tab=t.0] xacThucDangNhap(tenDangNhap: String, matKhau: String): TaiKhoan?
+[1860; index=80991; tab=t.0] Đối chiếu tên đăng nhập và mật khẩu, trả thông tin tài khoản; có thể không tìm thấy.
+[1861; index=81078; tab=t.0] 2
+[1862; index=81081; tab=t.0] kiemTraTenDangNhapTonTai(tenDangNhap: String): boolean
+[1863; index=81137; tab=t.0] Kiểm tra tên đăng nhập đã được sử dụng hay chưa.
+[1864; index=81188; tab=t.0] 3
+[1865; index=81191; tab=t.0] taoTaiKhoanLienKet(maNhanVien: long, tenDangNhap: String, matKhau: String): TaiKhoan
+[1866; index=81277; tab=t.0] Tạo tài khoản liên kết hồ sơ nhân viên, mặc định vai trò Nhân viên và trạng thái hoạt động.
+[1867; index=81371; tab=t.0] 4
+[1868; index=81374; tab=t.0] layTaiKhoanLienKet(maNhanVien: long): TaiKhoan?
+[1869; index=81423; tab=t.0] Lấy tài khoản liên kết với mã nhân viên; có thể không tìm thấy.
+[1870; index=81489; tab=t.0] 5
+[1871; index=81492; tab=t.0] capNhatTrangThai(maTaiKhoan: long, trangThaiMoi: String): boolean
+[1872; index=81559; tab=t.0] Cập nhật trạng thái tài khoản và trả kết quả thực hiện.
+[1873; index=81617; tab=t.0] 6
+[1874; index=81620; tab=t.0] layDanhSachTheoVaiTroVaTrangThai(vaiTro: String, trangThai: String): List<TaiKhoan>
+[1875; index=81705; tab=t.0] Lấy danh sách tài khoản theo vai trò và trạng thái đã chọn.
+[1876; index=81767; tab=t.0] 7
+[1877; index=81770; tab=t.0] layTrangThaiTaiKhoan(maNhanVien: long): String
+[1878; index=81818; tab=t.0] Lấy trạng thái tài khoản của nhân viên.
+[1879; index=81859; tab=t.0] 1.5.7.2. NhanVien
+[1880; index=81877; tab=t.0] Danh sách thuộc tính
+[1881; index=81901; tab=t.0] STT
+[1882; index=81906; tab=t.0] Tên thuộc tính
+[1883; index=81922; tab=t.0] Mô tả
+[1884; index=81930; tab=t.0] 1
+[1885; index=81933; tab=t.0] maNhanVien
+[1886; index=81945; tab=t.0] Mã nhân viên.
+[1887; index=81961; tab=t.0] 2
+[1888; index=81964; tab=t.0] email
+[1889; index=81971; tab=t.0] Địa chỉ email của nhân viên.
+[1890; index=82002; tab=t.0] 3
+[1891; index=82005; tab=t.0] hoTen
+[1892; index=82012; tab=t.0] Họ tên.
+[1893; index=82022; tab=t.0] 4
+[1894; index=82025; tab=t.0] soDienThoai
+[1895; index=82038; tab=t.0] Số điện thoại liên hệ.
+[1896; index=82063; tab=t.0] 5
+[1897; index=82066; tab=t.0] chucVu
+[1898; index=82074; tab=t.0] Chức vụ của nhân viên.
+[1899; index=82099; tab=t.0] 6
+[1900; index=82102; tab=t.0] ngayVaoLam
+[1901; index=82114; tab=t.0] Ngày bắt đầu làm việc tại cửa hàng.
+[1902; index=82151; tab=t.0] Danh sách phương thức
+[1903; index=82176; tab=t.0] STT
+[1904; index=82181; tab=t.0] Tên phương thức
+[1905; index=82198; tab=t.0] Mô tả
+[1906; index=82206; tab=t.0] 1
+[1907; index=82209; tab=t.0] taoHoSo(hoTen: String, soDienThoai: String, email: String, chucVu: String, ngayVaoLam: Date): NhanVien
+[1908; index=82313; tab=t.0] Tạo hồ sơ nhân viên từ thông tin được nhập.
+[1909; index=82359; tab=t.0] 2
+[1910; index=82362; tab=t.0] layHoSo(maNhanVien: long): NhanVien?
+[1911; index=82400; tab=t.0] Lấy hồ sơ theo mã nhân viên; có thể không tìm thấy.
+[1912; index=82454; tab=t.0] 3
+[1913; index=82457; tab=t.0] capNhatHoSo(maNhanVien: long, thongTin: NhanVien): NhanVien
+[1914; index=82518; tab=t.0] Cập nhật thông tin hồ sơ nhân viên và trả hồ sơ sau cập nhật.
+[1915; index=82582; tab=t.0] 4
+[1916; index=82585; tab=t.0] layTheoDanhSachMa(dsMaNhanVien: List<long>): List<NhanVien>
+[1917; index=82646; tab=t.0] Lấy các hồ sơ tương ứng với danh sách mã nhân viên.
+[1918; index=82700; tab=t.0] 5
+[1919; index=82703; tab=t.0] timHoSo(dsMaNhanVien: List<long>, tuKhoa: String): List<NhanVien>
+[1920; index=82770; tab=t.0] Tìm hồ sơ theo từ khóa trong danh sách nhân viên được xác định.
+[1921; index=82835; tab=t.0] 1.5.7.3. KhachHang
+[1922; index=82854; tab=t.0] Danh sách thuộc tính
+[1923; index=82878; tab=t.0] STT
+[1924; index=82883; tab=t.0] Tên thuộc tính
+[1925; index=82899; tab=t.0] Mô tả
+[1926; index=82907; tab=t.0] 1
+[1927; index=82910; tab=t.0] maKhachHang
+[1928; index=82923; tab=t.0] Mã hồ sơ khách hàng.
+[1929; index=82946; tab=t.0] 2
+[1930; index=82949; tab=t.0] hoTen
+[1931; index=82956; tab=t.0] Họ tên.
+[1932; index=82966; tab=t.0] 3
+[1933; index=82969; tab=t.0] soDienThoai
+[1934; index=82982; tab=t.0] Số điện thoại liên hệ.
+[1935; index=83007; tab=t.0] 4
+[1936; index=83010; tab=t.0] diaChi
+[1937; index=83018; tab=t.0] Địa chỉ khách hàng.
+[1938; index=83039; tab=t.0] Danh sách phương thức
+[1939; index=83064; tab=t.0] STT
+[1940; index=83069; tab=t.0] Tên phương thức
+[1941; index=83086; tab=t.0] Mô tả
+[1942; index=83094; tab=t.0] 1
+[1943; index=83097; tab=t.0] kiemTraTrungLap(thongTin: KhachHang, maLoaiTru: long?): boolean
+[1944; index=83162; tab=t.0] Kiểm tra trùng thông tin khách hàng; khi cập nhật, loại trừ chính hồ sơ đang sửa.
+[1945; index=83246; tab=t.0] 2
+[1946; index=83249; tab=t.0] luuHoSoMoi(thongTin: KhachHang): KhachHang
+[1947; index=83293; tab=t.0] Lưu và trả hồ sơ khách hàng mới.
+[1948; index=83328; tab=t.0] 3
+[1949; index=83331; tab=t.0] layHoSo(maKhachHang: long): KhachHang?
+[1950; index=83371; tab=t.0] Lấy hồ sơ khách hàng theo mã; có thể không tìm thấy.
+[1951; index=83426; tab=t.0] 4
+[1952; index=83429; tab=t.0] capNhatThongTin(maKhachHang: long, thongTin: KhachHang): KhachHang
+[1953; index=83497; tab=t.0] Cập nhật và trả thông tin hồ sơ khách hàng.
+[1954; index=83543; tab=t.0] 5
+[1955; index=83546; tab=t.0] layDanhSach(): List<KhachHang>
+[1956; index=83578; tab=t.0] Lấy danh sách hồ sơ khách hàng.
+[1957; index=83612; tab=t.0] 6
+[1958; index=83615; tab=t.0] timTheoDieuKien(tuKhoa: String): List<KhachHang>
+[1959; index=83665; tab=t.0] Tìm khách hàng theo từ khóa.
+[1960; index=83696; tab=t.0] 7
+[1961; index=83699; tab=t.0] layTheoCacDonHang(dsMaKhachHang: List<long>): List<KhachHang>
+[1962; index=83762; tab=t.0] Lấy thông tin các khách hàng theo danh sách mã thu được từ đơn hàng.
+[1963; index=83832; tab=t.0] 1.5.7.4. SanPham
+[1964; index=83849; tab=t.0] Danh sách thuộc tính
+[1965; index=83873; tab=t.0] STT
+[1966; index=83878; tab=t.0] Tên thuộc tính
+[1967; index=83894; tab=t.0] Mô tả
+[1968; index=83902; tab=t.0] 1
+[1969; index=83905; tab=t.0] maSanPham
+[1970; index=83916; tab=t.0] Mã sản phẩm.
+[1971; index=83931; tab=t.0] 2
+[1972; index=83934; tab=t.0] tenSanPham
+[1973; index=83946; tab=t.0] Tên sản phẩm.
+[1974; index=83962; tab=t.0] 3
+[1975; index=83965; tab=t.0] loaiSanPham
+[1976; index=83978; tab=t.0] Loại sản phẩm, phục vụ phân loại và tìm kiếm.
+[1977; index=84026; tab=t.0] 4
+[1978; index=84029; tab=t.0] donViTinh
+[1979; index=84040; tab=t.0] Đơn vị tính của sản phẩm.
+[1980; index=84068; tab=t.0] 5
+[1981; index=84071; tab=t.0] giaBan
+[1982; index=84079; tab=t.0] Giá bán hiện tại của sản phẩm.
+[1983; index=84112; tab=t.0] 6
+[1984; index=84115; tab=t.0] moTa
+[1985; index=84121; tab=t.0] Thông tin mô tả sản phẩm.
+[1986; index=84149; tab=t.0] 7
+[1987; index=84152; tab=t.0] hinhAnh
+[1988; index=84161; tab=t.0] Đường dẫn hoặc địa chỉ hình ảnh sản phẩm.
+[1989; index=84205; tab=t.0] 8
+[1990; index=84208; tab=t.0] hienThi
+[1991; index=84217; tab=t.0] Trạng thái hiển thị; sản phẩm bị ẩn không được chọn khi lập đơn bán mới.
+[1992; index=84292; tab=t.0] 9
+[1993; index=84295; tab=t.0] nguongCanhBao
+[1994; index=84310; tab=t.0] Ngưỡng xác định sắp hết hàng, mặc định bằng 5.
+[1995; index=84359; tab=t.0] 10
+[1996; index=84363; tab=t.0] tonTheoKichCo
+[1997; index=84378; tab=t.0] Ánh xạ kích cỡ sang số lượng tồn: khóa là kích cỡ, giá trị là số lượng tồn tương ứng.
+[1998; index=84465; tab=t.0] Danh sách phương thức
+[1999; index=84490; tab=t.0] STT
+[2000; index=84495; tab=t.0] Tên phương thức
+[2001; index=84512; tab=t.0] Mô tả
+[2002; index=84520; tab=t.0] 1
+[2003; index=84523; tab=t.0] kiemTraMaTonTai(maSanPham: String): boolean
+[2004; index=84568; tab=t.0] Kiểm tra mã sản phẩm đã tồn tại hay chưa.
+[2005; index=84612; tab=t.0] 2
+[2006; index=84615; tab=t.0] luuSanPhamVaKichCo(thongTin: SanPham): SanPham
+[2007; index=84663; tab=t.0] Lưu sản phẩm mới cùng các kích cỡ áp dụng; không làm tăng tồn kho.
+[2008; index=84732; tab=t.0] 3
+[2009; index=84735; tab=t.0] layThongTin(maSanPham: String): SanPham?
+[2010; index=84777; tab=t.0] Lấy thông tin sản phẩm theo mã; có thể không tìm thấy.
+[2011; index=84834; tab=t.0] 4
+[2012; index=84837; tab=t.0] capNhatThongTin(maSanPham: String, thongTin: SanPham): SanPham
+[2013; index=84901; tab=t.0] Cập nhật thông tin sản phẩm; giữ nguyên tồn kho và dữ liệu giao dịch trước đó.
+[2014; index=84982; tab=t.0] 5
+[2015; index=84985; tab=t.0] capNhatTrangThaiHienThi(maSanPham: String, hienThi: boolean): boolean
+[2016; index=85056; tab=t.0] Ẩn hoặc hiển thị lại sản phẩm, trả kết quả cập nhật.
+[2017; index=85111; tab=t.0] 6
+[2018; index=85114; tab=t.0] layDanhSach(): List<SanPham>
+[2019; index=85144; tab=t.0] Lấy danh sách sản phẩm.
+[2020; index=85170; tab=t.0] 7
+[2021; index=85173; tab=t.0] timTheoDieuKien(ma: String?, ten: String?, loai: String?): List<SanPham>
+[2022; index=85247; tab=t.0] Tìm theo mã, tên hoặc loại sản phẩm; các điều kiện có thể không được nhập.
+[2023; index=85324; tab=t.0] 8
+[2024; index=85327; tab=t.0] layDanhSachDangHienThi(): List<SanPham>
+[2025; index=85368; tab=t.0] Lấy các sản phẩm đang hiển thị để phục vụ lập đơn bán mới.
+[2026; index=85429; tab=t.0] 9
+[2027; index=85432; tab=t.0] layTheoKichCo(maSanPham: String, kichCo: String): SanPham?
+[2028; index=85492; tab=t.0] Lấy thông tin sản phẩm theo mã và kích cỡ; có thể không tìm thấy.
+[2029; index=85560; tab=t.0] 10
+[2030; index=85564; tab=t.0] kiemTraSanPhamVaKichCo(maSanPham: String, kichCo: String): boolean
+[2031; index=85632; tab=t.0] Kiểm tra sản phẩm và kích cỡ tương ứng có tồn tại hay không.
+[2032; index=85695; tab=t.0] 11
+[2033; index=85699; tab=t.0] layTonKho(tuKhoa: String?, trangThaiTon: String?): List<SanPham>
+[2034; index=85765; tab=t.0] Tra cứu tồn kho theo từ khóa và trạng thái tồn; bao gồm sản phẩm bị ẩn.
+[2035; index=85839; tab=t.0] 12
+[2036; index=85843; tab=t.0] kiemTraDuTon(maSanPham: String, kichCo: String, soLuong: int): boolean
+[2037; index=85915; tab=t.0] Kiểm tra số lượng tồn của sản phẩm theo kích cỡ có đủ số lượng yêu cầu hay không.
+[2038; index=85999; tab=t.0] 13
+[2039; index=86003; tab=t.0] tangTon(maSanPham: String, kichCo: String, soLuong: int): int
+[2040; index=86066; tab=t.0] Tăng tồn theo sản phẩm và kích cỡ khi xác nhận nhập hàng; trả số lượng tồn sau cập nhật.
+[2041; index=86157; tab=t.0] 14
+[2042; index=86161; tab=t.0] giamTon(maSanPham: String, kichCo: String, soLuong: int): int
+[2043; index=86224; tab=t.0] Giảm tồn theo sản phẩm và kích cỡ khi thanh toán; trả số lượng tồn sau cập nhật.
+[2044; index=86307; tab=t.0] 15
+[2045; index=86311; tab=t.0] dieuChinhTon(maSanPham: String, kichCo: String, soLuongThucTe: int): int
+[2046; index=86385; tab=t.0] Cập nhật tồn bằng số lượng thực tế theo sản phẩm và kích cỡ; trả số lượng tồn mới.
+[2047; index=86469; tab=t.0] 1.5.7.5. PhieuNhap
+[2048; index=86488; tab=t.0] Danh sách thuộc tính
+[2049; index=86512; tab=t.0] STT
+[2050; index=86517; tab=t.0] Tên thuộc tính
+[2051; index=86533; tab=t.0] Mô tả
+[2052; index=86541; tab=t.0] 1
+[2053; index=86544; tab=t.0] maPhieuNhap
+[2054; index=86557; tab=t.0] Mã phiếu nhập.
+[2055; index=86574; tab=t.0] 2
+[2056; index=86577; tab=t.0] maNguoiLap
+[2057; index=86589; tab=t.0] Mã người lập chứng từ.
+[2058; index=86614; tab=t.0] 3
+[2059; index=86617; tab=t.0] ngayLap
+[2060; index=86626; tab=t.0] Thời điểm lập phiếu nhập.
+[2061; index=86654; tab=t.0] 4
+[2062; index=86657; tab=t.0] trangThai
+[2063; index=86668; tab=t.0] Chờ xác nhận, Đã xác nhận hoặc Đã hủy.
+[2064; index=86709; tab=t.0] 5
+[2065; index=86712; tab=t.0] tongGiaTri
+[2066; index=86724; tab=t.0] Tổng thành tiền các dòng nhập.
+[2067; index=86757; tab=t.0] 6
+[2068; index=86760; tab=t.0] maNguoiXacNhan
+[2069; index=86776; tab=t.0] Mã người xác nhận nhập hàng; có thể chưa có khi phiếu chưa xác nhận.
+[2070; index=86847; tab=t.0] 7
+[2071; index=86850; tab=t.0] thoiDiemXacNhan
+[2072; index=86867; tab=t.0] Thời điểm xác nhận nhập hàng; có thể chưa có.
+[2073; index=86915; tab=t.0] 8
+[2074; index=86918; tab=t.0] dongHang
+[2075; index=86928; tab=t.0] Danh sách dòng nhập. Mỗi tuple gồm mã sản phẩm, kích cỡ, số lượng, đơn giá nhập và thành tiền.
+[2076; index=87024; tab=t.0] Danh sách phương thức
+[2077; index=87049; tab=t.0] STT
+[2078; index=87054; tab=t.0] Tên phương thức
+[2079; index=87071; tab=t.0] Mô tả
+[2080; index=87079; tab=t.0] 1
+[2081; index=87082; tab=t.0] luuPhieuVaDongHang(thongTin: PhieuNhap): PhieuNhap
+[2082; index=87134; tab=t.0] Lưu phiếu và các dòng nhập ở trạng thái Chờ xác nhận; tồn kho chưa thay đổi.
+[2083; index=87213; tab=t.0] 2
+[2084; index=87216; tab=t.0] layChiTiet(maPhieuNhap: long): PhieuNhap?
+[2085; index=87259; tab=t.0] Lấy thông tin phiếu nhập và các dòng hàng; có thể không tìm thấy.
+[2086; index=87327; tab=t.0] 3
+[2087; index=87330; tab=t.0] layDanhSachMoiNhat(): List<PhieuNhap>
+[2088; index=87369; tab=t.0] Lấy danh sách phiếu nhập, phiếu mới nhất được hiển thị trước.
+[2089; index=87433; tab=t.0] 4
+[2090; index=87436; tab=t.0] traCuu(maPhieuNhap: long?, trangThai: String?): List<PhieuNhap>
+[2091; index=87501; tab=t.0] Tra cứu theo mã phiếu và trạng thái; điều kiện tìm kiếm có thể không được nhập.
+[2092; index=87583; tab=t.0] 5
+[2093; index=87586; tab=t.0] huyPhieu(maPhieuNhap: long): PhieuNhap
+[2094; index=87626; tab=t.0] Chuyển phiếu Chờ xác nhận sang Đã hủy, giữ phiếu để tra cứu.
+[2095; index=87689; tab=t.0] 6
+[2096; index=87692; tab=t.0] xacNhanNhapHang(maPhieuNhap: long, maNguoiXacNhan: long, thoiDiem: DateTime): PhieuNhap
+[2097; index=87781; tab=t.0] Cập nhật phiếu sang Đã xác nhận, ghi người xác nhận và thời điểm xác nhận.
+[2098; index=87857; tab=t.0] 1.5.7.6. DonHang
+[2099; index=87874; tab=t.0] Danh sách thuộc tính
+[2100; index=87898; tab=t.0] STT
+[2101; index=87903; tab=t.0] Tên thuộc tính
+[2102; index=87919; tab=t.0] Mô tả
+[2103; index=87927; tab=t.0] 1
+[2104; index=87930; tab=t.0] maDonHang
+[2105; index=87941; tab=t.0] Mã đơn hàng.
+[2106; index=87956; tab=t.0] 2
+[2107; index=87959; tab=t.0] maKhachHang
+[2108; index=87972; tab=t.0] Mã hồ sơ khách hàng.
+[2109; index=87995; tab=t.0] 3
+[2110; index=87998; tab=t.0] maNguoiLap
+[2111; index=88010; tab=t.0] Mã người lập chứng từ.
+[2112; index=88035; tab=t.0] 4
+[2113; index=88038; tab=t.0] thoiDiemLap
+[2114; index=88051; tab=t.0] Thời điểm lập đơn hàng.
+[2115; index=88077; tab=t.0] 5
+[2116; index=88080; tab=t.0] trangThai
+[2117; index=88091; tab=t.0] Chờ thanh toán, Đã thanh toán hoặc Đã hủy.
+[2118; index=88136; tab=t.0] 6
+[2119; index=88139; tab=t.0] tongTien
+[2120; index=88149; tab=t.0] Tổng thành tiền các dòng hàng trong đơn.
+[2121; index=88192; tab=t.0] 7
+[2122; index=88195; tab=t.0] phuongThucThanhToan
+[2123; index=88216; tab=t.0] Tiền mặt hoặc Chuyển khoản; có thể chưa có khi đơn chưa thanh toán.
+[2124; index=88286; tab=t.0] 8
+[2125; index=88289; tab=t.0] soTienNhan
+[2126; index=88301; tab=t.0] Số tiền nhân viên xác nhận đã nhận; có thể chưa có khi đơn chưa thanh toán.
+[2127; index=88379; tab=t.0] 9
+[2128; index=88382; tab=t.0] maNguoiThanhToan
+[2129; index=88400; tab=t.0] Mã nhân viên xác nhận thanh toán, được ghi nhận khi thanh toán thành công.
+[2130; index=88477; tab=t.0] 10
+[2131; index=88481; tab=t.0] thoiDiemThanhToan
+[2132; index=88500; tab=t.0] Thời điểm thanh toán; có thể chưa có khi đơn chưa thanh toán.
+[2133; index=88564; tab=t.0] 11
+[2134; index=88568; tab=t.0] maNguoiHuy
+[2135; index=88580; tab=t.0] Mã người hủy đơn; có thể chưa có khi đơn chưa bị hủy.
+[2136; index=88636; tab=t.0] 12
+[2137; index=88640; tab=t.0] thoiDiemHuy
+[2138; index=88653; tab=t.0] Thời điểm hủy đơn; có thể chưa có khi đơn chưa bị hủy.
+[2139; index=88710; tab=t.0] 13
+[2140; index=88714; tab=t.0] cacDongHang
+[2141; index=88727; tab=t.0] Danh sách đối tượng ChiTietDonHang thuộc đơn hàng.
+[2142; index=88779; tab=t.0] Danh sách phương thức
+[2143; index=88804; tab=t.0] STT
+[2144; index=88809; tab=t.0] Tên phương thức
+[2145; index=88826; tab=t.0] Mô tả
+[2146; index=88834; tab=t.0] 1
+[2147; index=88837; tab=t.0] ghiNhanKhachHang(maKhachHang: long): void
+[2148; index=88880; tab=t.0] Gắn hồ sơ khách hàng đã chọn vào đơn đang lập.
+[2149; index=88929; tab=t.0] 2
+[2150; index=88932; tab=t.0] themHoacGopDong(maSanPham: String, kichCo: String, soLuong: int, donGia: decimal): ChiTietDonHang
+[2151; index=89031; tab=t.0] Thêm dòng sản phẩm theo kích cỡ hoặc gộp số lượng nếu đã có dòng tương ứng.
+[2152; index=89109; tab=t.0] 3
+[2153; index=89112; tab=t.0] tinhTongTien(): decimal
+[2154; index=89137; tab=t.0] Tính tổng tiền từ thành tiền các dòng hàng.
+[2155; index=89183; tab=t.0] 4
+[2156; index=89186; tab=t.0] luuDonChoThanhToan(maNguoiLap: long, thoiDiemLap: DateTime): DonHang
+[2157; index=89256; tab=t.0] Lưu đơn Chờ thanh toán, người lập và thời điểm lập; chưa giảm hoặc giữ chỗ tồn kho.
+[2158; index=89342; tab=t.0] 5
+[2159; index=89345; tab=t.0] layChiTiet(maDonHang: long): DonHang?
+[2160; index=89384; tab=t.0] Lấy chi tiết đơn hàng và các dòng hàng; có thể không tìm thấy.
+[2161; index=89449; tab=t.0] 6
+[2162; index=89452; tab=t.0] layDanhSachMoiNhat(): List<DonHang>
+[2163; index=89489; tab=t.0] Lấy danh sách đơn hàng theo thứ tự mới nhất trước.
+[2164; index=89542; tab=t.0] 7
+[2165; index=89545; tab=t.0] traCuu(maDon: long?, maKhach: long?, tuNgay: Date?, denNgay: Date?, trangThai: String?): List<DonHang>
+[2166; index=89649; tab=t.0] Tra cứu theo mã đơn, khách hàng, khoảng ngày lập và trạng thái; các điều kiện có thể không được nhập.
+[2167; index=89753; tab=t.0] 8
+[2168; index=89756; tab=t.0] layDonDaThanhToan(tuNgay: Date?, denNgay: Date?, maKhachHang: long?): List<DonHang>
+[2169; index=89841; tab=t.0] Lấy đơn Đã thanh toán theo khoảng thời điểm thanh toán và khách hàng, phục vụ lịch sử mua và thống kê.
+[2170; index=89946; tab=t.0] 9
+[2171; index=89949; tab=t.0] ghiNhanThanhToan(phuongThuc: String, soTienNhan: decimal, maNguoi: long, thoiDiem: DateTime): DonHang
+[2172; index=90052; tab=t.0] Ghi nhận phương thức, tiền nhận, người và thời điểm thanh toán; chuyển đơn sang Đã thanh toán.
+[2173; index=90149; tab=t.0] 10
+[2174; index=90153; tab=t.0] huyDon(maDonHang: long, maNguoiHuy: long, thoiDiemHuy: DateTime): DonHang
+[2175; index=90228; tab=t.0] Chuyển đơn Chờ thanh toán sang Đã hủy, ghi người hủy và thời điểm hủy.
+[2176; index=90300; tab=t.0] 1.5.7.7. ChiTietDonHang
+[2177; index=90324; tab=t.0] Danh sách thuộc tính
+[2178; index=90348; tab=t.0] STT
+[2179; index=90353; tab=t.0] Tên thuộc tính
+[2180; index=90369; tab=t.0] Mô tả
+[2181; index=90377; tab=t.0] 1
+[2182; index=90380; tab=t.0] maDonHang
+[2183; index=90391; tab=t.0] Mã đơn hàng.
+[2184; index=90406; tab=t.0] 2
+[2185; index=90409; tab=t.0] maSanPham
+[2186; index=90420; tab=t.0] Mã sản phẩm.
+[2187; index=90435; tab=t.0] 3
+[2188; index=90438; tab=t.0] kichCo
+[2189; index=90446; tab=t.0] Kích cỡ của sản phẩm.
+[2190; index=90470; tab=t.0] 4
+[2191; index=90473; tab=t.0] soLuong
+[2192; index=90482; tab=t.0] Số lượng sản phẩm bán trong dòng hàng, là số nguyên dương.
+[2193; index=90543; tab=t.0] 5
+[2194; index=90546; tab=t.0] donGiaBan
+[2195; index=90557; tab=t.0] Đơn giá lưu tại thời điểm lập đơn, không thay đổi theo giá bán hiện tại.
+[2196; index=90632; tab=t.0] 6
+[2197; index=90635; tab=t.0] thanhTien
+[2198; index=90646; tab=t.0] Thành tiền dòng hàng, bằng số lượng nhân đơn giá bán.
+[2199; index=90701; tab=t.0] Danh sách phương thức
+[2200; index=90726; tab=t.0] STT
+[2201; index=90731; tab=t.0] Tên phương thức
+[2202; index=90748; tab=t.0] Mô tả
+[2203; index=90756; tab=t.0] 1
+[2204; index=90759; tab=t.0] ghiNhanSoLuongVaDonGia(soLuong: int, donGia: decimal): ChiTietDonHang
+[2205; index=90830; tab=t.0] Ghi nhận số lượng và đơn giá của dòng hàng.
+[2206; index=90876; tab=t.0] 2
+[2207; index=90879; tab=t.0] tinhThanhTien(): decimal
+[2208; index=90905; tab=t.0] Tính thành tiền bằng số lượng nhân đơn giá đã lưu.
+[2209; index=90958; tab=t.0] 3
+[2210; index=90961; tab=t.0] layTheoCacDonHang(dsMaDonHang: List<long>): List<ChiTietDonHang>
+[2211; index=91027; tab=t.0] Lấy các dòng hàng thuộc danh sách mã đơn hàng đã xác định.
+[2212; index=91087; tab=t.0] 1.5.7.8. LichSuTonKho
+[2213; index=91109; tab=t.0] Danh sách thuộc tính
+[2214; index=91133; tab=t.0] STT
+[2215; index=91138; tab=t.0] Tên thuộc tính
+[2216; index=91154; tab=t.0] Mô tả
+[2217; index=91162; tab=t.0] 1
+[2218; index=91165; tab=t.0] maBienDong
+[2219; index=91177; tab=t.0] Mã định danh biến động tồn kho.
+[2220; index=91211; tab=t.0] 2
+[2221; index=91214; tab=t.0] maSanPham
+[2222; index=91225; tab=t.0] Mã sản phẩm.
+[2223; index=91240; tab=t.0] 3
+[2224; index=91243; tab=t.0] kichCo
+[2225; index=91251; tab=t.0] Kích cỡ của sản phẩm.
+[2226; index=91275; tab=t.0] 4
+[2227; index=91278; tab=t.0] loaiBienDong
+[2228; index=91292; tab=t.0] NHAP (nhập kho), BAN (xuất kho bán hàng) hoặc DIEU_CHINH (điều chỉnh tồn).
+[2229; index=91369; tab=t.0] 5
+[2230; index=91372; tab=t.0] soLuongTruoc
+[2231; index=91386; tab=t.0] Số lượng tồn trước biến động.
+[2232; index=91418; tab=t.0] 6
+[2233; index=91421; tab=t.0] soLuongSau
+[2234; index=91433; tab=t.0] Số lượng tồn sau biến động.
+[2235; index=91463; tab=t.0] 7
+[2236; index=91466; tab=t.0] lyDo
+[2237; index=91472; tab=t.0] Lý do điều chỉnh; bắt buộc với DIEU_CHINH, các trường hợp khác có thể chưa có.
+[2238; index=91553; tab=t.0] 8
+[2239; index=91556; tab=t.0] maNguoiThucHien
+[2240; index=91573; tab=t.0] Mã người thực hiện nghiệp vụ tạo biến động.
+[2241; index=91619; tab=t.0] 9
+[2242; index=91622; tab=t.0] thoiDiem
+[2243; index=91632; tab=t.0] Thời điểm ghi nhận biến động tồn kho.
+[2244; index=91672; tab=t.0] 10
+[2245; index=91676; tab=t.0] maPhieuNhap
+[2246; index=91689; tab=t.0] Phiếu nhập nguồn; có giá trị với NHAP, các loại biến động khác không gắn phiếu nhập.
+[2247; index=91776; tab=t.0] 11
+[2248; index=91780; tab=t.0] maDonHang
+[2249; index=91791; tab=t.0] Đơn hàng nguồn; có giá trị với BAN, các loại biến động khác không gắn đơn hàng.
+[2250; index=91872; tab=t.0] Danh sách phương thức
+[2251; index=91897; tab=t.0] STT
+[2252; index=91902; tab=t.0] Tên phương thức
+[2253; index=91919; tab=t.0] Mô tả
+[2254; index=91927; tab=t.0] 1
+[2255; index=91930; tab=t.0] ghiNhapKho(maPhieu: long, maSP: String, kichCo: String, truoc: int, sau: int, maNguoi: long, luc: DateTime): LichSuTonKho
+[2256; index=92053; tab=t.0] Ghi lịch sử nhập theo phiếu, sản phẩm, kích cỡ, tồn trước/sau, người thực hiện và thời điểm.
+[2257; index=92148; tab=t.0] 2
+[2258; index=92151; tab=t.0] ghiXuatKho(maDon: long, maSP: String, kichCo: String, truoc: int, sau: int, maNguoi: long, luc: DateTime): LichSuTonKho
+[2259; index=92272; tab=t.0] Ghi lịch sử xuất theo đơn bán, sản phẩm, kích cỡ, tồn trước/sau, người thực hiện và thời điểm.
+[2260; index=92369; tab=t.0] 3
+[2261; index=92372; tab=t.0] ghiDieuChinh(maSP: String, kichCo: String, truoc: int, sau: int, lyDo: String, maNguoi: long, luc: DateTime): LichSuTonKho
+[2262; index=92496; tab=t.0] Ghi lịch sử điều chỉnh, gồm sản phẩm, kích cỡ, tồn trước/sau, lý do, người thực hiện và thời điểm.
+[2263; index=92596; tab=t.0]  3.6 Mô tả giao diện
+[2264; index=92617; tab=t.0] 3.6.1 Đăng nhập
+[2265; index=92634; tab=t.0] 3.6.2 Quản lý sản phẩm
+[2266; index=92657; tab=t.0] 3.6.3 Quản lý khách hang
+[2267; index=92682; tab=t.0] 3.6.4 Quản lý nhân viên 
+[2268; index=92707; tab=t.0] 3.6.5 Quản lý nhập hàng
+[2269; index=92731; tab=t.0] 3.6.6 Quản lý bán hàng và đơn hang
+[2270; index=92766; tab=t.0] 3.6.7 Quản lý tồn kho
+[2271; index=92788; tab=t.0] 3.6.8 Thống kê và báo cáo

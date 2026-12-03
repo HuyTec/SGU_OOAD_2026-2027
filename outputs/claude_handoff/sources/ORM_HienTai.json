@@ -1,0 +1,595 @@
+{
+  "customers": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "full_name",
+        "type": "VARCHAR(200)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "phone",
+        "type": "VARCHAR(20)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "address",
+        "type": "VARCHAR(500)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": []
+  },
+  "employees": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "full_name",
+        "type": "VARCHAR(200)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "phone",
+        "type": "VARCHAR(20)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "email",
+        "type": "VARCHAR(254)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "position",
+        "type": "VARCHAR(100)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "hired_on",
+        "type": "DATE",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": []
+  },
+  "products": {
+    "columns": [
+      {
+        "name": "code",
+        "type": "VARCHAR(64)",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR(200)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "price",
+        "type": "NUMERIC(14, 2)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "is_visible",
+        "type": "BOOLEAN",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "category",
+        "type": "VARCHAR(100)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "unit",
+        "type": "VARCHAR(50)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "description",
+        "type": "TEXT",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "image_url",
+        "type": "VARCHAR(1000)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "low_stock_threshold",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "stock_by_size",
+        "type": "JSON",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E0899042F0>, name='ck_products_price_nonnegative', table=Table('products', MetaData(), Column('code', String(length=64), table=<products>, primary_key=True, nullable=False), Column('name', String(length=200), table=<products>, nullable=False), Column('price', Numeric(precision=14, scale=2), table=<products>, nullable=False), Column('is_visible', Boolean(), table=<products>, nullable=False, default=ScalarElementColumnDefault(True)), Column('category', String(length=100), table=<products>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('unit', String(length=50), table=<products>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('description', Text(), table=<products>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('image_url', String(length=1000), table=<products>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('low_stock_threshold', Integer(), table=<products>, nullable=False, default=ScalarElementColumnDefault(5), server_default=DefaultClause('5', for_update=False)), Column('stock_by_size', JSON(), table=<products>, nullable=False, default=CallableColumnDefault(<function dict at 0x000001E08992C880>), server_default=DefaultClause('{}', for_update=False)), schema=None))",
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E0897F5550>, name='ck_products_threshold_nonnegative', table=Table('products', MetaData(), Column('code', String(length=64), table=<products>, primary_key=True, nullable=False), Column('name', String(length=200), table=<products>, nullable=False), Column('price', Numeric(precision=14, scale=2), table=<products>, nullable=False), Column('is_visible', Boolean(), table=<products>, nullable=False, default=ScalarElementColumnDefault(True)), Column('category', String(length=100), table=<products>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('unit', String(length=50), table=<products>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('description', Text(), table=<products>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('image_url', String(length=1000), table=<products>, nullable=False, default=ScalarElementColumnDefault(''), server_default=DefaultClause('', for_update=False)), Column('low_stock_threshold', Integer(), table=<products>, nullable=False, default=ScalarElementColumnDefault(5), server_default=DefaultClause('5', for_update=False)), Column('stock_by_size', JSON(), table=<products>, nullable=False, default=CallableColumnDefault(<function dict at 0x000001E08992C880>), server_default=DefaultClause('{}', for_update=False)), schema=None))"
+    ]
+  },
+  "accounts": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "employee_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": true,
+        "foreign_keys": [
+          "employees.id"
+        ]
+      },
+      {
+        "name": "username",
+        "type": "VARCHAR(64)",
+        "nullable": false,
+        "pk": false,
+        "unique": true,
+        "foreign_keys": []
+      },
+      {
+        "name": "password_hash",
+        "type": "VARCHAR(255)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "role",
+        "type": "VARCHAR(8)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "status",
+        "type": "VARCHAR(12)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      "CheckConstraint(<sqlalchemy.sql.elements.BinaryExpression object at 0x000001E0897135C0>, name='account_status', table=Table('accounts', MetaData(), Column('id', Integer(), table=<accounts>, primary_key=True, nullable=False), Column('employee_id', Integer(), ForeignKey('employees.id'), table=<accounts>, nullable=False), Column('username', String(length=64), table=<accounts>, nullable=False), Column('password_hash', String(length=255), table=<accounts>, nullable=False), Column('role', Enum('QuanLy', 'NhanVien', name='account_role', native_enum=False, create_constraint=True), table=<accounts>, nullable=False, default=ScalarElementColumnDefault(<AccountRole.EMPLOYEE: 'NhanVien'>)), Column('status', Enum('DangHoatDong', 'VoHieuHoa', name='account_status', native_enum=False, create_constraint=True), table=<accounts>, nullable=False, default=ScalarElementColumnDefault(<AccountStatus.ACTIVE: 'DangHoatDong'>)), schema=None), _create_rule=functools.partial(<bound method Enum._should_create_constraint of Enum('DangHoatDong', 'VoHieuHoa', name='account_status', native_enum=False, create_constraint=True)>, variant_mapping=None), _type_bound=True)",
+      "CheckConstraint(<sqlalchemy.sql.elements.BinaryExpression object at 0x000001E08977AFD0>, name='account_role', table=Table('accounts', MetaData(), Column('id', Integer(), table=<accounts>, primary_key=True, nullable=False), Column('employee_id', Integer(), ForeignKey('employees.id'), table=<accounts>, nullable=False), Column('username', String(length=64), table=<accounts>, nullable=False), Column('password_hash', String(length=255), table=<accounts>, nullable=False), Column('role', Enum('QuanLy', 'NhanVien', name='account_role', native_enum=False, create_constraint=True), table=<accounts>, nullable=False, default=ScalarElementColumnDefault(<AccountRole.EMPLOYEE: 'NhanVien'>)), Column('status', Enum('DangHoatDong', 'VoHieuHoa', name='account_status', native_enum=False, create_constraint=True), table=<accounts>, nullable=False, default=ScalarElementColumnDefault(<AccountStatus.ACTIVE: 'DangHoatDong'>)), schema=None), _create_rule=functools.partial(<bound method Enum._should_create_constraint of Enum('QuanLy', 'NhanVien', name='account_role', native_enum=False, create_constraint=True)>, variant_mapping=None), _type_bound=True)"
+    ]
+  },
+  "goods_receipts": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "creator_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "employees.id"
+        ]
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "status",
+        "type": "VARCHAR(10)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "total_amount",
+        "type": "NUMERIC(14, 2)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "confirmed_by_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "employees.id"
+        ]
+      },
+      {
+        "name": "confirmed_at",
+        "type": "DATETIME",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "lines",
+        "type": "JSON",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E0898A91D0>, name='ck_receipts_total_nonnegative', table=Table('goods_receipts', MetaData(), Column('id', Integer(), table=<goods_receipts>, primary_key=True, nullable=False), Column('creator_id', Integer(), ForeignKey('employees.id'), table=<goods_receipts>, nullable=False), Column('created_at', DateTime(timezone=True), table=<goods_receipts>, nullable=False), Column('status', Enum('ChoXacNhan', 'DaXacNhan', 'DaHuy', name='receipt_status', native_enum=False, create_constraint=True), table=<goods_receipts>, nullable=False, default=ScalarElementColumnDefault(<ReceiptStatus.PENDING: 'ChoXacNhan'>)), Column('total_amount', Numeric(precision=14, scale=2), table=<goods_receipts>, nullable=False), Column('confirmed_by_id', Integer(), ForeignKey('employees.id'), table=<goods_receipts>), Column('confirmed_at', DateTime(timezone=True), table=<goods_receipts>), Column('lines', JSON(), table=<goods_receipts>, nullable=False, default=CallableColumnDefault(<function list at 0x000001E089875D20>)), schema=None))",
+      "CheckConstraint(<sqlalchemy.sql.elements.BinaryExpression object at 0x000001E0897CA210>, name='receipt_status', table=Table('goods_receipts', MetaData(), Column('id', Integer(), table=<goods_receipts>, primary_key=True, nullable=False), Column('creator_id', Integer(), ForeignKey('employees.id'), table=<goods_receipts>, nullable=False), Column('created_at', DateTime(timezone=True), table=<goods_receipts>, nullable=False), Column('status', Enum('ChoXacNhan', 'DaXacNhan', 'DaHuy', name='receipt_status', native_enum=False, create_constraint=True), table=<goods_receipts>, nullable=False, default=ScalarElementColumnDefault(<ReceiptStatus.PENDING: 'ChoXacNhan'>)), Column('total_amount', Numeric(precision=14, scale=2), table=<goods_receipts>, nullable=False), Column('confirmed_by_id', Integer(), ForeignKey('employees.id'), table=<goods_receipts>), Column('confirmed_at', DateTime(timezone=True), table=<goods_receipts>), Column('lines', JSON(), table=<goods_receipts>, nullable=False, default=CallableColumnDefault(<function list at 0x000001E089875D20>)), schema=None), _create_rule=functools.partial(<bound method Enum._should_create_constraint of Enum('ChoXacNhan', 'DaXacNhan', 'DaHuy', name='receipt_status', native_enum=False, create_constraint=True)>, variant_mapping=None), _type_bound=True)"
+    ]
+  },
+  "orders": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "customer_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "customers.id"
+        ]
+      },
+      {
+        "name": "creator_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "employees.id"
+        ]
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "status",
+        "type": "VARCHAR(12)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "total_amount",
+        "type": "NUMERIC(14, 2)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "payment_method",
+        "type": "VARCHAR(11)",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "amount_received",
+        "type": "NUMERIC(14, 2)",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "paid_by_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "employees.id"
+        ]
+      },
+      {
+        "name": "paid_at",
+        "type": "DATETIME",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "cancelled_by_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "employees.id"
+        ]
+      },
+      {
+        "name": "cancelled_at",
+        "type": "DATETIME",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E0898B95E0>, name='ck_orders_received_nonnegative', table=Table('orders', MetaData(), Column('id', Integer(), table=<orders>, primary_key=True, nullable=False), Column('customer_id', Integer(), ForeignKey('customers.id'), table=<orders>, nullable=False), Column('creator_id', Integer(), ForeignKey('employees.id'), table=<orders>, nullable=False), Column('created_at', DateTime(timezone=True), table=<orders>, nullable=False), Column('status', Enum('ChoThanhToan', 'DaThanhToan', 'DaHuy', name='order_status', native_enum=False, create_constraint=True), table=<orders>, nullable=False, default=ScalarElementColumnDefault(<OrderStatus.PENDING: 'ChoThanhToan'>)), Column('total_amount', Numeric(precision=14, scale=2), table=<orders>, nullable=False), Column('payment_method', Enum('TienMat', 'ChuyenKhoan', name='payment_method', native_enum=False, create_constraint=True), table=<orders>), Column('amount_received', Numeric(precision=14, scale=2), table=<orders>), Column('paid_by_id', Integer(), ForeignKey('employees.id'), table=<orders>), Column('paid_at', DateTime(timezone=True), table=<orders>), Column('cancelled_by_id', Integer(), ForeignKey('employees.id'), table=<orders>), Column('cancelled_at', DateTime(timezone=True), table=<orders>), schema=None))",
+      "CheckConstraint(<sqlalchemy.sql.elements.BinaryExpression object at 0x000001E08983B570>, name='order_status', table=Table('orders', MetaData(), Column('id', Integer(), table=<orders>, primary_key=True, nullable=False), Column('customer_id', Integer(), ForeignKey('customers.id'), table=<orders>, nullable=False), Column('creator_id', Integer(), ForeignKey('employees.id'), table=<orders>, nullable=False), Column('created_at', DateTime(timezone=True), table=<orders>, nullable=False), Column('status', Enum('ChoThanhToan', 'DaThanhToan', 'DaHuy', name='order_status', native_enum=False, create_constraint=True), table=<orders>, nullable=False, default=ScalarElementColumnDefault(<OrderStatus.PENDING: 'ChoThanhToan'>)), Column('total_amount', Numeric(precision=14, scale=2), table=<orders>, nullable=False), Column('payment_method', Enum('TienMat', 'ChuyenKhoan', name='payment_method', native_enum=False, create_constraint=True), table=<orders>), Column('amount_received', Numeric(precision=14, scale=2), table=<orders>), Column('paid_by_id', Integer(), ForeignKey('employees.id'), table=<orders>), Column('paid_at', DateTime(timezone=True), table=<orders>), Column('cancelled_by_id', Integer(), ForeignKey('employees.id'), table=<orders>), Column('cancelled_at', DateTime(timezone=True), table=<orders>), schema=None), _create_rule=functools.partial(<bound method Enum._should_create_constraint of Enum('ChoThanhToan', 'DaThanhToan', 'DaHuy', name='order_status', native_enum=False, create_constraint=True)>, variant_mapping=None), _type_bound=True)",
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E0898B5B50>, name='ck_orders_total_nonnegative', table=Table('orders', MetaData(), Column('id', Integer(), table=<orders>, primary_key=True, nullable=False), Column('customer_id', Integer(), ForeignKey('customers.id'), table=<orders>, nullable=False), Column('creator_id', Integer(), ForeignKey('employees.id'), table=<orders>, nullable=False), Column('created_at', DateTime(timezone=True), table=<orders>, nullable=False), Column('status', Enum('ChoThanhToan', 'DaThanhToan', 'DaHuy', name='order_status', native_enum=False, create_constraint=True), table=<orders>, nullable=False, default=ScalarElementColumnDefault(<OrderStatus.PENDING: 'ChoThanhToan'>)), Column('total_amount', Numeric(precision=14, scale=2), table=<orders>, nullable=False), Column('payment_method', Enum('TienMat', 'ChuyenKhoan', name='payment_method', native_enum=False, create_constraint=True), table=<orders>), Column('amount_received', Numeric(precision=14, scale=2), table=<orders>), Column('paid_by_id', Integer(), ForeignKey('employees.id'), table=<orders>), Column('paid_at', DateTime(timezone=True), table=<orders>), Column('cancelled_by_id', Integer(), ForeignKey('employees.id'), table=<orders>), Column('cancelled_at', DateTime(timezone=True), table=<orders>), schema=None))",
+      "CheckConstraint(<sqlalchemy.sql.elements.BinaryExpression object at 0x000001E0898B6450>, name='payment_method', table=Table('orders', MetaData(), Column('id', Integer(), table=<orders>, primary_key=True, nullable=False), Column('customer_id', Integer(), ForeignKey('customers.id'), table=<orders>, nullable=False), Column('creator_id', Integer(), ForeignKey('employees.id'), table=<orders>, nullable=False), Column('created_at', DateTime(timezone=True), table=<orders>, nullable=False), Column('status', Enum('ChoThanhToan', 'DaThanhToan', 'DaHuy', name='order_status', native_enum=False, create_constraint=True), table=<orders>, nullable=False, default=ScalarElementColumnDefault(<OrderStatus.PENDING: 'ChoThanhToan'>)), Column('total_amount', Numeric(precision=14, scale=2), table=<orders>, nullable=False), Column('payment_method', Enum('TienMat', 'ChuyenKhoan', name='payment_method', native_enum=False, create_constraint=True), table=<orders>), Column('amount_received', Numeric(precision=14, scale=2), table=<orders>), Column('paid_by_id', Integer(), ForeignKey('employees.id'), table=<orders>), Column('paid_at', DateTime(timezone=True), table=<orders>), Column('cancelled_by_id', Integer(), ForeignKey('employees.id'), table=<orders>), Column('cancelled_at', DateTime(timezone=True), table=<orders>), schema=None), _create_rule=functools.partial(<bound method Enum._should_create_constraint of Enum('TienMat', 'ChuyenKhoan', name='payment_method', native_enum=False, create_constraint=True)>, variant_mapping=None), _type_bound=True)"
+    ]
+  },
+  "order_items": {
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": [
+          "orders.id"
+        ]
+      },
+      {
+        "name": "product_code",
+        "type": "VARCHAR(64)",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": [
+          "products.code"
+        ]
+      },
+      {
+        "name": "size",
+        "type": "VARCHAR(50)",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "quantity",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "unit_price",
+        "type": "NUMERIC(14, 2)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "line_total",
+        "type": "NUMERIC(14, 2)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      }
+    ],
+    "constraints": [
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E0898D4770>, name='ck_order_items_quantity_positive', table=Table('order_items', MetaData(), Column('order_id', Integer(), ForeignKey('orders.id'), table=<order_items>, primary_key=True, nullable=False), Column('product_code', String(length=64), ForeignKey('products.code'), table=<order_items>, primary_key=True, nullable=False), Column('size', String(length=50), table=<order_items>, primary_key=True, nullable=False), Column('quantity', Integer(), table=<order_items>, nullable=False), Column('unit_price', Numeric(precision=14, scale=2), table=<order_items>, nullable=False), Column('line_total', Numeric(precision=14, scale=2), table=<order_items>, nullable=False), schema=None))",
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E0897CAC30>, name='ck_order_items_price_nonnegative', table=Table('order_items', MetaData(), Column('order_id', Integer(), ForeignKey('orders.id'), table=<order_items>, primary_key=True, nullable=False), Column('product_code', String(length=64), ForeignKey('products.code'), table=<order_items>, primary_key=True, nullable=False), Column('size', String(length=50), table=<order_items>, primary_key=True, nullable=False), Column('quantity', Integer(), table=<order_items>, nullable=False), Column('unit_price', Numeric(precision=14, scale=2), table=<order_items>, nullable=False), Column('line_total', Numeric(precision=14, scale=2), table=<order_items>, nullable=False), schema=None))",
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E089839E10>, name='ck_order_items_total_nonnegative', table=Table('order_items', MetaData(), Column('order_id', Integer(), ForeignKey('orders.id'), table=<order_items>, primary_key=True, nullable=False), Column('product_code', String(length=64), ForeignKey('products.code'), table=<order_items>, primary_key=True, nullable=False), Column('size', String(length=50), table=<order_items>, primary_key=True, nullable=False), Column('quantity', Integer(), table=<order_items>, nullable=False), Column('unit_price', Numeric(precision=14, scale=2), table=<order_items>, nullable=False), Column('line_total', Numeric(precision=14, scale=2), table=<order_items>, nullable=False), schema=None))"
+    ]
+  },
+  "stock_movements": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": true,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "product_code",
+        "type": "VARCHAR(64)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "products.code"
+        ]
+      },
+      {
+        "name": "size",
+        "type": "VARCHAR(50)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "movement_type",
+        "type": "VARCHAR(10)",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "quantity_before",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "quantity_after",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "reason",
+        "type": "VARCHAR(500)",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "performed_by_id",
+        "type": "INTEGER",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "employees.id"
+        ]
+      },
+      {
+        "name": "performed_at",
+        "type": "DATETIME",
+        "nullable": false,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": []
+      },
+      {
+        "name": "receipt_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "goods_receipts.id"
+        ]
+      },
+      {
+        "name": "order_id",
+        "type": "INTEGER",
+        "nullable": true,
+        "pk": false,
+        "unique": null,
+        "foreign_keys": [
+          "orders.id"
+        ]
+      }
+    ],
+    "constraints": [
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E089938E10>, name='ck_movements_after_nonnegative', table=Table('stock_movements', MetaData(), Column('id', Integer(), table=<stock_movements>, primary_key=True, nullable=False), Column('product_code', String(length=64), ForeignKey('products.code'), table=<stock_movements>, nullable=False), Column('size', String(length=50), table=<stock_movements>, nullable=False), Column('movement_type', Enum('NHAP', 'BAN', 'DIEU_CHINH', name='movement_type', native_enum=False, create_constraint=True), table=<stock_movements>, nullable=False), Column('quantity_before', Integer(), table=<stock_movements>, nullable=False), Column('quantity_after', Integer(), table=<stock_movements>, nullable=False), Column('reason', String(length=500), table=<stock_movements>), Column('performed_by_id', Integer(), ForeignKey('employees.id'), table=<stock_movements>, nullable=False), Column('performed_at', DateTime(timezone=True), table=<stock_movements>, nullable=False), Column('receipt_id', Integer(), ForeignKey('goods_receipts.id'), table=<stock_movements>), Column('order_id', Integer(), ForeignKey('orders.id'), table=<stock_movements>), schema=None))",
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E0897F3F50>, name='ck_movements_source', table=Table('stock_movements', MetaData(), Column('id', Integer(), table=<stock_movements>, primary_key=True, nullable=False), Column('product_code', String(length=64), ForeignKey('products.code'), table=<stock_movements>, nullable=False), Column('size', String(length=50), table=<stock_movements>, nullable=False), Column('movement_type', Enum('NHAP', 'BAN', 'DIEU_CHINH', name='movement_type', native_enum=False, create_constraint=True), table=<stock_movements>, nullable=False), Column('quantity_before', Integer(), table=<stock_movements>, nullable=False), Column('quantity_after', Integer(), table=<stock_movements>, nullable=False), Column('reason', String(length=500), table=<stock_movements>), Column('performed_by_id', Integer(), ForeignKey('employees.id'), table=<stock_movements>, nullable=False), Column('performed_at', DateTime(timezone=True), table=<stock_movements>, nullable=False), Column('receipt_id', Integer(), ForeignKey('goods_receipts.id'), table=<stock_movements>), Column('order_id', Integer(), ForeignKey('orders.id'), table=<stock_movements>), schema=None))",
+      "CheckConstraint(<sqlalchemy.sql.elements.BinaryExpression object at 0x000001E08991FD40>, name='movement_type', table=Table('stock_movements', MetaData(), Column('id', Integer(), table=<stock_movements>, primary_key=True, nullable=False), Column('product_code', String(length=64), ForeignKey('products.code'), table=<stock_movements>, nullable=False), Column('size', String(length=50), table=<stock_movements>, nullable=False), Column('movement_type', Enum('NHAP', 'BAN', 'DIEU_CHINH', name='movement_type', native_enum=False, create_constraint=True), table=<stock_movements>, nullable=False), Column('quantity_before', Integer(), table=<stock_movements>, nullable=False), Column('quantity_after', Integer(), table=<stock_movements>, nullable=False), Column('reason', String(length=500), table=<stock_movements>), Column('performed_by_id', Integer(), ForeignKey('employees.id'), table=<stock_movements>, nullable=False), Column('performed_at', DateTime(timezone=True), table=<stock_movements>, nullable=False), Column('receipt_id', Integer(), ForeignKey('goods_receipts.id'), table=<stock_movements>), Column('order_id', Integer(), ForeignKey('orders.id'), table=<stock_movements>), schema=None), _create_rule=functools.partial(<bound method Enum._should_create_constraint of Enum('NHAP', 'BAN', 'DIEU_CHINH', name='movement_type', native_enum=False, create_constraint=True)>, variant_mapping=None), _type_bound=True)",
+      "CheckConstraint(<sqlalchemy.sql.elements.TextClause object at 0x000001E08992D020>, name='ck_movements_before_nonnegative', table=Table('stock_movements', MetaData(), Column('id', Integer(), table=<stock_movements>, primary_key=True, nullable=False), Column('product_code', String(length=64), ForeignKey('products.code'), table=<stock_movements>, nullable=False), Column('size', String(length=50), table=<stock_movements>, nullable=False), Column('movement_type', Enum('NHAP', 'BAN', 'DIEU_CHINH', name='movement_type', native_enum=False, create_constraint=True), table=<stock_movements>, nullable=False), Column('quantity_before', Integer(), table=<stock_movements>, nullable=False), Column('quantity_after', Integer(), table=<stock_movements>, nullable=False), Column('reason', String(length=500), table=<stock_movements>), Column('performed_by_id', Integer(), ForeignKey('employees.id'), table=<stock_movements>, nullable=False), Column('performed_at', DateTime(timezone=True), table=<stock_movements>, nullable=False), Column('receipt_id', Integer(), ForeignKey('goods_receipts.id'), table=<stock_movements>), Column('order_id', Integer(), ForeignKey('orders.id'), table=<stock_movements>), schema=None))"
+    ]
+  }
+}

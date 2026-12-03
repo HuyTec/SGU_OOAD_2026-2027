@@ -1,0 +1,374 @@
+{
+  "frames": {
+    "UC4.4_TraCuu": "4:953",
+    "UC4.4_TatCa": "4:1057",
+    "UC4.4_VoHieuHoa": "4:1174",
+    "UC4.4_KhongKetQua": "4:1252",
+    "UC4.4_DanhSachTrong": "4:1303",
+    "UC4.1_ThemNhanVien": "4:1354",
+    "UC4.1_LoiNhapLieu": "4:1430",
+    "UC4.1_TrungTenDangNhap": "4:1508",
+    "UC4.1_ThanhCong": "4:1586",
+    "UC4.4_SauThem": "4:1629",
+    "UC4.4_ChiTiet": "4:1744",
+    "UC4.4_ChiTietVoHieuHoa": "4:1817",
+    "UC4.2_XacNhanDoiTrangThai": "4:1890",
+    "UC4.2_XacNhanKichHoat": "4:1935",
+    "UC4.2_TrungTrangThai": "4:1980",
+    "UC4.2_DaVoHieuHoa": "4:2022",
+    "UC4.2_DaKichHoat": "4:2091",
+    "UC4.3_SuaThongTin": "4:2160",
+    "UC4.3_LoiDuLieu": "4:2232",
+    "UC4.3_KhongThayDoi": "4:2306",
+    "UC4.3_KhongTimThay": "4:2346",
+    "UC4.3_ThanhCong": "4:2385"
+  },
+  "links": [
+    {
+      "from": "4:989",
+      "to": "UC4.4_KhongKetQua"
+    },
+    {
+      "from": "4:993",
+      "to": "UC4.4_TatCa"
+    },
+    {
+      "from": "4:998",
+      "to": "UC4.1_ThemNhanVien"
+    },
+    {
+      "from": "4:1015",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1028",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1041",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1093",
+      "to": "UC4.4_KhongKetQua"
+    },
+    {
+      "from": "4:1097",
+      "to": "UC4.4_TatCa"
+    },
+    {
+      "from": "4:1102",
+      "to": "UC4.1_ThemNhanVien"
+    },
+    {
+      "from": "4:1119",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1132",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1145",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1158",
+      "to": "UC4.4_ChiTietVoHieuHoa"
+    },
+    {
+      "from": "4:1210",
+      "to": "UC4.4_KhongKetQua"
+    },
+    {
+      "from": "4:1214",
+      "to": "UC4.4_TatCa"
+    },
+    {
+      "from": "4:1219",
+      "to": "UC4.1_ThemNhanVien"
+    },
+    {
+      "from": "4:1236",
+      "to": "UC4.4_ChiTietVoHieuHoa"
+    },
+    {
+      "from": "4:1288",
+      "to": "UC4.4_KhongKetQua"
+    },
+    {
+      "from": "4:1292",
+      "to": "UC4.4_TatCa"
+    },
+    {
+      "from": "4:1297",
+      "to": "UC4.1_ThemNhanVien"
+    },
+    {
+      "from": "4:1343",
+      "to": "UC4.4_TatCa"
+    },
+    {
+      "from": "4:1352",
+      "to": "UC4.1_ThemNhanVien"
+    },
+    {
+      "from": "4:1426",
+      "to": "UC4.4_TraCuu"
+    },
+    {
+      "from": "4:1428",
+      "to": "UC4.1_ThanhCong"
+    },
+    {
+      "from": "4:1504",
+      "to": "UC4.4_TraCuu"
+    },
+    {
+      "from": "4:1506",
+      "to": "UC4.1_LoiNhapLieu"
+    },
+    {
+      "from": "4:1582",
+      "to": "UC4.4_TraCuu"
+    },
+    {
+      "from": "4:1584",
+      "to": "UC4.1_TrungTenDangNhap"
+    },
+    {
+      "from": "4:1627",
+      "to": "UC4.4_SauThem"
+    },
+    {
+      "from": "4:1689",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1702",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1715",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1728",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1811",
+      "to": "UC4.4_TraCuu"
+    },
+    {
+      "from": "4:1813",
+      "to": "UC4.3_SuaThongTin"
+    },
+    {
+      "from": "4:1815",
+      "to": "UC4.2_XacNhanDoiTrangThai"
+    },
+    {
+      "from": "4:1884",
+      "to": "UC4.4_TraCuu"
+    },
+    {
+      "from": "4:1886",
+      "to": "UC4.3_SuaThongTin"
+    },
+    {
+      "from": "4:1888",
+      "to": "UC4.2_XacNhanKichHoat"
+    },
+    {
+      "from": "4:1931",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:1933",
+      "to": "UC4.2_DaVoHieuHoa"
+    },
+    {
+      "from": "4:1976",
+      "to": "UC4.4_ChiTietVoHieuHoa"
+    },
+    {
+      "from": "4:1978",
+      "to": "UC4.2_DaKichHoat"
+    },
+    {
+      "from": "4:2020",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:2089",
+      "to": "UC4.4_TatCa"
+    },
+    {
+      "from": "4:2158",
+      "to": "UC4.4_TatCa"
+    },
+    {
+      "from": "4:2228",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:2230",
+      "to": "UC4.3_ThanhCong"
+    },
+    {
+      "from": "4:2302",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:2304",
+      "to": "UC4.3_LoiDuLieu"
+    },
+    {
+      "from": "4:2344",
+      "to": "UC4.4_ChiTiet"
+    },
+    {
+      "from": "4:2383",
+      "to": "UC4.4_TraCuu"
+    },
+    {
+      "from": "4:2423",
+      "to": "UC4.4_ChiTiet"
+    }
+  ],
+  "evidence": [
+    {
+      "name": "UC4.4_TraCuu",
+      "id": "4:953",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_TatCa",
+      "id": "4:1057",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_VoHieuHoa",
+      "id": "4:1174",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_KhongKetQua",
+      "id": "4:1252",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_DanhSachTrong",
+      "id": "4:1303",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.1_ThemNhanVien",
+      "id": "4:1354",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.1_LoiNhapLieu",
+      "id": "4:1430",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.1_TrungTenDangNhap",
+      "id": "4:1508",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.1_ThanhCong",
+      "id": "4:1586",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_SauThem",
+      "id": "4:1629",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_ChiTiet",
+      "id": "4:1744",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_ChiTietVoHieuHoa",
+      "id": "4:1817",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_XacNhanDoiTrangThai",
+      "id": "4:1890",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_XacNhanKichHoat",
+      "id": "4:1935",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_TrungTrangThai",
+      "id": "4:1980",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_DaVoHieuHoa",
+      "id": "4:2022",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.2_DaKichHoat",
+      "id": "4:2091",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_SuaThongTin",
+      "id": "4:2160",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_LoiDuLieu",
+      "id": "4:2232",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_KhongThayDoi",
+      "id": "4:2306",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_KhongTimThay",
+      "id": "4:2346",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_ThanhCong",
+      "id": "4:2385",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}

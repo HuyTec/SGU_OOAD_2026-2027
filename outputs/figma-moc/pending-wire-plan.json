@@ -1,0 +1,23 @@
+{
+  "status": "prepared_locally_not_executed",
+  "inputLinks": 509,
+  "plannedStaticLinks": 452,
+  "excludedKnownRemovedSources": 30,
+  "knownRemovedSourceIds": 35,
+  "knownFrames": 138,
+  "unknownTargetKeys": [],
+  "scriptBytes": 47313,
+  "dynamicSidebarLinks": "resolved_at_runtime",
+  "sourceLedgers": [
+    "batch1.json",
+    "batch2.json",
+    "batch3.json",
+    "batch4.json",
+    "batch5.json",
+    "batch6.json",
+    "batch7.json",
+    "patch-result.json",
+    "patch2-result.json",
+    "docs-result.json"
+  ]
+}

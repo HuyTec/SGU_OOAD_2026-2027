@@ -1,0 +1,116 @@
+{
+  "frames": {
+    "UC6.3_SauThanhToan_QuanLy": "10:5697",
+    "UC6.1_ChonThemKimTien": "10:5764",
+    "UC6.3_Don300": "10:5808",
+    "UC6.3_Don540": "10:5878",
+    "UC6.2_ThanhToan300": "10:5961",
+    "UC6.2_ThanhToan540": "10:6006",
+    "UC6.2_DaThanhToan300": "10:6051",
+    "UC6.2_DaThanhToan540": "10:6119"
+  },
+  "links": [
+    {
+      "from": "10:5748",
+      "to": "UC6.3_DaThanhToan_QuanLy"
+    },
+    {
+      "from": "10:5804",
+      "to": "UC6.1_GioHang"
+    },
+    {
+      "from": "10:5806",
+      "to": "UC6.1_GopDong"
+    },
+    {
+      "from": "10:5874",
+      "to": "UC6.1_LapDon"
+    },
+    {
+      "from": "10:5876",
+      "to": "UC6.2_ThanhToan300"
+    },
+    {
+      "from": "10:5957",
+      "to": "UC6.1_LapDon"
+    },
+    {
+      "from": "10:5959",
+      "to": "UC6.2_ThanhToan540"
+    },
+    {
+      "from": "10:6002",
+      "to": "UC6.3_Don300"
+    },
+    {
+      "from": "10:6004",
+      "to": "UC6.2_DaThanhToan300"
+    },
+    {
+      "from": "10:6047",
+      "to": "UC6.3_Don540"
+    },
+    {
+      "from": "10:6049",
+      "to": "UC6.2_DaThanhToan540"
+    },
+    {
+      "from": "10:6117",
+      "to": "UC6.1_LapDon"
+    },
+    {
+      "from": "10:6198",
+      "to": "UC6.1_LapDon"
+    }
+  ],
+  "evidence": [
+    {
+      "name": "UC6.3_SauThanhToan_QuanLy",
+      "id": "10:5697",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.1_ChonThemKimTien",
+      "id": "10:5764",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_Don300",
+      "id": "10:5808",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_Don540",
+      "id": "10:5878",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_ThanhToan300",
+      "id": "10:5961",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_ThanhToan540",
+      "id": "10:6006",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_DaThanhToan300",
+      "id": "10:6051",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.2_DaThanhToan540",
+      "id": "10:6119",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}

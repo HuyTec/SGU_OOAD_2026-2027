@@ -1,0 +1,1880 @@
+
+## Trang 1: BFD
+
+BFD - HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+HỆ THỐNG QUẢN LÝ
+CỬA HÀNG CÂY CẢNH
+2. Quản lý
+sản phẩm
+3. Quản lý
+khách hàng
+4. Quản lý
+nhân viên
+5. Quản lý
+nhập hàng
+6. Quản lý bán hàng
+và đơn hàng
+7. Quản lý
+tồn kho
+8. Thống kê
+và báo cáo
+2.1 Thêm sản phẩm
+2.3 Sửa sản phẩm
+2.2 Thay đổi trạng thái hiển thị sản phẩm
+2.4 Tra cứu thông tin sản phẩm
+3.1 Thêm hồ sơ khách hàng
+3.2 Cập nhật thông tin khách hàng
+3.3 Tra cứu thông tin khách hàng
+3.4 Xem lịch sử mua
+4.3. Sửa thông tin nhân viên
+4.1. Thêm nhân viên mới
+4.2. Thay đổi trạng thái tài khoản nhân viên
+5.1 Lập phiếu nhập
+5.4 Tra cứu phiếu nhập
+8.1 Thống kê doanh thu
+4.4. Tra cứu nhân viên
+6.1 Lập đơn hàng
+6.2 Xác nhận thanh toán đơn hàng
+6.3 Tra cứu đơn hàng
+6.4 Hủy đơn hàng
+7.1 Tra cứu tồn kho
+7.2 Điều chỉnh tồn kho
+8.2 Thống kê sản phấm bán ra
+8.3 Thống kê tồn kho
+1. Đăng nhập
+8.4 Thống kê khách hàng mua nhiều nhất
+5.2 Xác nhận nhập hàng
+5.3 Hủy phiếu nhập
+
+## Trang 2: UC Tong quat
+
+Hệ thống quản lý cửa hàng cây cảnh
+1. Đăng nhập
+2. Quản lý sản phẩm
+3. Quản lý khách hàng
+4. Quản lý nhân viên
+5. Quản lý nhập hàng
+6. Quản lý bán hàng và đơn hàng
+7. Quản lý tồn kho
+8. Thống kê và báo cáo
+Nhân viên
+Quản lý
+
+## Trang 3: UC1.Login
+
+Nhân viên
+HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+1.0 Đăng nhập
+Quản lý
+UC1 – CHUNG
+
+## Trang 4: UC2.QL_SanPham
+
+Nhân viên
+HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+2.1 Thêm sản phẩm
+2.2 Thay đổi trạng thái hiện thị sản phẩm
+2.3 Sửa sản phẩm
+2.4 Tra cứu thông tin sản phẩm
+Quản lý
+UC2 – QUẢN LÝ SẢN PHẨM
+
+## Trang 5: UC3.QL_KhachHang
+
+Nhân viên
+Quản lý
+HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+3.1 Thêm hồ sơ khách hàng
+3.2 Cập nhập thông tin khách hàng
+3.3 Tra cứu thông tin khách hàng
+3.4 Xem lịch sử mua
+UC3 – QUẢN LÝ KHÁCH HÀNG
+
+## Trang 6: UC4_QLNV
+
+HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+Quản lý
+4.1 Thêm nhân viên mới
+Nhân viên
+UC4 - QUẢN LÝ NHÂN VIÊN
+4.2 Thay đỏi trạng thái nhân viên
+4.3 Sửa thông tin nhân viên
+4.4 Tra cứu nhân viên
+
+## Trang 7: UC5.QL_Nhaphang
+
+HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+Nhân viên
+Quản lý
+5.1 Lập phiếu nhập
+UC5 – QUẢN LÝ NHẬP HÀNG
+5.2 Xác nhận nhập hàng
+5.3 Hủy phiếu nhập
+5.4 Tra cứu phiếu nhập
+
+## Trang 8: UC6.QL_BanHang
+
+HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+Nhân viên
+Quản lý
+6.1 Lập đơn hàng
+UC6 – QUẢN LÝ BÁN HÀNG VÀ ĐƠN HÀNG
+6.2  Xác nhận thanh toán đơn hàng
+6.3 Tra cứu đơn hàng
+6.4 Hủy đơn hàng
+
+## Trang 9: UC7.QL_TonKho
+
+UC7 – QUẢN LÝ TỒN KHO
+HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+Quản lý
+7.1 Tra cứu tồn kho
+7.2 Điêu chỉnh tồn kho
+
+## Trang 10: UC8.thongbaovathongke
+
+HỆ THỐNG QUẢN LÝ CỬA HÀNG CÂY CẢNH
+UC8 - THỐNG KÊ VÀ BÁO CÁO
+Quản lý
+8.1 Thống kê doanh thu
+8.2 Thống kê sản phẩm bán ra
+8.3 Thống kê tồn kho
+8.4 Thống kê khách hàng mua nhiều nhất
+
+## Trang 11: QL_NhanVien_ACTIVITY
+
+Quản lý
+Hệ thống
+Chọn chức năng Quản lý nhân viên
+Hiển thị giao diện quản lý nhân viên
+Chọn chức năng: thêm / sửa / xóa nhân viên hoặc phân quyền tài khoản
+Yêu cầu nhập mã PIN
+Nhập mã PIN
+Mã PIN đúng?
+Thông báo lỗi PIN, yêu cầu nhập lại
+Thi hành chức năng tương ứng (thêm / sửa / xóa / phân quyền)
+Thao tác thành công?
+Thông báo lỗi, giữ nguyên dữ liệu cũ
+Cập nhật cơ sở dữ liệu, thông báo thành công
+Hiển thị kết quả cho người dùng
+Thoát giao diện quản lý nhân viên
+Sai [source=xkYcpqGKrkgA4ANx3gqj-9; target=xkYcpqGKrkgA4ANx3gqj-10]
+Đúng [source=xkYcpqGKrkgA4ANx3gqj-9; target=xkYcpqGKrkgA4ANx3gqj-11]
+Không [source=xkYcpqGKrkgA4ANx3gqj-12; target=xkYcpqGKrkgA4ANx3gqj-13]
+Có [source=xkYcpqGKrkgA4ANx3gqj-12; target=xkYcpqGKrkgA4ANx3gqj-14]
+
+## Trang 12: SD - UC1
+
+UC0.1 — Đăng nhập
+Nhân viên / Quản lý
+Giao diện
+đăng nhập
+Xử lý
+đăng nhập
+TaiKhoan
+Kiểm tra dữ liệu nhập
+Thông báo tên đăng nhập hoặc mật khẩu không chính xác
+Ghi nhận phiên và vai trò
+Mở chức năng Đăng nhập [source=bKVmjBD_elENwC3e5vLi-84; target=None]
+Hiển thị form đăng nhập [source=None; target=bKVmjBD_elENwC3e5vLi-84]
+Nhập tài khoản, mật khẩu;
+đăng nhập [source=bKVmjBD_elENwC3e5vLi-83; target=None]
+Gửi thông tin đăng nhập [source=None; target=None]
+Xác thực đăng nhập [source=None; target=None]
+Kết quả xác thực [source=None; target=None]
+giao diện theo vai trò [source=None; target=None]
+Mở giao diện theo vai trò [source=None; target=None]
+[Tài khoản bị vô hiệu hóa]
+Thông báo Tài khoản đã ngưng hoạt động.
+break
+[Thông báo lỗi đăng nhập]
+break
+
+## Trang 13:  SD-UC2.1
+
+alt
+UC2.1 — Thêm sản phẩm
+Quản lý
+Giao diện
+quản lý sản phẩm
+Xử lý
+quản lý sản phẩm
+SanPham
+Chọn Thêm sản phẩm [source=None; target=None]
+Hiển thị giao diện nhập thông tin [source=None; target=None]
+Nhập thông tin sản phẩm [source=None; target=None]
+[Quản lý chọn Hủy]
+Chọn Hủy [source=None; target=None]
+Trở về danh sách; không lưu [source=None; target=None]
+[Quản lý chọn Lưu]
+Chọn Lưu [source=None; target=None]
+Gửi thông tin sản phẩm [source=None; target=None]
+alt
+[Thông tin không hợp lệ]
+Thông báo thông tin không hợp lệ [source=None; target=None]
+Hiển thị lỗi; 
+không lưu; kết thúc lượt [source=None; target=None]
+[Thông tin hợp lệ]
+Kiểm tra mã sản phẩm [source=None; target=None]
+Kết quả kiểm tra mã [source=None; target=None]
+alt
+[Mã sản phẩm đã tồn tại]
+Thông báo mã sản phẩm đã tồn tại [source=None; target=None]
+Hiển thị lỗi; 
+không lưu; kết thúc lượt [source=None; target=None]
+[Mã sản phẩm chưa tồn tại]
+Lưu sản phẩm và kích cỡ [source=None; target=None]
+Đã lưu sản phẩm [source=None; target=None]
+Kết quả thêm sản phẩm thành công [source=None; target=None]
+Hiển thị 
+“Thêm sản phẩm thành công” [source=None; target=None]
+Cập nhật danh sách sản phẩm [source=None; target=None]
+Kiểm tra thông tin sản phẩm
+
+## Trang 14: SD-UC2.2
+
+UC2.2 — Thay đổi trạng thái hiển thị sản phẩm
+Quản lý
+Giao diện
+quản lý sản phẩm
+Xử lý
+quản lý sản phẩm
+SanPham
+alt
+[Quản lý chọn Hủy]
+[Quản lý chọn Xác nhận]
+Chọn sản phẩm [source=None; target=None]
+Yêu cầu thông tin sản phẩm [source=None; target=None]
+Tra cứu thông tin sản phẩm [source=None; target=None]
+Thông tin và trạng thái hiện tại [source=None; target=None]
+Thông tin và trạng thái hiện tại [source=None; target=None]
+Hiển thị thông tin
+và trạng thái hiện tại [source=None; target=None]
+Chọn Ẩn sản phẩm
+hoặc Hiển thị lại sản phẩm [source=None; target=None]
+Yêu cầu xác nhận
+thay đổi trạng thái hiển thị [source=None; target=None]
+Chọn Hủy [source=None; target=None]
+Trở về danh sách;
+giữ nguyên trạng thái [source=None; target=None]
+Chọn Xác nhận [source=None; target=None]
+Yêu cầu thay đổi trạng thái hiển thị [source=None; target=None]
+Cập nhật trạng thái hiển thị [source=None; target=None]
+Kết quả cập nhật [source=None; target=None]
+Thay đổi trạng thái thành công [source=None; target=None]
+Cập nhật danh sách sản phẩm [source=None; target=None]
+Hiển thị thông báo thành công [source=None; target=None]
+
+## Trang 15: SD-UC2.3
+
+UC2.3 — Sửa sản phẩm
+Quản lý
+Giao diện
+quản lý sản phẩm
+Xử lý
+quản lý sản phẩm
+SanPham
+alt
+[Quản lý chọn Hủy]
+[Quản lý chọn Lưu]
+alt
+[Thông tin không hợp lệ]
+[Thông tin hợp lệ]
+Chọn sản phẩm cần chỉnh sửa [source=None; target=None]
+Yêu cầu thông tin sản phẩm [source=None; target=None]
+Tra cứu thông tin sản phẩm [source=None; target=None]
+Thông tin sản phẩm [source=None; target=None]
+Thông tin sản phẩm [source=None; target=None]
+Hiển thị thông tin sản phẩm [source=None; target=None]
+Chọn Sửa sản phẩm [source=None; target=None]
+Hiển thị giao diện
+chỉnh sửa thông tin sản phẩm [source=None; target=None]
+Chỉnh sửa thông tin sản phẩm [source=None; target=None]
+Chọn Hủy [source=None; target=None]
+Không lưu thay đổi;
+trở về danh sách [source=None; target=None]
+Chọn Lưu [source=None; target=None]
+Gửi thông tin sản phẩm đã chỉnh sửa [source=None; target=None]
+Kiểm tra thông tin sản phẩm [source=None; target=None]
+Thông báo thông tin không hợp lệ [source=None; target=None]
+Hiển thị lỗi; không lưu thay đổi [source=None; target=None]
+Lưu thông tin sản phẩm đã chỉnh sửa [source=None; target=None]
+Kết quả cập nhật [source=None; target=None]
+Sửa sản phẩm thành công [source=None; target=None]
+Cập nhật danh sách sản phẩm [source=None; target=None]
+Hiển thị thông báo thành công [source=None; target=None]
+
+## Trang 16: SD-UC2.4
+
+UC2.4 — Tra cứu thông tin sản phẩm
+Quản lý / Nhân viên
+Giao diện
+quản lý sản phẩm
+Xử lý
+quản lý sản phẩm
+SanPham
+alt
+[Chọn trực tiếp từ danh sách]
+[Thực hiện tìm kiếm]
+alt
+[Không có sản phẩm phù hợp]
+[Có sản phẩm phù hợp]
+Chọn Quản lý sản phẩm [source=None; target=None]
+Yêu cầu danh sách sản phẩm [source=None; target=None]
+Tra cứu danh sách sản phẩm [source=None; target=None]
+Danh sách sản phẩm [source=None; target=None]
+Danh sách sản phẩm [source=None; target=None]
+Hiển thị danh sách sản phẩm [source=None; target=None]
+Chọn sản phẩm cần xem [source=None; target=None]
+Yêu cầu thông tin chi tiết sản phẩm [source=None; target=None]
+Tra cứu sản phẩm và tồn kho
+theo từng kích cỡ [source=None; target=None]
+Thông tin sản phẩm và tồn kho [source=None; target=None]
+Thông tin sản phẩm và tồn kho [source=None; target=None]
+Hiển thị chi tiết và tồn kho
+theo từng kích cỡ [source=None; target=None]
+Nhập mã, tên hoặc chọn loại [source=None; target=None]
+Gửi điều kiện tìm kiếm [source=None; target=None]
+Tìm sản phẩm theo điều kiện [source=None; target=None]
+Kết quả tìm kiếm [source=None; target=None]
+Không tìm thấy sản phẩm phù hợp [source=None; target=None]
+Thông báo không tìm thấy;
+hiển thị kết quả trống [source=None; target=None]
+Danh sách sản phẩm phù hợp [source=None; target=None]
+Hiển thị danh sách kết quả [source=None; target=None]
+Chọn sản phẩm cần xem [source=None; target=None]
+Yêu cầu thông tin chi tiết sản phẩm [source=None; target=None]
+Tra cứu sản phẩm và tồn kho
+theo từng kích cỡ [source=None; target=None]
+Thông tin sản phẩm và tồn kho [source=None; target=None]
+Thông tin sản phẩm và tồn kho [source=None; target=None]
+Hiển thị chi tiết và tồn kho
+theo từng kích cỡ [source=None; target=None]
+
+## Trang 17: SD-UC3.1
+
+UC3.1 — Thêm hồ sơ khách hàng
+Quản lý / Nhân viên
+Giao diện
+quản lý khách hàng
+Xử lý
+quản lý khách hàng
+KhachHang
+alt
+[Chọn Hủy]
+[Chọn Lưu]
+alt
+[Thông tin không hợp lệ]
+[Thông tin hợp lệ]
+[Hồ sơ khách hàng đã tồn tại]
+[Hồ sơ khách hàng chưa tồn tại]
+Chọn Thêm khách hàng [source=None; target=None]
+Hiển thị giao diện
+nhập thông tin khách hàng [source=None; target=None]
+Nhập thông tin khách hàng [source=None; target=None]
+Chọn Hủy [source=None; target=None]
+Không lưu hồ sơ;
+trở về danh sách [source=None; target=None]
+Chọn Lưu [source=None; target=None]
+Gửi thông tin khách hàng [source=None; target=None]
+Kiểm tra tính hợp lệ của thông tin [source=None; target=None]
+Thông báo thông tin không hợp lệ [source=None; target=None]
+Hiển thị lỗi; không lưu hồ sơ [source=None; target=None]
+Kiểm tra trùng lặp thông tin khách hàng [source=None; target=None]
+Kết quả kiểm tra trùng lặp [source=None; target=None]
+Khách hàng đã tồn tại trong hệ thống [source=None; target=None]
+Hiển thị thông báo;
+không tạo hồ sơ mới [source=None; target=None]
+Lưu hồ sơ khách hàng mới [source=None; target=None]
+Đã lưu hồ sơ khách hàng [source=None; target=None]
+Thêm khách hàng thành công [source=None; target=None]
+Cập nhật danh sách khách hàng [source=None; target=None]
+Hiển thị thông báo thành công [source=None; target=None]
+alt
+
+## Trang 18: SD-UC3.2
+
+UC3.2 — Cập nhật thông tin khách hàng
+Quản lý
+Giao diện
+quản lý khách hàng
+Xử lý
+quản lý khách hàng
+KhachHang
+alt
+[Chọn Hủy]
+[Chọn Lưu]
+alt
+[Thông tin không hợp lệ]
+[Thông tin hợp lệ]
+alt
+[Trùng với hồ sơ khách hàng khác]
+[Không trùng với hồ sơ khác]
+Chọn khách hàng cần cập nhật [source=None; target=None]
+Yêu cầu thông tin khách hàng [source=None; target=None]
+Tra cứu thông tin khách hàng [source=None; target=None]
+Thông tin khách hàng [source=None; target=None]
+Thông tin khách hàng [source=None; target=None]
+Hiển thị thông tin khách hàng [source=None; target=None]
+Chọn Cập nhật thông tin [source=None; target=None]
+Hiển thị giao diện
+chỉnh sửa thông tin khách hàng [source=None; target=None]
+Chỉnh sửa thông tin khách hàng [source=None; target=None]
+Chọn Hủy [source=None; target=None]
+Không lưu thay đổi;
+trở về danh sách [source=None; target=None]
+Chọn Lưu [source=None; target=None]
+Gửi thông tin khách hàng đã chỉnh sửa [source=None; target=None]
+Kiểm tra tính hợp lệ của thông tin [source=None; target=None]
+Thông báo thông tin không hợp lệ [source=None; target=None]
+Hiển thị lỗi; không lưu thay đổi [source=None; target=None]
+Kiểm tra trùng với hồ sơ khách hàng khác [source=None; target=None]
+Kết quả kiểm tra trùng lặp [source=None; target=None]
+Thông tin trùng với hồ sơ 
+khách hàng khác [source=None; target=None]
+Hiển thị thông báo;
+không lưu thay đổi [source=None; target=None]
+Lưu thông tin khách hàng đã chỉnh sửa [source=None; target=None]
+Đã cập nhật thông tin khách hàng [source=None; target=None]
+Cập nhật thông tin khách hàng
+ thành công [source=None; target=None]
+Cập nhật danh sách khách hàng [source=None; target=None]
+Hiển thị thông báo thành 
+công [source=None; target=None]
+
+## Trang 19: DS-UC3.3
+
+UC3.3 — Tra cứu thông tin khách hàng
+Quản lý / Nhân viên
+Giao diện
+quản lý khách hàng
+Xử lý
+quản lý khách hàng
+KhachHang
+alt
+[Chọn trực tiếp từ danh sách]
+[Thực hiện tìm kiếm]
+alt
+[Không có khách hàng phù hợp]
+[Có khách hàng phù hợp]
+Chọn Quản lý khách hàng [source=None; target=None]
+Yêu cầu danh sách khách hàng [source=None; target=None]
+Tra cứu danh sách khách hàng [source=None; target=None]
+Danh sách khách hàng [source=None; target=None]
+Danh sách khách hàng [source=None; target=None]
+Hiển thị danh sách khách hàng [source=None; target=None]
+Chọn khách hàng cần xem [source=None; target=None]
+Yêu cầu thông tin chi tiết khách hàng [source=None; target=None]
+Tra cứu thông tin hồ sơ khách hàng [source=None; target=None]
+Thông tin hồ sơ khách hàng [source=None; target=None]
+Thông tin hồ sơ khách hàng [source=None; target=None]
+Hiển thị thông tin chi tiết
+hồ sơ khách hàng [source=None; target=None]
+Nhập thông tin tìm kiếm khách hàng [source=None; target=None]
+Gửi điều kiện tìm kiếm [source=None; target=None]
+Tìm khách hàng theo điều kiện [source=None; target=None]
+Kết quả tìm kiếm [source=None; target=None]
+Không tìm thấy khách hàng phù hợp [source=None; target=None]
+Thông báo không tìm thấy;
+hiển thị kết quả trống [source=None; target=None]
+Danh sách khách hàng phù hợp [source=None; target=None]
+Hiển thị danh sách kết quả [source=None; target=None]
+Chọn khách hàng cần xem [source=None; target=None]
+Yêu cầu thông tin chi tiết khách hàng [source=None; target=None]
+Tra cứu thông tin hồ sơ khách hàng [source=None; target=None]
+Thông tin hồ sơ khách hàng [source=None; target=None]
+Thông tin hồ sơ khách hàng [source=None; target=None]
+Hiển thị thông tin chi tiết
+hồ sơ khách hàng [source=None; target=None]
+
+## Trang 20: DS-UC3.4
+
+UC3.4 — Xem lịch sử mua
+Quản lý / Nhân viên
+Giao diện
+quản lý khách hàng
+Xử lý
+quản lý khách hàng
+KhachHang
+DonHang
+alt
+[Chưa có đơn hàng
+đã thanh toán]
+[Có đơn hàng
+đã thanh toán]
+Chọn khách hàng
+cần xem lịch sử mua [source=None; target=None]
+Yêu cầu thông tin khách hàng [source=None; target=None]
+Tra cứu thông tin khách hàng [source=None; target=None]
+Thông tin khách hàng [source=None; target=None]
+Thông tin khách hàng [source=None; target=None]
+Hiển thị thông tin khách hàng [source=None; target=None]
+Chọn Xem lịch sử mua [source=None; target=None]
+Yêu cầu lịch sử mua của khách hàng [source=None; target=None]
+Tra cứu các đơn hàng đã thanh toán của khách hàng [source=None; target=ZX8lTN5HGDISwIqK-yTM-28]
+Danh sách đơn hàng đã thanh toán [source=ZX8lTN5HGDISwIqK-yTM-28; target=None]
+Khách hàng chưa có đơn hàng
+đã thanh toán [source=None; target=None]
+Hiển thị thông báo
+và danh sách kết quả trống [source=None; target=None]
+Danh sách đơn hàng đã thanh toán [source=None; target=None]
+Hiển thị danh sách đơn hàng
+đã thanh toán [source=None; target=None]
+Chọn đơn hàng cần xem [source=None; target=None]
+Yêu cầu thông tin chi tiết đơn hàng [source=None; target=None]
+Tra cứu chi tiết đơn hàng được chọn [source=None; target=ZX8lTN5HGDISwIqK-yTM-30]
+Thông tin chi tiết đơn hàng [source=ZX8lTN5HGDISwIqK-yTM-30; target=None]
+Thông tin chi tiết đơn hàng [source=None; target=None]
+Hiển thị thông tin
+chi tiết đơn hàng [source=None; target=None]
+
+## Trang 21: SD-UC4.1
+
+break
+UC4.1 — Thêm nhân viên mới
+Quản lý
+Giao diện
+nhân viên
+Xử lý
+nhân viên
+NhanVien
+Kiểm tra thông tin
+[Thông tin nhân viên không hợp lệ]
+Thông báo lỗi nhập liệu; giữ dữ liệu đã nhập
+Chọn Thêm nhân viên [source=None; target=None]
+Hiển thị form [source=None; target=None]
+Nhập thông tin [source=None; target=None]
+Gửi thông tin nhân viên [source=None; target=None]
+Tạo tài khoản liên kết với hồ sơ nhân viên [source=None; target=None]
+Kết quả tạo tài khoản [source=None; target=None]
+Thêm nhân viên thành công [source=None; target=None]
+TaiKhoan
+Tạo hồ sơ nhân viên [source=None; target=None]
+Kết quả lưu hồ sơ nhân viên [source=None; target=None]
+break
+Kiểm tra tên đăng nhập có tồn tại [source=None; target=zNg0n2QzkIdbKP3wdoHl-3]
+Kết quả kiểm tra
+[Tên đăng nhập đã tồn tại]
+Thông báo trùng tên đăng nhập
+Thông báo trùng tên đăng nhập
+break
+Thông báo và cập nhật danh sách
+[Quản lý chọn Hủy]
+Chọn Hủy [source=None; target=None]
+Đóng form; không lưu [source=None; target=None]
+Không tạo hồ sơ hoặc tài khoản.
+Kết thúc lượt thực hiện chức năng.
+Chọn Lưu [source=None; target=None]
+
+## Trang 22: SD-UC4.2
+
+UC4.2 — Thay đổi trạng thái tài khoản nhân viên
+Quản lý
+Giao diện
+nhân viên
+Xử lý
+nhân viên
+NhanVien
+[Trạng thái mới trùng với hiện tại]
+Giữ nguyên, thông báo đã ở trạng thái này
+Kết thúc lượt thực hiện chức năng.
+Chọn nhân viên và thay đổi trạng thái [source=None; target=None]
+Yêu cầu thông tin nhân viên [source=None; target=None]
+Lấy thông tin nhân viên [source=None; target=None]
+Thông tin nhân viên [source=None; target=None]
+Thông tin tài khoản và
+ trạng thái tài khoản
+Hiển thị thông tin và lựa chọn trạng thái
+Tài khoản đã ở trạng thái này
+Gửi xác nhận đổi trạng thái [source=None; target=None]
+Cập nhật trạng thái [source=None; target=None]
+Giao diện cập nhật trạng thái [source=None; target=None]
+Cập nhật trạng thái thành công [source=None; target=None]
+TaiKhoan
+[Quản lý chọn Hủy]
+Kết thúc lượt thực hiện chức năng.
+Lấy tài khoản liên kết nhân viên [source=None; target=None]
+Kết quả lấy tài khoản [source=K0oQJcj-3BtSxmbWT2Q1-3; target=nuooNhOZMvh1k4mgDGKI-55]
+break
+[Tài khoản không tồn tại hoặc không thuộc vai trò Nhân viên]
+Thông báo tk không tồn tại/sai vai trò
+Kết thúc lượt thực hiện chức năng.
+Chọn Kích hoạt/Vô hiệu hóa [source=None; target=None]
+Gửi trạng thái mới [source=None; target=None]
+So sánh trạng thái mới với hiện tại [source=nuooNhOZMvh1k4mgDGKI-56; target=nuooNhOZMvh1k4mgDGKI-56]
+Yêu cầu xác nhận thay đổi
+Hiển thị hộp thoại xác nhận
+Xác nhận hoặc Hủy thao tác [source=None; target=None]
+break
+break
+Đóng hộp thoại, quay về danh sách
+Kết quả cập nhật [source=None; target=None]
+break
+[Cập nhật thất bại]
+Giữ nguyên trạng thái, thông báo 
+Vui lòng thử lại sau
+Giữ nguyên trạng thái,
+ Thông báo không thể thay đổi trạng thái
+
+## Trang 23: SD-UC4.3
+
+break
+break
+UC.4.3 — Sửa thông tin nhân viên
+Quản lý
+Giao diện
+nhân viên
+Xử lý
+nhân viên
+NhanVien
+[Quản lý hủy]
+Kết thúc lượt thực hiện chức năng.
+[Thiếu thông tin bắt buộc và sai định dạng]
+Kết thúc lượt thực hiện chức năng.
+Chọn nhân viên và chọn Sửa [source=None; target=None]
+Yêu cầu thông tin nhân viên [source=None; target=None]
+Lấy hồ sơ nhân viên [source=None; target=None]
+Kết quả lấy hồ sơ [source=None; target=None]
+Thông tin hiện tại [source=None; target=None]
+Hiển thị form; 
+tên đăng nhập chỉ đọc [source=None; target=None]
+Chỉnh sửa thông tin 
+và chọn Lưu hoặc Hủy [source=None; target=None]
+Thông báo cập nhật thành công
+ và trả hồ sơ mới [source=None; target=None]
+Hiển thị thông báo và 
+cập nhật danh sách [source=None; target=None]
+Thông báo “Không có thay đổi”. [source=None; target=None]
+Hiển thị thông báo, 
+giữ nguyên dữ liệu. [source=None; target=None]
+[không có thay đổi]
+Kết thúc lượt thực hiện chức năng.
+break
+[Thông tin không hợp lệ]
+Hiển thị thông báo, không mở form chỉnh sửa.
+Kết thúc lượt thực hiện chức năng.
+Không tìm thấy nhân viên
+Đóng form, giữ thông tin đã lưu
+break
+Gữi mã NV và thông tin chỉnh sửa [source=None; target=None]
+Kiểm tra dữ liệu bắt buộc và định dạng [source=None; target=PkXR9hckiqMpqLBky4Ax-47]
+Hiển thị lỗi và giữ thông tin đang nhập.
+Trả thông báo các trường cần sửa
+So sánh thông tin chỉnh sửa với hồ sơ đã lấy. [source=None; target=None]
+Cập nhật hồ sơ nhân viên [source=None; target=None]
+Hồ sơ đã cập nhật [source=None; target=None]
+
+## Trang 24: SD-UC4.4
+
+Kết thúc lượt thực hiện chức năng.
+Kết thúc lượt thực hiện chức năng.
+Quản lý
+Giao diện
+nhân viên
+Xử lý
+nhân viên
+NhanVien
+TaiKhoan
+Mở Quản lý nhân viên [source=None; target=None]
+Yêu cầu danh sách nhân viên
+đang hoạt động [source=None; target=None]
+Lấy mã nhân viên và trạng thái tài khoản [source=None; target=None]
+Danh sách mã nhân viênvà trạng thái tài khoản [source=None; target=None]
+Lấy hồ sơ theo danh sách mã nhân viên [source=None; target=None]
+Danh sách hồ sơ nhân viên [source=None; target=None]
+Danh sách nhân viên kèm
+trạng thái tài khoản [source=None; target=None]
+Hiển thị danh sách,
+ô tìm kiếm và bộ lọc [source=None; target=None]
+Nhập từ khóa, chọn trạng thái
+và chọn Tìm kiếm [source=None; target=None]
+Gửi từ khóa và trạng thái [source=None; target=None]
+Lấy mã nhân viên và trạng thái tài khoản
+(vai trò Nhân viên, bộ lọc đã chọn) [source=None; target=None]
+Danh sách mã nhân viênvà trạng thái phù hợp [source=None; target=None]
+Tìm hồ sơ theo danh sách mã nhân viên và từ khóa [source=None; target=None]
+Danh sách hồ sơ phù hợp [source=None; target=None]
+Trả danh sách trống và thông báo
+“Không tìm thấy nhân viên phù hợp” [source=None; target=None]
+Hiển thị danh sách trống
+và thông báo [source=None; target=None]
+Trả danh sách kết quả
+kèm trạng thái tài khoản [source=None; target=None]
+Hiển thị danh sách kết quả [source=None; target=None]
+Chọn nhân viên xem chi tiết [source=None; target=None]
+Yêu cầu chi tiết(maNhanVien) [source=None; target=None]
+Lấy hồ sơ(maNhanVien) [source=None; target=None]
+Kết quả lấy hồ sơ [source=None; target=None]
+Thông báo
+“Không tìm thấy nhân viên” [source=None; target=None]
+Hiển thị thông báo;
+không hiển thị chi tiết [source=None; target=None]
+Lấy trạng thái tài khoản liên kết(maNhanVien) [source=None; target=None]
+Trạng thái tài khoản [source=None; target=None]
+Trả hồ sơ và trạng thái tài khoản [source=None; target=None]
+Hiển thị chi tiết nhân viên [source=None; target=None]
+[Không có kết quả phù hợp]
+break
+break
+[Không tìm thấy hồ sơ được chọn]
+UC4.4 — Tra cứu nhân viên
+
+## Trang 25: UC5.1 - Lập phiếu nhập
+
+break
+Quản lý
+Giao diện
+nhập hàng
+Xử lý
+nhập hàng
+PhieuNhap
+SanPham
+Chọn Lập phiếu nhập [source=None; target=None]
+Hiển thị form lập phiếu [source=None; target=None]
+Nhập các dòng hàng;
+chọn Lưu phiếu hoặc Hủy [source=None; target=None]
+[Quản lý chọn Hủy]
+Đóng form, không lưu phiếu;
+quay về danh sách [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Gửi các dòng hàng của phiếu [source=None; target=None]
+Kiểm tra phiếu có dòng hàng;
+kiểm tra số lượng và đơn giá [source=None; target=None]
+[Phiếu chưa có sản phẩm]
+Phiếu nhập chưa có sản phẩm;
+giữ thông tin đang nhập [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Kiểm tra sản phẩm và kích cỡ trong các dòng hàng [source=None; target=None]
+Kết quả kiểm tra sản phẩm và kích cỡ [source=None; target=None]
+[Dữ liệu dòng hàng không hợp lệ]
+Thông báo các dòng cần sửa;
+giữ thông tin đang nhập [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Tính thành tiền và tổng giá trị [source=None; target=None]
+Lưu phiếu và các dòng hàng
+ở trạng thái Chờ xác nhận [source=None; target=None]
+Phiếu nhập đã lưu [source=None; target=None]
+Lập phiếu nhập thành công;
+trả thông tin phiếu [source=None; target=None]
+Thông báo và hiển thị phiếu [source=None; target=None]
+break
+break
+UC5.1 — Lập phiếu nhập
+
+## Trang 26: UC5.2 - Xác nhận nhập hàng
+
+UC5.2 — Xác nhận nhập hàng
+Quản lý
+Giao diện
+nhập hàng
+Xử lý
+nhập hàng
+PhieuNhap
+SanPham
+LichSuTonKho
+Chọn phiếu và chọn
+Xác nhận nhập hàng [source=None; target=None]
+Yêu cầu xác nhận phiếu [source=None; target=None]
+Lấy phiếu và các dòng hàng [source=None; target=None]
+Thông tin phiếu nhập [source=None; target=None]
+Kiểm tra trạng thái
+và các dòng hàng [source=None; target=None]
+Không tìm thấy phiếu nhập [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Chỉ được xác nhận phiếu
+đang Chờ xác nhận [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Phiếu chưa đủ điều kiện xác nhận [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Thông tin phiếu và
+yêu cầu xác nhận nhập hàng [source=None; target=None]
+Hiển thị hộp thoại xác nhận [source=None; target=None]
+Chọn Xác nhận hoặc Hủy [source=None; target=None]
+Đóng hộp thoại;
+quay về chi tiết phiếu [source=None; target=None]
+Giữ nguyên phiếu và tồn kho. Kết thúc lượt thực hiện chức năng.
+Gửi xác nhận nhập hàng [source=None; target=None]
+Tăng tồn kho theo từng sản phẩm và kích cỡ trong phiếu [source=None; target=None]
+Số lượng tồn kho sau cập nhật [source=None; target=None]
+Ghi lịch sử nhập kho theo phiếu [source=None; target=None]
+Lịch sử nhập kho đã ghi nhận [source=None; target=None]
+Chuyển Đã xác nhận;
+ghi người và thời gian [source=None; target=None]
+Phiếu nhập đã xác nhận [source=None; target=None]
+Xác nhận nhập hàng thành công [source=None; target=None]
+Thông báo và cập nhật phiếu [source=None; target=None]
+Tiền điều kiện: Quản lý đã nhận và đối chiếu hàng thực tế với phiếu.
+Phiếu Đã xác nhận không được xác nhận lại hoặc hủy.
+break
+break
+[Không tìm thấy phiếu nhập]
+[Phiếu không ở trạng thái Chờ xác nhận]
+break
+[Phiếu không có dòng hàng hợp lệ]
+[Quản lý chọn Hủy]
+break
+
+## Trang 27: UC5.4 - Tra cứu phiếu nhập
+
+alt
+break
+break
+UC5.4 — Tra cứu phiếu nhập
+Giao diện
+nhập hàng
+Xử lý
+nhập hàng
+PhieuNhap
+Mở danh sách phiếu nhập [source=None; target=None]
+Yêu cầu danh sách phiếu nhập [source=None; target=None]
+Lấy danh sách mới nhất trước [source=None; target=None]
+Danh sách phiếu nhập [source=None; target=None]
+Danh sách phiếu nhập [source=None; target=None]
+Hiển thị danh sách,
+ô tìm mã phiếu và bộ lọc [source=None; target=None]
+[Chọn trực tiếp từ danh sách]
+Chọn một phiếu nhập [source=None; target=None]
+Yêu cầu chi tiết phiếu [source=None; target=None]
+Lấy phiếu và các dòng hàng [source=None; target=None]
+Kết quả lấy chi tiết phiếu [source=None; target=None]
+[Không tìm thấy phiếu được chọn]
+Không tìm thấy phiếu nhập [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả thông tin chi tiết phiếu [source=None; target=None]
+Hiển thị chi tiết phiếu nhập [source=None; target=None]
+[Thực hiện tìm kiếm hoặc lọc]
+Nhập mã phiếu, chọn trạng thái
+và chọn Tìm kiếm [source=None; target=None]
+Gửi mã phiếu và trạng thái [source=None; target=None]
+Tra cứu theo mã phiếu
+và trạng thái đã chọn [source=None; target=None]
+Danh sách phiếu phù hợp [source=None; target=None]
+[Không có phiếu phù hợp]
+Không tìm thấy phiếu nhập phù hợp;
+trả danh sách trống [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả danh sách kết quả [source=None; target=None]
+Hiển thị danh sách kết quả [source=None; target=None]
+Chọn một phiếu nhập [source=None; target=None]
+Yêu cầu chi tiết phiếu [source=None; target=None]
+Lấy phiếu và các dòng hàng [source=None; target=None]
+Kết quả lấy chi tiết phiếu [source=None; target=None]
+Không tìm thấy phiếu nhập [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả thông tin chi tiết phiếu [source=None; target=None]
+Hiển thị chi tiết phiếu nhập [source=None; target=None]
+Mã phiếu trống: chỉ lọc theo trạng thái. Bộ lọc: Chờ xác nhận / Đã xác nhận / Đã hủy / Tất cả.
+Chi tiết gồm sản phẩm, kích cỡ, số lượng, đơn giá nhập, thành tiền, tổng giá trị và trạng thái. Chỉ đọc dữ liệu.
+Quản lý / Nhân viên
+break
+[Không tìm thấy phiếu được chọn]
+Chưa có phiếu: hiển thị danh sách trống và thông báo; vẫn cho phép tìm kiếm, lọc.
+Danh sách gồm mã phiếu, ngày lập, người lập, tổng giá trị và trạng thái.
+
+## Trang 28: UC5.3 - Hủy phiếu nhập
+
+break
+break
+UC5.3 — Hủy phiếu nhập
+Quản lý
+Giao diện
+nhập hàng
+Xử lý
+nhập hàng
+PhieuNhap
+Chọn phiếu và chọn
+Hủy phiếu nhập [source=None; target=None]
+Yêu cầu hủy phiếu nhập [source=None; target=None]
+Lấy thông tin phiếu [source=None; target=None]
+Thông tin và trạng thái phiếu [source=None; target=None]
+Kiểm tra trạng thái phiếu [source=None; target=None]
+[Không tìm thấy phiếu nhập]
+Không tìm thấy phiếu nhập [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Chỉ được hủy phiếu
+đang Chờ xác nhận [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Thông tin phiếu và
+yêu cầu xác nhận hủy [source=None; target=None]
+Hiển thị hộp thoại xác nhận [source=None; target=None]
+Chọn Xác nhận hủy phiếu
+hoặc Hủy thao tác [source=None; target=None]
+Đóng hộp thoại, không hủy phiếu;
+quay về chi tiết phiếu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Gửi xác nhận hủy phiếu [source=None; target=None]
+Chuyển phiếu sang Đã hủy [source=None; target=None]
+Phiếu nhập đã hủy [source=None; target=None]
+Hủy phiếu nhập thành công [source=None; target=None]
+Thông báo và cập nhật danh sách [source=None; target=None]
+Giữ lại phiếu và các dòng hàng để tra cứu. Hủy phiếu Chờ xác nhận không làm thay đổi tồn kho.
+[Phiếu không ở trạng thái Chờ xác nhận]
+[Quản lý chọn Hủy tại hộp thoại]
+break
+
+## Trang 29: SD-UC6.1
+
+opt
+break
+ref
+UC6.1 — Lập đơn hàng
+Nhân viên
+Giao diện bán hàng
+Xử lý lập đơn
+KhachHang
+SanPham
+DonHang
+ChiTietDonHang
+Chọn Lập đơn hàng [source=None; target=None]
+Yêu cầu dữ liệu lập đơn [source=None; target=None]
+Lấy sản phẩm đang hiển thị [source=None; target=None]
+Danh sách sản phẩm đang hiển thị [source=None; target=None]
+Dữ liệu hiển 
+thị form lập đơn [source=None; target=None]
+Hiển thị form lập đơn và
+ chọn khách hàng [source=None; target=None]
+[Khách hàng chưa có hồ sơ]
+Chọn Thêm khách hàng [source=None; target=None]
+Thực hiện chức năng Thêm khách hàng
+Tạo thành công: chọn khách hàng mới cho đơn. Hủy thêm khách hàng: trở về form lập đơn, chưa ghi nhận khách hàng.
+Chọn khách hàng [source=None; target=None]
+Gửi khách hàng được chọn [source=None; target=None]
+Lấy hồ sơ khách hàng [source=None; target=None]
+Kết quả lấy hồ sơ [source=None; target=None]
+Không tìm thấy khách hàng [source=None; target=None]
+Hiển thị thông báo; không ghi
+nhận khách hàng [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Ghi nhận khách hàng cho đơn đang lập [source=None; target=None]
+Đơn đang lập đã ghi nhận khách hàng [source=None; target=None]
+Thông tin khách hàng đã chọn [source=None; target=None]
+Hiển thị khách hàng đã chọn [source=None; target=None]
+[Nhân viên chọn Hủy]
+Đóng form, không lưu đơn; 
+quay về danh sách [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Gửi khách hàng và các dòng hàng [source=None; target=None]
+Kiểm tra đã chọn khách hàng
+ và đơn có dòng hàng [source=None; target=None]
+Thông báo thông tin còn thiếu [source=None; target=None]
+Hiển thị thông báo; giữ dữ liệu
+đang nhập [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Kiểm tra số lượng từng dòng là số
+nguyên dương [source=None; target=None]
+[Có số lượng không hợp lệ]
+Thông báo các dòng có số lượng
+không hợp lệ [source=None; target=None]
+Hiển thị thông báo; giữ dữ liệu
+đang nhập [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+[Với mỗi dòng hàng]
+Lấy sản phẩm, kích cỡ, trạng thái hiển thị và giá bán [source=None; target=None]
+Thông tin sản phẩm, kích cỡ, trạng thái và giá bán [source=None; target=None]
+[Có sản phẩm hoặc kích cỡ không tồn tại, hoặc sản phẩm bị ẩn]
+Thông báo các dòng 
+sản phẩm không thể bán [source=None; target=None]
+Hiển thị thông báo; giữ dữ liệu
+đang nhập [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+[Với mỗi dòng hàng hợp lệ]
+Thêm hoặc gộp dòng theo sản phẩm và kích cỡ [source=None; target=None]
+Ghi nhận số lượng, 
+đơn giá; tính
+thành tiền [source=None; target=None]
+Thông tin dòng hàng 
+và thành tiền [source=None; target=None]
+Kết quả ghi nhận dòng hàng [source=None; target=None]
+Tính tổng tiền đơn hàng [source=None; target=None]
+Tổng tiền từ các dòng hàng [source=None; target=None]
+Ghi nhận mã đơn, người và thời điểm lập; lưu đơn Chờ thanh toán cùng các dòng hàng [source=None; target=None]
+Đơn hàng đã lưu [source=None; target=None]
+Lập đơn hàng thành công; trả
+thông tin đơn [source=None; target=None]
+Thông báo và 
+hiển thị đơn đã lưu [source=None; target=None]
+Đơn giá được lưu trong từng dòng hàng. Lập đơn chưa giảm tồn kho và chưa giữ chỗ hàng.
+break
+[Không tìm thấy khách hàng được chọn]
+Nhập sản phẩm, kích cỡ và số
+lượng; chọn Lưu đơn hoặc Hủy
+break
+[Chưa chọn khách hàng hoặc đơn chưa có sản phẩm]
+loop
+break
+break
+loop
+
+## Trang 30: SD-UC6.2
+
+loop
+break
+UC6.2 — Xác nhận thanh toán đơn hàng
+Nhân viên
+Giao diện thanh toán
+Xử lý thanh toán
+DonHang
+SanPham
+LichSuTonKho
+Chọn đơn và chọn Xác nhận
+ thanh toán [source=None; target=None]
+Yêu cầu thông tin thanh toán [source=None; target=None]
+Lấy đơn, tổng tiền, trạng thái và
+các dòng hàng [source=None; target=None]
+Thông tin đơn và các dòng hàng [source=None; target=None]
+[Không tìm thấy đơn hàng]
+Không tìm thấy đơn hàng [source=None; target=None]
+Hiển thị thông báo; 
+không mở form thanh toán [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Kiểm tra đơn Chờ thanh toán và có
+dòng hàng [source=None; target=None]
+Đơn hàng không đủ điều kiện 
+thanh toán [source=None; target=None]
+Hiển thị thông báo; giữ nguyên 
+dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả thông tin đơn và tổng tiền [source=None; target=None]
+Hiển thị form xác nhận thanh toán [source=None; target=None]
+[Nhân viên chọn Hủy]
+Đóng form; quay về chi tiết đơn [source=None; target=None]
+Giữ nguyên đơn và tồn kho. Kết thúc lượt thực hiện chức năng.
+Gửi phương thức, số tiền nhận và
+xác nhận đã nhận tiền [source=None; target=None]
+Kiểm tra thông tin xác nhận thanh
+toán [source=None; target=None]
+Thông báo các thông tin cần sửa [source=None; target=None]
+Hiển thị thông báo; giữ dữ liệu
+đang nhập [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Số tiền nhận chưa đủ [source=None; target=None]
+Hiển thị thông báo; không thay
+đổi đơn và tồn kho [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Chưa xác nhận đã nhận tiền [source=None; target=None]
+Hiển thị thông báo; chưa ghi nhận
+thanh toán [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Kiểm tra tồn theo sản phẩm, kích cỡ và số lượng [source=None; target=None]
+Kết quả kiểm tra tồn kho của dòng hàng [source=None; target=None]
+Thông báo các dòng 
+không đủ hàng [source=None; target=None]
+Hiển thị thông báo; đơn giữ Chờ
+thanh toán [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Nếu thiếu bất kỳ dòng nào: chưa giảm tồn kho của tất cả các dòng. Chỉ cập nhật sau khi toàn bộ đơn đã kiểm tra đủ hàng.
+[Với mỗi dòng hàng đã kiểm tra đủ tồn]
+Giảm tồn theo sản phẩm, kích cỡ và số lượng [source=None; target=None]
+Số lượng tồn sau cập nhật [source=None; target=None]
+Ghi lịch sử xuất kho theo đơn và dòng hàng [source=None; target=None]
+Kết quả ghi nhận lịch sử xuất kho [source=None; target=None]
+Thông tin đơn đã thanh toán [source=None; target=None]
+Thanh toán thành công; trả thông
+tin đơn [source=None; target=None]
+Hiển thị kết quả thanh toán [source=None; target=None]
+Phương thức: Tiền mặt hoặc Chuyển khoản. Với chuyển khoản, Nhân viên tự đối chiếu khoản tiền đã nhận.
+break
+Chọn phương thức, nhập tiền nhận,
+xác nhận đã nhận tiền; chọn Xác
+nhận thanh toán hoặc Hủy
+break
+[Thiếu phương thức hoặc số tiền nhận không hợp lệ]
+break
+[Số tiền nhận thấp hơn tổng tiền]
+break
+[Chưa xác nhận đã nhận tiền]
+loop
+[Với mỗi dòng hàng trong đơn]
+break
+[Có dòng hàng không đủ tồn kho]
+break
+[Đơn không Chờ thanh toán hoặc chưa có dòng hàng]
+Ghi nhận thanh toán: chuyển Đã thanh toán; lưu phương thức, số tiền nhận, người và thời điểm
+
+## Trang 31: SD-UC6.3
+
+alt
+UC6.3 — Tra cứu đơn hàng
+Nhân viên / Quản lý
+Giao diện đơn hàng
+Xử lý tra cứu đơn
+DonHang
+Mở danh sách đơn hàng [source=None; target=None]
+Yêu cầu danh sách đơn hàng [source=None; target=None]
+Tra cứu danh sách đơn mới nhất
+trước [source=None; target=None]
+Danh sách đơn hàng [source=None; target=None]
+Trả danh sách đơn [source=None; target=None]
+Hiển thị danh sách, ô tìm kiếm và
+bộ lọc [source=None; target=None]
+Danh sách gồm mã đơn, ngày lập, người lập, khách hàng, tổng tiền và trạng thái. Chưa có đơn: hiển thị danh sách trống và thông báo; vẫn giữ ô
+tìm kiếm và bộ lọc.
+[Chọn trực tiếp từ danh sách]
+Chọn một đơn hàng [source=None; target=None]
+Yêu cầu chi tiết đơn [source=None; target=None]
+Lấy thông tin đơn và các dòng
+hàng [source=None; target=None]
+Kết quả lấy chi tiết đơn [source=None; target=None]
+Không tìm thấy đơn hàng [source=None; target=None]
+Hiển thị thông báo; không hiển
+thị chi tiết [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả thông tin chi tiết đơn [source=None; target=None]
+Hiển thị chi tiết đơn [source=None; target=None]
+[Thực hiện tìm kiếm]
+Nhập điều kiện và chọn Tìm kiếm [source=None; target=None]
+Gửi mã đơn, khách hàng, khoảng
+ngày lập và trạng thái [source=None; target=None]
+Kiểm tra khoảng ngày nếu có [source=None; target=None]
+[Ngày bắt đầu sau ngày kết thúc]
+Ngày bắt đầu phải trước hoặc bằng
+ngày kết thúc [source=None; target=None]
+Hiển thị thông báo; không thực
+hiện tra cứu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Tra cứu theo các điều kiện đã nhập [source=None; target=None]
+Danh sách kết quả [source=None; target=None]
+[Không có kết quả phù hợp]
+Không tìm thấy đơn hàng phù hợp;
+trả danh sách trống [source=None; target=None]
+Hiển thị danh sách trống và thông
+báo [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả danh sách kết quả phù hợp [source=None; target=None]
+Hiển thị danh sách kết quả [source=None; target=None]
+Chọn một đơn hàng [source=None; target=None]
+Yêu cầu chi tiết đơn [source=None; target=None]
+Lấy thông tin đơn và các dòng
+hàng [source=None; target=None]
+Kết quả lấy chi tiết đơn [source=None; target=None]
+[Không tìm thấy đơn được chọn]
+Không tìm thấy đơn hàng [source=None; target=None]
+Hiển thị thông báo; không hiển
+thị chi tiết [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả thông tin chi tiết đơn [source=None; target=None]
+Hiển thị chi tiết đơn [source=None; target=None]
+Không nhập điều kiện: tra cứu toàn bộ đơn. Bộ lọc: Chờ thanh toán / Đã thanh toán / Đã hủy / Tất cả.
+Chi tiết: mã đơn, khách hàng, người và thời điểm lập, sản phẩm, kích cỡ, số lượng, đơn giá đã lưu, thành tiền, tổng tiền và trạng thái. Đơn Đã
+thanh toán hiển thị thêm thông tin thanh toán. Chỉ đọc dữ liệu.
+break
+[Không tìm thấy đơn được chọn]
+break
+break
+break
+
+## Trang 32: SD-UC6.4
+
+break
+UC6.4 — Hủy đơn hàng
+Nhân viên / Quản lý
+«boundary»
+Giao diện đơn hàng
+«control»
+Xử lý hủy đơn
+«entity»
+DonHang
+Chọn đơn và chọn Hủy đơn hàng [source=None; target=None]
+Yêu cầu hủy đơn [source=None; target=None]
+Lấy thông tin đơn [source=None; target=None]
+Thông tin và trạng thái đơn [source=None; target=None]
+[Không tìm thấy đơn hàng]
+Không tìm thấy đơn hàng [source=None; target=None]
+Hiển thị thông báo; 
+không mở hộp thoại xác nhận [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Kiểm tra đơn đang Chờ thanh toán [source=None; target=None]
+Chỉ được hủy đơn đang 
+Chờ thanh toán [source=None; target=None]
+Hiển thị thông báo; 
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả thông tin đơn và yêu cầu xác
+nhận hủy [source=None; target=None]
+Hiển thị hộp thoại xác nhận [source=None; target=None]
+[Người dùng chọn Hủy tại hộp thoại]
+Đóng hộp thoại; quay về chi tiết
+đơn [source=None; target=None]
+Không hủy đơn; giữ nguyên dữ liệu. Kết thúc lượt thực hiện chức năng.
+Gửi xác nhận hủy đơn [source=None; target=None]
+Hủy đơn; ghi người hủy và thời
+điểm hủy [source=None; target=None]
+Đơn ở trạng thái Đã hủy [source=None; target=None]
+Hủy đơn hàng thành công; trả
+trạng thái mới [source=None; target=None]
+Hiển thị thông báo và cập nhật
+danh sách [source=None; target=None]
+Giữ lại đơn và các dòng hàng để tra cứu. Đơn Chờ thanh toán chưa trừ tồn, nên hủy đơn không hoàn kho. Đơn Đã hủy không tính vào doanh thu và số
+lượng bán.
+break
+break
+[Đơn không ở trạng thái Chờ thanh toán]
+Chọn Xác nhận hủy đơn hoặc Hủy thao tác
+
+## Trang 33: SD-UC7.1 - Tra cứu tồn kho
+
+UC7.1 — Tra cứu tồn kho
+Quản lý
+Giao diện
+tồn kho
+Xử lý
+tồn kho
+SanPham
+break
+[Kho chưa có sản phẩm]
+break
+[Không có sản phẩm phù hợp]
+Chọn Quản lý tồn kho [source=None; target=None]
+Yêu cầu danh sách tồn kho [source=None; target=None]
+Lấy tồn theo sản phẩm,
+kích cỡ (kể cả sản phẩm Ẩn) [source=None; target=None]
+Danh sách tồn kho [source=None; target=None]
+Không có dữ liệu tồn kho;
+trả danh sách trống [source=None; target=None]
+Hiển thị danh sách trống
+và thông báo "Không tồn
+tại dữ liệu" [source=None; target=None]
+Chức năng cuối cùng đã được thực hiện.
+Xác định trạng thái tồn
+(Còn hàng, Sắp hết, Hết hàng)
+Trả danh sách tồn kho
+và trạng thái tồn [source=None; target=None]
+Hiển thị danh sách,
+ô tìm kiếm và bộ lọc [source=None; target=None]
+Nhập mã hoặc tên, chọn bộ
+lọc và chọn Tìm kiếm [source=None; target=None]
+Gửi từ khóa và bộ lọc
+trạng thái tồn [source=None; target=None]
+Không nhập từ khóa: chỉ áp dụng bộ lọc trạng thái tồn đã chọn; chọn Tất cả thì hiển thị toàn bộ danh sách tồn kho.
+Tiếp tục tại bước 6.
+Truy vấn tồn kho theo
+từ khóa và bộ lọc [source=None; target=None]
+Danh sách tồn kho phù hợp [source=None; target=None]
+Không tìm thấy sản phẩm
+phù hợp; trả danh sách trống [source=None; target=None]
+Hiển thị danh sách trống
+và thông báo [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Trả danh sách kết quả [source=None; target=None]
+Hiển thị danh sách kết quả [source=None; target=None]
+Chỉ đọc dữ liệu: số lượng tồn kho và dữ liệu sản phẩm không thay đổi; sản phẩm Ẩn vẫn được theo dõi (có nhãn "Ẩn").
+Bộ lọc trạng thái tồn: Tất cả / Sắp hết / Hết hàng.
+
+## Trang 34: SD-UC7.2 - Điều chỉnh tồn kho
+
+UC7.2 — Điều chỉnh tồn kho
+Quản lý
+Giao diện
+tồn kho
+Xử lý
+tồn kho
+SanPham
+LichSuTonKho
+break
+[Không tìm thấy sản phẩm hoặc kích cỡ]
+break
+[Quản lý chọn Hủy]
+break
+[Số lượng thực tế không hợp lệ]
+break
+[Số lượng thực tế bằng số lượng tồn hiện tại]
+break
+[Chưa nhập lý do điều chỉnh]
+Chọn sản phẩm, kích cỡ và
+chọn Điều chỉnh tồn kho [source=None; target=None]
+Yêu cầu điều chỉnh tồn kho [source=None; target=None]
+Lấy thông tin tồn kho theo
+sản phẩm và kích cỡ [source=None; target=None]
+Thông tin tồn kho [source=None; target=None]
+Kiểm tra sản phẩm
+và kích cỡ tồn tại
+Không tìm thấy sản phẩm [source=None; target=None]
+Hiển thị thông báo;
+giữ nguyên dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Thông tin tồn hiện tại [source=None; target=None]
+Hiển thị form điều chỉnh
+(tồn hiện tại, số lượng
+thực tế, lý do) [source=None; target=None]
+Nhập số lượng thực tế, lý do;
+chọn Lưu hoặc Hủy [source=None; target=None]
+Đóng form, giữ nguyên tồn;
+quay về danh sách tồn kho [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Gửi số lượng thực tế và lý do [source=None; target=None]
+Kiểm tra số lượng thực tế
+và lý do điều chỉnh
+Số lượng thực tế phải là
+số nguyên không âm [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đang nhập [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Số lượng không thay đổi
+so với tồn hiện tại [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đang nhập [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Vui lòng nhập
+lý do điều chỉnh [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đang nhập [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Cập nhật tồn theo
+số lượng thực tế [source=None; target=None]
+Số lượng tồn sau cập nhật [source=None; target=None]
+Ghi lịch sử điều chỉnh (số lượng trước/sau,
+lý do, người thực hiện, thời gian) [source=None; target=None]
+Lịch sử điều chỉnh đã ghi nhận [source=None; target=None]
+Điều chỉnh tồn kho thành
+công; trả tồn mới và
+trạng thái tồn [source=None; target=None]
+Thông báo thành công, hiển
+thị số lượng tồn mới và
+trạng thái tồn đã cập nhật [source=None; target=None]
+Tiền điều kiện: sản phẩm và kích cỡ tồn tại, kể cả sản phẩm Ẩn.
+Hủy hoặc thông tin không hợp lệ: tồn giữ nguyên, không ghi lịch sử điều chỉnh.
+
+## Trang 35: SD-UC8.1 - Thống kê doanh thu
+
+UC8.1 — Thống kê doanh thu
+Quản lý
+Giao diện
+thống kê
+Xử lý
+thống kê
+DonHang
+ChiTietDonHang
+break
+[Quản lý chọn Hủy]
+break
+[Chưa chọn đủ khoảng thời gian]
+break
+[Khoảng thời gian không hợp lệ]
+break
+[Không có đơn Đã thanh toán trong khoảng thời gian]
+Chọn Thống kê và báo cáo,
+chọn Thống kê doanh thu [source=None; target=None]
+Hiển thị form chọn
+khoảng thời gian [source=None; target=None]
+Chọn khoảng thời gian,
+chọn Xem thống kê
+hoặc Hủy [source=None; target=None]
+Đóng form; quay về
+Thống kê và báo cáo [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Gửi khoảng thời gian
+đã chọn [source=None; target=None]
+Kiểm tra khoảng thời gian
+đầy đủ và hợp lệ
+Chưa chọn đủ
+khoảng thời gian [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đã chọn [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Ngày bắt đầu sau
+ngày kết thúc [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đã chọn [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Lấy các đơn Đã thanh toán
+trong khoảng thời gian [source=None; target=None]
+Danh sách đơn
+Đã thanh toán [source=None; target=None]
+Lấy các dòng hàng (số lượng,
+đơn giá đã lưu) của các đơn [source=None; target=None]
+Dòng hàng của các đơn [source=None; target=None]
+Doanh thu bằng 0, số đơn
+bằng 0; không có dữ liệu [source=None; target=None]
+Hiển thị doanh thu 0 và
+thông báo không có dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Tính tổng doanh thu, số đơn
+và doanh thu từng ngày
+Trả tổng doanh thu, số đơn
+và doanh thu theo ngày [source=None; target=None]
+Hiển thị tổng doanh thu,
+số đơn và doanh thu
+theo từng ngày [source=None; target=None]
+Chỉ tính các đơn Đã thanh toán, theo thời điểm thanh toán và đơn giá lưu trong đơn; đơn Chờ thanh toán và Đã hủy không được tính.
+Chỉ đọc dữ liệu: đơn hàng và số lượng tồn kho không thay đổi.
+
+## Trang 36: SD-UC8.2 - Thống kê sản phẩm bán ra
+
+UC8.2 — Thống kê sản phẩm bán ra
+Quản lý
+Giao diện
+thống kê
+Xử lý
+thống kê
+DonHang
+ChiTietDonHang
+break
+[Quản lý chọn Hủy]
+break
+[Chưa chọn đủ khoảng thời gian]
+break
+[Khoảng thời gian không hợp lệ]
+break
+[Không có đơn Đã thanh toán trong khoảng thời gian]
+Chọn Thống kê
+sản phẩm bán ra [source=None; target=None]
+Hiển thị form chọn
+khoảng thời gian [source=None; target=None]
+Chọn khoảng thời gian,
+chọn Xem thống kê
+hoặc Hủy [source=None; target=None]
+Đóng form; quay về
+Thống kê và báo cáo [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Gửi khoảng thời gian
+đã chọn [source=None; target=None]
+Kiểm tra khoảng thời gian
+đầy đủ và hợp lệ
+Chưa chọn đủ
+khoảng thời gian [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đã chọn [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Ngày bắt đầu sau
+ngày kết thúc [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đã chọn [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Lấy các đơn Đã thanh toán
+trong khoảng thời gian [source=None; target=None]
+Danh sách đơn
+Đã thanh toán [source=None; target=None]
+Lấy các dòng hàng theo
+sản phẩm và kích cỡ [source=None; target=None]
+Dòng hàng đã bán [source=None; target=None]
+Tổng số lượng bán bằng 0;
+không có dữ liệu [source=None; target=None]
+Hiển thị kết quả trống và
+thông báo không có dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Tổng hợp số lượng bán và thành tiền
+theo sản phẩm, kích cỡ
+Trả danh sách bán ra
+(mặc định giảm dần) [source=None; target=None]
+Hiển thị bảng sản phẩm
+và tổng số lượng bán ra [source=None; target=None]
+Chọn sắp xếp tăng dần
+hoặc giảm dần [source=None; target=None]
+Gửi thứ tự sắp xếp
+theo số lượng bán [source=None; target=None]
+Sắp xếp lại danh sách
+theo số lượng bán
+Trả danh sách
+đã sắp xếp [source=None; target=None]
+Hiển thị danh sách
+đã sắp xếp [source=None; target=None]
+Chỉ tính các đơn Đã thanh toán, theo thời điểm thanh toán và đơn giá lưu trong đơn; đơn Chờ thanh toán và Đã hủy không được tính.
+Chỉ đọc dữ liệu: đơn hàng và số lượng tồn kho không thay đổi.
+
+## Trang 37: SD-UC8.3 - Thống kê tồn kho
+
+UC8.3 — Thống kê tồn kho
+Quản lý
+Giao diện
+thống kê
+Xử lý
+thống kê
+SanPham
+break
+[Kho chưa có sản phẩm]
+Chọn Thống kê tồn kho [source=None; target=None]
+Yêu cầu thống kê tồn kho [source=None; target=None]
+Lấy tồn hiện tại theo sản
+phẩm, kích cỡ (kể cả Ẩn) [source=None; target=None]
+Danh sách tồn kho [source=None; target=None]
+Chỉ tiêu bằng 0;
+danh sách trống [source=None; target=None]
+Hiển thị chỉ tiêu bằng 0,
+danh sách trống và
+thông báo "Không có
+dữ liệu tồn tại" [source=None; target=None]
+Chức năng cuối cùng đã được thực hiện.
+Xác định trạng thái tồn
+(Còn hàng, Sắp hết, Hết hàng)
+Tổng hợp số mặt hàng theo trạng thái
+và tổng số lượng tồn
+Trả bảng tổng hợp và
+danh sách cảnh báo [source=None; target=None]
+Hiển thị bảng tổng hợp
+(số mặt hàng theo trạng thái,
+tổng số lượng tồn) [source=None; target=None]
+Hiển thị danh sách cảnh báo
+Sắp hết và Hết hàng [source=None; target=None]
+Không có sản phẩm Sắp hết hoặc Hết hàng: hiển thị thông báo "Không có sản phẩm cần cảnh báo tồn kho"; bảng tổng hợp vẫn được hiển thị.
+Báo cáo phản ánh số lượng tồn hiện tại; chỉ đọc dữ liệu. Mỗi kích cỡ của một sản phẩm được tính là một mặt hàng.
+
+## Trang 38: SD-UC8.4 - Thống kê khách hàng mua nhiều nhất
+
+UC8.4 — Thống kê khách hàng mua nhiều nhất
+Quản lý
+Giao diện
+thống kê
+Xử lý
+thống kê
+DonHang
+KhachHang
+break
+[Quản lý chọn Hủy]
+break
+[Chưa chọn đủ khoảng thời gian]
+break
+[Khoảng thời gian không hợp lệ]
+break
+[Không có đơn Đã thanh toán trong khoảng thời gian]
+Chọn Thống kê khách
+hàng mua nhiều nhất [source=None; target=None]
+Hiển thị form chọn
+khoảng thời gian [source=None; target=None]
+Chọn khoảng thời gian,
+chọn Xem thống kê
+hoặc Hủy [source=None; target=None]
+Đóng form; quay về
+Thống kê và báo cáo [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Gửi khoảng thời gian
+đã chọn [source=None; target=None]
+Kiểm tra khoảng thời gian
+đầy đủ và hợp lệ
+Chưa chọn đủ
+khoảng thời gian [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đã chọn [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Ngày bắt đầu sau
+ngày kết thúc [source=None; target=None]
+Hiển thị thông báo;
+giữ thông tin đã chọn [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Lấy các đơn Đã thanh toán
+trong khoảng thời gian [source=None; target=None]
+Danh sách đơn
+Đã thanh toán [source=None; target=None]
+Lấy thông tin khách hàng
+của các đơn [source=None; target=None]
+Thông tin khách hàng [source=None; target=None]
+Không có dữ liệu thống kê;
+trả kết quả trống [source=None; target=None]
+Hiển thị kết quả trống và
+thông báo không có dữ liệu [source=None; target=None]
+Kết thúc lượt thực hiện chức năng.
+Tổng hợp số đơn, tổng giá trị mua theo
+khách hàng; xếp hạng giảm dần
+Trả danh sách xếp hạng
+khách hàng [source=None; target=None]
+Hiển thị bảng xếp hạng (thứ
+hạng, mã, họ tên, số điện
+thoại, số đơn, tổng giá trị) [source=None; target=None]
+Chỉ tính các đơn Đã thanh toán; xếp hạng theo tổng giá trị mua; đơn Chờ thanh toán và Đã hủy không được tính.
+Chỉ đọc dữ liệu: khách hàng, đơn hàng và số lượng tồn kho không thay đổi.
+
+## Trang 39: Class - Entity theo SD
+
+CLASS DIAGRAM — ENTITY THEO SD UC1–UC8
+TaiKhoan
+- maTaiKhoan: long
+- maNhanVien: long
+- tenDangNhap: String
+- matKhau: String
+- vaiTro: String
+- trangThai: String
++ xacThucDangNhap(tenDangNhap: String, matKhau: String): TaiKhoan?
++ kiemTraTenDangNhapTonTai(tenDangNhap: String): boolean
++ taoTaiKhoanLienKet(maNhanVien: long, tenDangNhap: String, matKhau: String): TaiKhoan
++ layTaiKhoanLienKet(maNhanVien: long): TaiKhoan?
++ capNhatTrangThai(maTaiKhoan: long, trangThaiMoi: String): boolean
++ layDanhSachTheoVaiTroVaTrangThai(vaiTro: String, trangThai: String): List<TaiKhoan>
++ layTrangThaiTaiKhoan(maNhanVien: long): String
+NhanVien
+- maNhanVien: long
+- email: String
+- hoTen: String
+- soDienThoai: String
+- chucVu: String
+- ngayVaoLam: Date
++ taoHoSo(hoTen: String, soDienThoai: String, email: String, chucVu: String, ngayVaoLam: Date): NhanVien
++ layHoSo(maNhanVien: long): NhanVien?
++ capNhatHoSo(maNhanVien: long, thongTin: NhanVien): NhanVien
++ layTheoDanhSachMa(dsMaNhanVien: List<long>): List<NhanVien>
++ timHoSo(dsMaNhanVien: List<long>, tuKhoa: String): List<NhanVien>
+KhachHang
+- maKhachHang: long
+- hoTen: String
+- soDienThoai: String
+- diaChi: String
++ kiemTraTrungLap(thongTin: KhachHang, maLoaiTru: long?): boolean
++ luuHoSoMoi(thongTin: KhachHang): KhachHang
++ layHoSo(maKhachHang: long): KhachHang?
++ capNhatThongTin(maKhachHang: long, thongTin: KhachHang): KhachHang
++ layDanhSach(): List<KhachHang>
++ timTheoDieuKien(tuKhoa: String): List<KhachHang>
++ layTheoCacDonHang(dsMaKhachHang: List<long>): List<KhachHang>
+SanPham
+- maSanPham: String
+- tenSanPham: String
+- loaiSanPham: String
+- donViTinh: String
+- giaBan: decimal
+- moTa: String
+- hinhAnh: String
+- hienThi: boolean
+- nguongCanhBao: int = 5
+- tonTheoKichCo: Map<String, int>
++ kiemTraMaTonTai(maSanPham: String): boolean
++ luuSanPhamVaKichCo(thongTin: SanPham): SanPham
++ layThongTin(maSanPham: String): SanPham?
++ capNhatThongTin(maSanPham: String, thongTin: SanPham): SanPham
++ capNhatTrangThaiHienThi(maSanPham: String, hienThi: boolean): boolean
++ layDanhSach(): List<SanPham>
++ timTheoDieuKien(ma: String?, ten: String?, loai: String?): List<SanPham>
++ layDanhSachDangHienThi(): List<SanPham>
++ layTheoKichCo(maSanPham: String, kichCo: String): SanPham?
++ kiemTraSanPhamVaKichCo(maSanPham: String, kichCo: String): boolean
++ layTonKho(tuKhoa: String?, trangThaiTon: String?): List<SanPham>
++ kiemTraDuTon(maSanPham: String, kichCo: String, soLuong: int): boolean
++ tangTon(maSanPham: String, kichCo: String, soLuong: int): int
++ giamTon(maSanPham: String, kichCo: String, soLuong: int): int
++ dieuChinhTon(maSanPham: String, kichCo: String, soLuongThucTe: int): int
+PhieuNhap
+- maPhieuNhap: long
+- maNguoiLap: long
+- ngayLap: DateTime
+- trangThai: String
+- tongGiaTri: decimal
+- maNguoiXacNhan: long?
+- thoiDiemXacNhan: DateTime?
+- dongHang: List<tuple>
++ luuPhieuVaDongHang(thongTin: PhieuNhap): PhieuNhap
++ layChiTiet(maPhieuNhap: long): PhieuNhap?
++ layDanhSachMoiNhat(): List<PhieuNhap>
++ traCuu(maPhieuNhap: long?, trangThai: String?): List<PhieuNhap>
++ huyPhieu(maPhieuNhap: long): PhieuNhap
++ xacNhanNhapHang(maPhieuNhap: long, maNguoiXacNhan: long, thoiDiem: DateTime): PhieuNhap
+DonHang
+- maDonHang: long
+- maKhachHang: long
+- maNguoiLap: long
+- thoiDiemLap: DateTime
+- trangThai: String
+- tongTien: decimal
+- phuongThucThanhToan: String?
+- soTienNhan: decimal?
+- maNguoiThanhToan: long
+- thoiDiemThanhToan: DateTime?
+- maNguoiHuy: long?
+- thoiDiemHuy: DateTime?
+- cacDongHang: List<ChiTietDonHang>
++ ghiNhanKhachHang(maKhachHang: long): void
++ themHoacGopDong(maSanPham: String, kichCo: String, soLuong: int, donGia: decimal): ChiTietDonHang
++ tinhTongTien(): decimal
++ luuDonChoThanhToan(maNguoiLap: long, thoiDiemLap: DateTime): DonHang
++ layChiTiet(maDonHang: long): DonHang?
++ layDanhSachMoiNhat(): List<DonHang>
++ traCuu(maDon: long?, maKhach: long?, tuNgay: Date?, denNgay: Date?, trangThai: String?): List<DonHang>
++ layDonDaThanhToan(tuNgay: Date?, denNgay: Date?, maKhachHang: long?): List<DonHang>
++ ghiNhanThanhToan(phuongThuc: String, soTienNhan: decimal, maNguoi: long, thoiDiem: DateTime): DonHang
++ huyDon(maDonHang: long, maNguoiHuy: long, thoiDiemHuy: DateTime): DonHang
+ChiTietDonHang
+- maDonHang: long
+- maSanPham: String
+- kichCo: String
+- soLuong: int
+- donGiaBan: decimal
+- thanhTien: decimal
++ ghiNhanSoLuongVaDonGia(soLuong: int, donGia: decimal): ChiTietDonHang
++ tinhThanhTien(): decimal
++ layTheoCacDonHang(dsMaDonHang: List<long>): List<ChiTietDonHang>
+LichSuTonKho
+- maBienDong: long
+- maSanPham: String
+- kichCo: String
+- loaiBienDong: String
+- soLuongTruoc: int
+- soLuongSau: int
+- lyDo: String?
+- maNguoiThucHien: long
+- thoiDiem: DateTime
+- maPhieuNhap: long?
+- maDonHang: long?
++ ghiNhapKho(maPhieu: long, maSP: String, kichCo: String, truoc: int, sau: int, maNguoi: long, luc: DateTime): LichSuTonKho
++ ghiXuatKho(maDon: long, maSP: String, kichCo: String, truoc: int, sau: int, maNguoi: long, luc: DateTime): LichSuTonKho
++ ghiDieuChinh(maSP: String, kichCo: String, truoc: int, sau: int, lyDo: String, maNguoi: long, luc: DateTime): LichSuTonKho
+tài khoản của nhân viên [source=class_TaiKhoan; target=class_NhanVien]
+1
+1
+mua hàng [source=class_KhachHang; target=class_DonHang]
+1
+0..*
+lập đơn [source=class_NhanVien; target=class_DonHang]
+1
+0..*
+xác nhận thanh toán [source=class_NhanVien; target=class_DonHang]
+0..1
+0..*
+hủy đơn [source=class_NhanVien; target=class_DonHang]
+0..1
+0..*
+lập phiếu nhập [source=class_NhanVien; target=class_PhieuNhap]
+1
+0..*
+xác nhận nhập hàng [source=class_NhanVien; target=class_PhieuNhap]
+0..1
+0..*
+gồm các dòng hàng [source=class_DonHang; target=class_ChiTietDonHang]
+1
+1..*
+sản phẩm của dòng bán [source=class_SanPham; target=class_ChiTietDonHang]
+1
+0..*
+biến động của sản phẩm [source=class_SanPham; target=class_LichSuTonKho]
+1
+0..*
+chứa sản phẩm qua dòng nhập [source=class_PhieuNhap; target=class_SanPham]
+0..*
+1..*
+nguồn nhập kho [source=class_PhieuNhap; target=class_LichSuTonKho]
+0..1
+0..*
+nguồn bán hàng [source=class_DonHang; target=class_LichSuTonKho]
+0..1
+0..*
+người thực hiện biến động [source=class_NhanVien; target=class_LichSuTonKho]
+1
+0..*
+
+## Trang 40: lược đồ CSDL
+
+TaiKhoan
+PK
+maTaiKhoan : BIGINT
+FK, UQ
+maNhanVien : BIGINT
+UQ
+tenDangNhap : VARCHAR(100)
+matKhau : VARCHAR(255)
+vaiTro : VARCHAR(20)
+trangThai : VARCHAR(20)
+NhanVien
+PK
+maNhanVien : BIGINT
+hoTen : VARCHAR(150)
+soDienThoai : VARCHAR(20)
+email : VARCHAR(254)
+chucVu : VARCHAR(100)
+ngayVaoLam : DATE
+PhieuNhap
+PK
+maPhieuNhap : BIGINT
+FK
+maNguoiLap : BIGINT
+ngayLap : DATETIME
+trangThai : VARCHAR(20)
+tongGiaTri : DECIMAL(18,2)
+FK
+maNguoiXacNhan : BIGINT NULL
+thoiDiemXacNhan : DATETIME NULL
+ChiTietPhieuNhap
+PK, FK
+maPhieuNhap : BIGINT
+PK
+soDong : INT
+FK
+maSanPham : VARCHAR(30)
+FK
+kichCo : VARCHAR(50)
+soLuong : INT
+donGiaNhap : DECIMAL(18,2)
+thanhTien : DECIMAL(18,2)
+KhachHang
+PK
+maKhachHang : BIGINT
+hoTen : VARCHAR(150)
+soDienThoai : VARCHAR(20)
+diaChi : VARCHAR(255)
+DonHang
+PK
+maDonHang : BIGINT
+FK
+maKhachHang : BIGINT
+FK
+maNguoiLap : BIGINT
+thoiDiemLap : DATETIME
+trangThai : VARCHAR(20)
+tongTien : DECIMAL(18,2)
+phuongThucThanhToan : VARCHAR(20) NULL
+soTienNhan : DECIMAL(18,2) NULL
+FK
+maNguoiThanhToan : BIGINT NULL
+thoiDiemThanhToan : DATETIME NULL
+FK
+maNguoiHuy : BIGINT NULL
+thoiDiemHuy : DATETIME NULL
+ChiTietDonHang
+PK, FK
+maDonHang : BIGINT
+PK, FK
+maSanPham : VARCHAR(30)
+PK, FK
+kichCo : VARCHAR(50)
+soLuong : INT
+donGiaBan : DECIMAL(18,2)
+thanhTien : DECIMAL(18,2)
+SanPham
+PK
+maSanPham : VARCHAR(30)
+tenSanPham : VARCHAR(150)
+loaiSanPham : VARCHAR(100)
+donViTinh : VARCHAR(30)
+giaBan : DECIMAL(18,2)
+moTa : TEXT
+hinhAnh : VARCHAR(500)
+hienThi : BOOLEAN
+nguongCanhBao : INT DEFAULT 5
+SanPhamKichCo
+PK, FK
+maSanPham : VARCHAR(30)
+PK
+kichCo : VARCHAR(50)
+soLuongTon : INT
+LichSuTonKho
+PK
+maBienDong : BIGINT
+FK
+maSanPham : VARCHAR(30)
+FK
+kichCo : VARCHAR(50)
+loaiBienDong : VARCHAR(20)
+soLuongTruoc : INT
+soLuongSau : INT
+lyDo : VARCHAR(500) NULL
+FK
+maNguoiThucHien : BIGINT
+thoiDiem : DATETIME
+FK
+maPhieuNhap : BIGINT NULL
+FK
+maDonHang : BIGINT NULL

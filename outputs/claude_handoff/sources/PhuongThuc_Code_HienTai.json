@@ -1,0 +1,132 @@
+[
+  {
+    "file": "src\\ooad\\dependencies.py",
+    "name": "get_session",
+    "line": 13
+  },
+  {
+    "file": "src\\ooad\\dependencies.py",
+    "name": "get_product_service",
+    "line": 20
+  },
+  {
+    "file": "src\\ooad\\main.py",
+    "name": "create_app",
+    "line": 18
+  },
+  {
+    "file": "src\\ooad\\main.py",
+    "name": "lifespan",
+    "line": 25
+  },
+  {
+    "file": "src\\ooad\\main.py",
+    "name": "health",
+    "line": 41
+  },
+  {
+    "file": "src\\ooad\\controllers\\product_controller.py",
+    "name": "list_products",
+    "line": 14
+  },
+  {
+    "file": "src\\ooad\\controllers\\product_controller.py",
+    "name": "create_product",
+    "line": 27
+  },
+  {
+    "file": "src\\ooad\\controllers\\product_controller.py",
+    "name": "get_product",
+    "line": 37
+  },
+  {
+    "file": "src\\ooad\\controllers\\web_controller.py",
+    "name": "home",
+    "line": 16
+  },
+  {
+    "file": "src\\ooad\\core\\database.py",
+    "name": "build_engine",
+    "line": 13
+  },
+  {
+    "file": "src\\ooad\\core\\database.py",
+    "name": "_enable_sqlite_foreign_keys",
+    "line": 22
+  },
+  {
+    "file": "src\\ooad\\core\\error_handlers.py",
+    "name": "domain_error_handler",
+    "line": 14
+  },
+  {
+    "file": "src\\ooad\\core\\error_handlers.py",
+    "name": "register_error_handlers",
+    "line": 30
+  },
+  {
+    "file": "src\\ooad\\domain\\product.py",
+    "name": "__post_init__",
+    "line": 19
+  },
+  {
+    "file": "src\\ooad\\domain\\product_repository.py",
+    "name": "get",
+    "line": 11
+  },
+  {
+    "file": "src\\ooad\\domain\\product_repository.py",
+    "name": "list_visible",
+    "line": 15
+  },
+  {
+    "file": "src\\ooad\\domain\\product_repository.py",
+    "name": "add",
+    "line": 19
+  },
+  {
+    "file": "src\\ooad\\repositories\\sqlalchemy_product_repository.py",
+    "name": "__init__",
+    "line": 15
+  },
+  {
+    "file": "src\\ooad\\repositories\\sqlalchemy_product_repository.py",
+    "name": "_to_entity",
+    "line": 19
+  },
+  {
+    "file": "src\\ooad\\repositories\\sqlalchemy_product_repository.py",
+    "name": "get",
+    "line": 22
+  },
+  {
+    "file": "src\\ooad\\repositories\\sqlalchemy_product_repository.py",
+    "name": "list_visible",
+    "line": 27
+  },
+  {
+    "file": "src\\ooad\\repositories\\sqlalchemy_product_repository.py",
+    "name": "add",
+    "line": 38
+  },
+  {
+    "file": "src\\ooad\\services\\product_service.py",
+    "name": "__init__",
+    "line": 13
+  },
+  {
+    "file": "src\\ooad\\services\\product_service.py",
+    "name": "create",
+    "line": 16
+  },
+  {
+    "file": "src\\ooad\\services\\product_service.py",
+    "name": "get",
+    "line": 23
+  },
+  {
+    "file": "src\\ooad\\services\\product_service.py",
+    "name": "list_visible",
+    "line": 30
+  }
+]

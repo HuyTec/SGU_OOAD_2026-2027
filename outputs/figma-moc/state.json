@@ -1,0 +1,64 @@
+{
+  "fileKey": "yP9ma6PoT53guE31eaGc7H",
+  "sessionId": "610588aa-483c-40a5-924e-0e49677f0b90",
+  "foundation": {
+    "pageId": "0:1",
+    "components": {
+      "primary": "2:39",
+      "secondary": "2:41",
+      "danger": "2:43",
+      "ghost": "2:45",
+      "input": "2:47",
+      "select": "2:51",
+      "success": "2:56",
+      "pending": "2:58",
+      "cancelled": "2:60",
+      "neutral": "2:62",
+      "notice": "2:64",
+      "error": "2:66",
+      "empty": "2:68",
+      "row": "2:71",
+      "tablehead": "2:84",
+      "nav": "2:97",
+      "navActive": "2:99",
+      "header": "2:101",
+      "sidebar0": "2:108",
+      "sidebar1": "2:128",
+      "sidebar2": "2:148",
+      "sidebar3": "2:168",
+      "sidebar4": "2:188",
+      "sidebar5": "2:208",
+      "sidebar6": "2:228",
+      "dialog": "2:248"
+    },
+    "variables": {
+      "brand": "VariableID:2:16",
+      "dark": "VariableID:2:17",
+      "ink": "VariableID:2:18",
+      "muted": "VariableID:2:19",
+      "bg": "VariableID:2:20",
+      "white": "VariableID:2:21",
+      "border": "VariableID:2:22",
+      "soft": "VariableID:2:23",
+      "danger": "VariableID:2:24",
+      "dangerSoft": "VariableID:2:25",
+      "warning": "VariableID:2:26",
+      "warningSoft": "VariableID:2:27"
+    },
+    "spacing": {
+      "8": "VariableID:2:28",
+      "12": "VariableID:2:29",
+      "16": "VariableID:2:30",
+      "24": "VariableID:2:31",
+      "32": "VariableID:2:32"
+    },
+    "radius": "VariableID:2:33",
+    "styles": {
+      "body": "S:bf95d4fede7b176161f523509831ec2468ba4b95,",
+      "label": "S:2f3c325f07349dda6bb781ebab0664d665713563,",
+      "heading": "S:afcec53ffaf59ad51a62705d950060036df7ff2d,",
+      "caption": "S:ffe4528e02e43332d063b2bbc8dba65524879e0a,",
+      "section": "S:7e2dd700a6e42ae2597addfa78a5acbf398b665d,"
+    }
+  }
+}

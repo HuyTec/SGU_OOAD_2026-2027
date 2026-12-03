@@ -1,0 +1,240 @@
+{
+  "frames": {
+    "UC2_SauAn": "8:4451",
+    "UC2_SauThem": "8:4581",
+    "UC2_ChiTietMoi": "8:4724",
+    "UC3_SauThem": "8:4796",
+    "UC4.4_SauVoHieuHoa": "8:4894",
+    "UC4.4_SauKichHoat": "8:4972",
+    "UC4.3_SuaNV004": "8:5050",
+    "UC4.3_KhongThayDoiNV004": "8:5122",
+    "UC5.4_SauXacNhan": "8:5162",
+    "UC5.4_SauHuy": "8:5229",
+    "UC2_DanhSach_NhanVien": "8:5296",
+    "UC2_ChiTiet_NhanVien": "8:5416",
+    "UC3_DanhSach_NhanVien": "8:5490",
+    "UC3_Them_NhanVien": "8:5555",
+    "UC3_SauThem_NhanVien": "8:5605",
+    "UC3_ChiTiet_NhanVien": "8:5677",
+    "UC5.4_DanhSach_NhanVien": "8:5740",
+    "UC5.4_ChiTiet_NhanVien": "8:5808",
+    "UC6.3_SauThanhToan": "8:5886",
+    "UC6.3_SauHuy": "8:5945"
+  },
+  "links": [
+    {
+      "from": "8:4496",
+      "to": "UC2_Them"
+    },
+    {
+      "from": "8:4513",
+      "to": "UC2_ChiTietAn"
+    },
+    {
+      "from": "8:4626",
+      "to": "UC2_Them"
+    },
+    {
+      "from": "8:4643",
+      "to": "UC2_ChiTietMoi"
+    },
+    {
+      "from": "8:4794",
+      "to": "UC2_SauThem"
+    },
+    {
+      "from": "8:5118",
+      "to": "UC4.4_ChiTietVoHieuHoa"
+    },
+    {
+      "from": "8:5120",
+      "to": "UC4.3_KhongThayDoiNV004"
+    },
+    {
+      "from": "8:5160",
+      "to": "UC4.4_ChiTietVoHieuHoa"
+    },
+    {
+      "from": "8:5213",
+      "to": "UC5.2_DaXacNhan"
+    },
+    {
+      "from": "8:5280",
+      "to": "UC5.3_DaHuy"
+    },
+    {
+      "from": "8:5348",
+      "to": "UC2_ChiTiet_NhanVien"
+    },
+    {
+      "from": "8:5488",
+      "to": "UC2_DanhSach_NhanVien"
+    },
+    {
+      "from": "8:5522",
+      "to": "UC3_Them_NhanVien"
+    },
+    {
+      "from": "8:5539",
+      "to": "UC3_ChiTiet_NhanVien"
+    },
+    {
+      "from": "8:5601",
+      "to": "UC3_DanhSach_NhanVien"
+    },
+    {
+      "from": "8:5603",
+      "to": "UC3_SauThem_NhanVien"
+    },
+    {
+      "from": "8:5661",
+      "to": "UC3_ChiTiet_NhanVien"
+    },
+    {
+      "from": "8:5706",
+      "to": "UC3_DanhSach_NhanVien"
+    },
+    {
+      "from": "8:5724",
+      "to": "UC6_DaThanhToan"
+    },
+    {
+      "from": "8:5792",
+      "to": "UC5.4_ChiTiet_NhanVien"
+    },
+    {
+      "from": "8:5884",
+      "to": "UC5.4_DanhSach_NhanVien"
+    },
+    {
+      "from": "8:5929",
+      "to": "UC6_DaThanhToan"
+    },
+    {
+      "from": "8:5988",
+      "to": "UC6.4_DaHuy"
+    }
+  ],
+  "evidence": [
+    {
+      "name": "UC2_SauAn",
+      "id": "8:4451",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_SauThem",
+      "id": "8:4581",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_ChiTietMoi",
+      "id": "8:4724",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_SauThem",
+      "id": "8:4796",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_SauVoHieuHoa",
+      "id": "8:4894",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.4_SauKichHoat",
+      "id": "8:4972",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_SuaNV004",
+      "id": "8:5050",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC4.3_KhongThayDoiNV004",
+      "id": "8:5122",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_SauXacNhan",
+      "id": "8:5162",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_SauHuy",
+      "id": "8:5229",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_DanhSach_NhanVien",
+      "id": "8:5296",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC2_ChiTiet_NhanVien",
+      "id": "8:5416",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_DanhSach_NhanVien",
+      "id": "8:5490",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_Them_NhanVien",
+      "id": "8:5555",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_SauThem_NhanVien",
+      "id": "8:5605",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC3_ChiTiet_NhanVien",
+      "id": "8:5677",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_DanhSach_NhanVien",
+      "id": "8:5740",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC5.4_ChiTiet_NhanVien",
+      "id": "8:5808",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_SauThanhToan",
+      "id": "8:5886",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "UC6.3_SauHuy",
+      "id": "8:5945",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}

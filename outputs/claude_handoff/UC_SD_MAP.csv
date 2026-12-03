@@ -1,0 +1,28 @@
+﻿UC,Name,Actor,DocsParagraph,SDPage,SDName,FigmaFrames,Implementation,Tests,Status
+UC1,Đăng nhập,"Nhân viên, Quản lý",291,12,SD - UC1,,,,UNMAPPED
+UC2.1,Thêm sản phẩm,Quản lý,323,13, SD-UC2.1,,,,UNMAPPED
+UC2.2,Thay đổi trạng thái hiển thị sản phẩm,Quản lý,362,14,SD-UC2.2,,,,UNMAPPED
+UC2.3,Sửa sản phẩm,Quản lý,394,15,SD-UC2.3,,,,UNMAPPED
+UC2.4,Tra cứu thông tin sản phẩm,"Quản lý, Nhân viên",432,16,SD-UC2.4,,,,UNMAPPED
+UC3.1,Thêm hồ sơ khách hàng,"Quản lý, Nhân viên",467,17,SD-UC3.1,,,,UNMAPPED
+UC3.2,Cập nhật thông tin khách hàng,Quản lý,503,18,SD-UC3.2,,,,UNMAPPED
+UC3.3,Tra cứu thông tin khách hàng,"Quản lý, Nhân viên",541,19,DS-UC3.3,,,,UNMAPPED
+UC3.4,Xem lịch sử mua,"Quản lý, Nhân viên",573,20,DS-UC3.4,,,,UNMAPPED
+UC4.1,Thêm nhân viên mới,Quản lý,605,21,SD-UC4.1,,,,UNMAPPED
+UC4.2,Thay đổi trạng thái tài khoản nhân viên,Quản lý,643,22,SD-UC4.2,,,,UNMAPPED
+UC4.3,Sửa thông tin nhân viên,Quản lý,685,23,SD-UC4.3,,,,UNMAPPED
+UC4.4,Tra cứu nhân viên,Quản lý,727,24,SD-UC4.4,,,,UNMAPPED
+UC5.1,Lập phiếu nhập,Quản lý,774,25,UC5.1 - Lập phiếu nhập,,,,UNMAPPED
+UC5.2,Xác nhận nhập hàng,Quản lý,813,26,UC5.2 - Xác nhận nhập hàng,,,,UNMAPPED
+UC5.3,Hủy phiếu nhập,Quản lý,860,28,UC5.3 - Hủy phiếu nhập,,,,UNMAPPED
+UC5.4,Tra cứu phiếu nhập,"Quản lý, Nhân viên",895,27,UC5.4 - Tra cứu phiếu nhập,,,,UNMAPPED
+UC6.1,Lập đơn hàng,Nhân viên,940,29,SD-UC6.1,,,,UNMAPPED
+UC6.2,Xác nhận thanh toán đơn hàng,Nhân viên,998,30,SD-UC6.2,,,,UNMAPPED
+UC6.3,Tra cứu đơn hàng,"Nhân viên, Quản lý",1052,31,SD-UC6.3,,,,UNMAPPED
+UC6.4,Hủy đơn hàng,"Nhân viên, Quản lý",1096,32,SD-UC6.4,,,,UNMAPPED
+UC7.1,Tra cứu tồn kho,Quản lý,1135,33,SD-UC7.1 - Tra cứu tồn kho,,,,UNMAPPED
+UC7.2,Điều chỉnh tồn kho,Quản lý,1173,34,SD-UC7.2 - Điều chỉnh tồn kho,,,,UNMAPPED
+UC8.1,Thống kê doanh thu,Quản lý,1220,35,SD-UC8.1 - Thống kê doanh thu,,,,UNMAPPED
+UC8.2,Thống kê sản phẩm bán ra,Quản lý,1262,36,SD-UC8.2 - Thống kê sản phẩm bán ra,,,,UNMAPPED
+UC8.3,Thống kê tồn kho,Quản lý,1306,37,SD-UC8.3 - Thống kê tồn kho,,,,UNMAPPED
+UC8.4,Thống kê khách hàng mua nhiều nhất,Quản lý,1336,38,SD-UC8.4 - Thống kê khách hàng mua nhiều nhất,,,,UNMAPPED

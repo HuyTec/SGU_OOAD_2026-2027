@@ -1,0 +1,57 @@
+﻿SourceClass,SourceSignature,SourceLocation,UseCases,ImplementationFileSymbol,ParameterReturnMapping,Tests,Status
+TaiKhoan,"xacThucDangNhap(tenDangNhap: String, matKhau: String): TaiKhoan?",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+TaiKhoan,kiemTraTenDangNhapTonTai(tenDangNhap: String): boolean,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+TaiKhoan,"taoTaiKhoanLienKet(maNhanVien: long, tenDangNhap: String, matKhau: String): TaiKhoan",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+TaiKhoan,layTaiKhoanLienKet(maNhanVien: long): TaiKhoan?,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+TaiKhoan,"capNhatTrangThai(maTaiKhoan: long, trangThaiMoi: String): boolean",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+TaiKhoan,"layDanhSachTheoVaiTroVaTrangThai(vaiTro: String, trangThai: String): List<TaiKhoan>",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+TaiKhoan,layTrangThaiTaiKhoan(maNhanVien: long): String,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+NhanVien,"taoHoSo(hoTen: String, soDienThoai: String, email: String, chucVu: String, ngayVaoLam: Date): NhanVien",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+NhanVien,layHoSo(maNhanVien: long): NhanVien?,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+NhanVien,"capNhatHoSo(maNhanVien: long, thongTin: NhanVien): NhanVien",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+NhanVien,layTheoDanhSachMa(dsMaNhanVien: List<long>): List<NhanVien>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+NhanVien,"timHoSo(dsMaNhanVien: List<long>, tuKhoa: String): List<NhanVien>",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+KhachHang,"kiemTraTrungLap(thongTin: KhachHang, maLoaiTru: long?): boolean",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+KhachHang,luuHoSoMoi(thongTin: KhachHang): KhachHang,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+KhachHang,layHoSo(maKhachHang: long): KhachHang?,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+KhachHang,"capNhatThongTin(maKhachHang: long, thongTin: KhachHang): KhachHang",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+KhachHang,layDanhSach(): List<KhachHang>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+KhachHang,timTheoDieuKien(tuKhoa: String): List<KhachHang>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+KhachHang,layTheoCacDonHang(dsMaKhachHang: List<long>): List<KhachHang>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,kiemTraMaTonTai(maSanPham: String): boolean,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,luuSanPhamVaKichCo(thongTin: SanPham): SanPham,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,layThongTin(maSanPham: String): SanPham?,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"capNhatThongTin(maSanPham: String, thongTin: SanPham): SanPham",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"capNhatTrangThaiHienThi(maSanPham: String, hienThi: boolean): boolean",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,layDanhSach(): List<SanPham>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"timTheoDieuKien(ma: String?, ten: String?, loai: String?): List<SanPham>",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,layDanhSachDangHienThi(): List<SanPham>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"layTheoKichCo(maSanPham: String, kichCo: String): SanPham?",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"kiemTraSanPhamVaKichCo(maSanPham: String, kichCo: String): boolean",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"layTonKho(tuKhoa: String?, trangThaiTon: String?): List<SanPham>",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"kiemTraDuTon(maSanPham: String, kichCo: String, soLuong: int): boolean",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"tangTon(maSanPham: String, kichCo: String, soLuong: int): int",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"giamTon(maSanPham: String, kichCo: String, soLuong: int): int",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+SanPham,"dieuChinhTon(maSanPham: String, kichCo: String, soLuongThucTe: int): int",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+PhieuNhap,luuPhieuVaDongHang(thongTin: PhieuNhap): PhieuNhap,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+PhieuNhap,layChiTiet(maPhieuNhap: long): PhieuNhap?,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+PhieuNhap,layDanhSachMoiNhat(): List<PhieuNhap>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+PhieuNhap,"traCuu(maPhieuNhap: long?, trangThai: String?): List<PhieuNhap>",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+PhieuNhap,huyPhieu(maPhieuNhap: long): PhieuNhap,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+PhieuNhap,"xacNhanNhapHang(maPhieuNhap: long, maNguoiXacNhan: long, thoiDiem: DateTime): PhieuNhap",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,ghiNhanKhachHang(maKhachHang: long): void,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,"themHoacGopDong(maSanPham: String, kichCo: String, soLuong: int, donGia: decimal): ChiTietDonHang",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,tinhTongTien(): decimal,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,"luuDonChoThanhToan(maNguoiLap: long, thoiDiemLap: DateTime): DonHang",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,layChiTiet(maDonHang: long): DonHang?,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,layDanhSachMoiNhat(): List<DonHang>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,"traCuu(maDon: long?, maKhach: long?, tuNgay: Date?, denNgay: Date?, trangThai: String?): List<DonHang>",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,"layDonDaThanhToan(tuNgay: Date?, denNgay: Date?, maKhachHang: long?): List<DonHang>",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,"ghiNhanThanhToan(phuongThuc: String, soTienNhan: decimal, maNguoi: long, thoiDiem: DateTime): DonHang",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+DonHang,"huyDon(maDonHang: long, maNguoiHuy: long, thoiDiemHuy: DateTime): DonHang",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+ChiTietDonHang,"ghiNhanSoLuongVaDonGia(soLuong: int, donGia: decimal): ChiTietDonHang",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+ChiTietDonHang,tinhThanhTien(): decimal,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+ChiTietDonHang,layTheoCacDonHang(dsMaDonHang: List<long>): List<ChiTietDonHang>,Drawio page 39; Docs 3.5,,,,,UNMAPPED
+LichSuTonKho,"ghiNhapKho(maPhieu: long, maSP: String, kichCo: String, truoc: int, sau: int, maNguoi: long, luc: DateTime): LichSuTonKho",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+LichSuTonKho,"ghiXuatKho(maDon: long, maSP: String, kichCo: String, truoc: int, sau: int, maNguoi: long, luc: DateTime): LichSuTonKho",Drawio page 39; Docs 3.5,,,,,UNMAPPED
+LichSuTonKho,"ghiDieuChinh(maSP: String, kichCo: String, truoc: int, sau: int, lyDo: String, maNguoi: long, luc: DateTime): LichSuTonKho",Drawio page 39; Docs 3.5,,,,,UNMAPPED

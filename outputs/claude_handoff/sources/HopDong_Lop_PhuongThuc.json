@@ -1,0 +1,178 @@
+{
+  "TaiKhoan": {
+    "attributes": [
+      "maTaiKhoan: long",
+      "maNhanVien: long",
+      "tenDangNhap: String",
+      "matKhau: String",
+      "vaiTro: String",
+      "trangThai: String"
+    ],
+    "methods": [
+      "xacThucDangNhap(tenDangNhap: String, matKhau: String): TaiKhoan?",
+      "kiemTraTenDangNhapTonTai(tenDangNhap: String): boolean",
+      "taoTaiKhoanLienKet(maNhanVien: long, tenDangNhap: String, matKhau: String): TaiKhoan",
+      "layTaiKhoanLienKet(maNhanVien: long): TaiKhoan?",
+      "capNhatTrangThai(maTaiKhoan: long, trangThaiMoi: String): boolean",
+      "layDanhSachTheoVaiTroVaTrangThai(vaiTro: String, trangThai: String): List<TaiKhoan>",
+      "layTrangThaiTaiKhoan(maNhanVien: long): String"
+    ],
+    "source_page": 39
+  },
+  "NhanVien": {
+    "attributes": [
+      "maNhanVien: long",
+      "email: String",
+      "hoTen: String",
+      "soDienThoai: String",
+      "chucVu: String",
+      "ngayVaoLam: Date"
+    ],
+    "methods": [
+      "taoHoSo(hoTen: String, soDienThoai: String, email: String, chucVu: String, ngayVaoLam: Date): NhanVien",
+      "layHoSo(maNhanVien: long): NhanVien?",
+      "capNhatHoSo(maNhanVien: long, thongTin: NhanVien): NhanVien",
+      "layTheoDanhSachMa(dsMaNhanVien: List<long>): List<NhanVien>",
+      "timHoSo(dsMaNhanVien: List<long>, tuKhoa: String): List<NhanVien>"
+    ],
+    "source_page": 39
+  },
+  "KhachHang": {
+    "attributes": [
+      "maKhachHang: long",
+      "hoTen: String",
+      "soDienThoai: String",
+      "diaChi: String"
+    ],
+    "methods": [
+      "kiemTraTrungLap(thongTin: KhachHang, maLoaiTru: long?): boolean",
+      "luuHoSoMoi(thongTin: KhachHang): KhachHang",
+      "layHoSo(maKhachHang: long): KhachHang?",
+      "capNhatThongTin(maKhachHang: long, thongTin: KhachHang): KhachHang",
+      "layDanhSach(): List<KhachHang>",
+      "timTheoDieuKien(tuKhoa: String): List<KhachHang>",
+      "layTheoCacDonHang(dsMaKhachHang: List<long>): List<KhachHang>"
+    ],
+    "source_page": 39
+  },
+  "SanPham": {
+    "attributes": [
+      "maSanPham: String",
+      "tenSanPham: String",
+      "loaiSanPham: String",
+      "donViTinh: String",
+      "giaBan: decimal",
+      "moTa: String",
+      "hinhAnh: String",
+      "hienThi: boolean",
+      "nguongCanhBao: int = 5",
+      "tonTheoKichCo: Map<String, int>"
+    ],
+    "methods": [
+      "kiemTraMaTonTai(maSanPham: String): boolean",
+      "luuSanPhamVaKichCo(thongTin: SanPham): SanPham",
+      "layThongTin(maSanPham: String): SanPham?",
+      "capNhatThongTin(maSanPham: String, thongTin: SanPham): SanPham",
+      "capNhatTrangThaiHienThi(maSanPham: String, hienThi: boolean): boolean",
+      "layDanhSach(): List<SanPham>",
+      "timTheoDieuKien(ma: String?, ten: String?, loai: String?): List<SanPham>",
+      "layDanhSachDangHienThi(): List<SanPham>",
+      "layTheoKichCo(maSanPham: String, kichCo: String): SanPham?",
+      "kiemTraSanPhamVaKichCo(maSanPham: String, kichCo: String): boolean",
+      "layTonKho(tuKhoa: String?, trangThaiTon: String?): List<SanPham>",
+      "kiemTraDuTon(maSanPham: String, kichCo: String, soLuong: int): boolean",
+      "tangTon(maSanPham: String, kichCo: String, soLuong: int): int",
+      "giamTon(maSanPham: String, kichCo: String, soLuong: int): int",
+      "dieuChinhTon(maSanPham: String, kichCo: String, soLuongThucTe: int): int"
+    ],
+    "source_page": 39
+  },
+  "PhieuNhap": {
+    "attributes": [
+      "maPhieuNhap: long",
+      "maNguoiLap: long",
+      "ngayLap: DateTime",
+      "trangThai: String",
+      "tongGiaTri: decimal",
+      "maNguoiXacNhan: long?",
+      "thoiDiemXacNhan: DateTime?",
+      "dongHang: List<tuple>"
+    ],
+    "methods": [
+      "luuPhieuVaDongHang(thongTin: PhieuNhap): PhieuNhap",
+      "layChiTiet(maPhieuNhap: long): PhieuNhap?",
+      "layDanhSachMoiNhat(): List<PhieuNhap>",
+      "traCuu(maPhieuNhap: long?, trangThai: String?): List<PhieuNhap>",
+      "huyPhieu(maPhieuNhap: long): PhieuNhap",
+      "xacNhanNhapHang(maPhieuNhap: long, maNguoiXacNhan: long, thoiDiem: DateTime): PhieuNhap"
+    ],
+    "source_page": 39
+  },
+  "DonHang": {
+    "attributes": [
+      "maDonHang: long",
+      "maKhachHang: long",
+      "maNguoiLap: long",
+      "thoiDiemLap: DateTime",
+      "trangThai: String",
+      "tongTien: decimal",
+      "phuongThucThanhToan: String?",
+      "soTienNhan: decimal?",
+      "maNguoiThanhToan: long",
+      "thoiDiemThanhToan: DateTime?",
+      "maNguoiHuy: long?",
+      "thoiDiemHuy: DateTime?",
+      "cacDongHang: List<ChiTietDonHang>"
+    ],
+    "methods": [
+      "ghiNhanKhachHang(maKhachHang: long): void",
+      "themHoacGopDong(maSanPham: String, kichCo: String, soLuong: int, donGia: decimal): ChiTietDonHang",
+      "tinhTongTien(): decimal",
+      "luuDonChoThanhToan(maNguoiLap: long, thoiDiemLap: DateTime): DonHang",
+      "layChiTiet(maDonHang: long): DonHang?",
+      "layDanhSachMoiNhat(): List<DonHang>",
+      "traCuu(maDon: long?, maKhach: long?, tuNgay: Date?, denNgay: Date?, trangThai: String?): List<DonHang>",
+      "layDonDaThanhToan(tuNgay: Date?, denNgay: Date?, maKhachHang: long?): List<DonHang>",
+      "ghiNhanThanhToan(phuongThuc: String, soTienNhan: decimal, maNguoi: long, thoiDiem: DateTime): DonHang",
+      "huyDon(maDonHang: long, maNguoiHuy: long, thoiDiemHuy: DateTime): DonHang"
+    ],
+    "source_page": 39
+  },
+  "ChiTietDonHang": {
+    "attributes": [
+      "maDonHang: long",
+      "maSanPham: String",
+      "kichCo: String",
+      "soLuong: int",
+      "donGiaBan: decimal",
+      "thanhTien: decimal"
+    ],
+    "methods": [
+      "ghiNhanSoLuongVaDonGia(soLuong: int, donGia: decimal): ChiTietDonHang",
+      "tinhThanhTien(): decimal",
+      "layTheoCacDonHang(dsMaDonHang: List<long>): List<ChiTietDonHang>"
+    ],
+    "source_page": 39
+  },
+  "LichSuTonKho": {
+    "attributes": [
+      "maBienDong: long",
+      "maSanPham: String",
+      "kichCo: String",
+      "loaiBienDong: String",
+      "soLuongTruoc: int",
+      "soLuongSau: int",
+      "lyDo: String?",
+      "maNguoiThucHien: long",
+      "thoiDiem: DateTime",
+      "maPhieuNhap: long?",
+      "maDonHang: long?"
+    ],
+    "methods": [
+      "ghiNhapKho(maPhieu: long, maSP: String, kichCo: String, truoc: int, sau: int, maNguoi: long, luc: DateTime): LichSuTonKho",
+      "ghiXuatKho(maDon: long, maSP: String, kichCo: String, truoc: int, sau: int, maNguoi: long, luc: DateTime): LichSuTonKho",
+      "ghiDieuChinh(maSP: String, kichCo: String, truoc: int, sau: int, lyDo: String, maNguoi: long, luc: DateTime): LichSuTonKho"
+    ],
+    "source_page": 39
+  }
+}
